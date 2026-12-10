@@ -1,0 +1,3509 @@
+{
+  "schema_version": "daily_report_v1",
+  "date_id": "2026-12-10",
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T23:21:10.865440",
+  "metadata": {
+    "total_posts_analyzed": 33,
+    "total_comments_analyzed": 460,
+    "subreddits": [
+      "singapore",
+      "askSingapore",
+      "SingaporeRaw",
+      "singaporefi"
+    ]
+  },
+  "overall_sentiment": {
+    "fears": {
+      "intensity": "moderate",
+      "summary": "Data security is today's dominant fear. The Changi Airport cybersecurity incident has rattled Singaporeans, with serious concerns that exposed flight data — including passport numbers, dates of birth, and citizenship details — could enable sophisticated impersonation scams targeting people who lack two-factor authentication. There's a creeping resignation that total data protection may no longer be achievable, with one commenter bleakly predicting that personal privacy will eventually become a relic. Beyond digital threats, anxieties around career stagnation, mortgage rate movements, and infrastructure timelines for public transport add to a broader undercurrent of uncertainty.",
+      "quote_count": 37,
+      "intensity_breakdown": {
+        "mild": 7,
+        "moderate": 24,
+        "strong": 6
+      }
+    },
+    "frustrations": {
+      "intensity": "strong",
+      "summary": "Frustration is running hot and wide today, dominated by anger at Singapore's sluggish MRT commute times — with many calling out the two-hour daily commute as simply unacceptable in a country this small. The Changi Airport cybersecurity breach has compounded this, drawing sharp criticism at institutional complacency over data security. Amos Yee's continued predatory behaviour toward minors has also triggered intense moral outrage, while the BTO system, celebrity image misuse by businesses, and the cheating husbands discourse each drew their own waves of exasperation. Singaporeans today are not short of things to be angry about.",
+      "quote_count": 86,
+      "intensity_breakdown": {
+        "mild": 4,
+        "moderate": 33,
+        "strong": 49
+      }
+    },
+    "optimism": {
+      "intensity": "moderate",
+      "summary": "Positive sentiment today is warm but measured, anchored largely by admiration for Singapore's envoy who survived the Bangsar gang robbery — commenters praised his humility and calm under pressure. The Jakarta trade war discussion yielded cautious optimism that Singapore's diplomatic and economic resilience would see it through regional tensions. On the personal finance front, some are encouraged by falling private mortgage rates converging toward HDB rates, and a career-switcher thread generated genuine encouragement from the community. The optimism feels grounded and community-driven rather than policy-led.",
+      "quote_count": 37,
+      "intensity_breakdown": {
+        "mild": 8,
+        "moderate": 24,
+        "strong": 5
+      }
+    }
+  },
+  "subreddits": [
+    {
+      "name": "singapore",
+      "posts_analyzed": 10,
+      "comments_analyzed": 207,
+      "top_posts": [
+        {
+          "id": "t3_1yh49j7",
+          "title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh49j7/what_if_we_built_a_faster_railbased_alternative/",
+          "score": 196,
+          "num_comments": 155,
+          "created_at": "2026-12-09T23:38:03.652000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yh49j7",
+            "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is concern about the lengthy timeline for implementing new transit infrastructure, with worry that even a comprehensive new service would take decades to materialize by the 2040s.",
+              "quotes": [
+                {
+                  "quote": "If the government made the announcement on a comprehensive new underground express train service today, chances are it would only come online in the 2040s.",
+                  "score": 5
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Commuters express intense frustration about slow MRT speeds, excessive daily commute times (2 hours), perceived mismanagement by transit authorities, and the prioritization of cars over public transport improvements—using strong language like 'unacceptable' and 'Jesus H Christ' to convey deep exasperation.",
+              "quotes": [
+                {
+                  "quote": "For all the faults of the MRT, the slowness does not get discussed enough. The people in charge seem to think that Singaporeans have nothing to do besides go to and from the workplace and that they should be okay spending 2 hours daily on the MRT.",
+                  "score": 185
+                },
+                {
+                  "quote": "Exactly, I spent 2 hours a day commuting; can you blame me for wanting a faster rail commute?",
+                  "score": 74
+                },
+                {
+                  "quote": "2 hours is 2 hours. It's unacceptable in such a small country.",
+                  "score": 50
+                },
+                {
+                  "quote": "Jesus H Christ. We're paying the price so that LTA's leadership never need to answer for another MRT breakdown.",
+                  "score": 7
+                },
+                {
+                  "quote": "They would rather price you out with the car prices & mediocre travel times on public transport than making your commute a more pleasant experience",
+                  "score": 51
+                },
+                {
+                  "quote": "We build the fast commuting infra... for cars",
+                  "score": 26
+                },
+                {
+                  "quote": "Look, if the MRT Corp and LTA had built passing loops at several stations in the 1980s, all of this wouldn't be necessary, just saying…",
+                  "score": 0
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhej4u",
+          "title": "Cybersecurity incident at Changi Airport",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhej4u/cybersecurity_incident_at_changi_airport/",
+          "score": 164,
+          "num_comments": 72,
+          "created_at": "2026-12-10T09:17:02.803000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yhej4u",
+            "post_title": "Cybersecurity incident at Changi Airport",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Users express deep anxiety about widespread data exposure risks, including identity theft, impersonation scams, and the possibility that personal data protection is becoming futile in the modern era. The concern escalates when considering different attack vectors and the difficulty of securing sensitive information like passport numbers and DOB.",
+              "quotes": [
+                {
+                  "quote": "I sincerely believe that at some point, personal data protection would no longer be necessary since eventually all will become public data.",
+                  "score": 180
+                },
+                {
+                  "quote": "if they have flight data, they already have your passport number, DOB, gender, citizenship etc. There is enough there to pull off impersonation scams, including resetting your password with any service that doesn't use two-factor authentication (2FA).",
+                  "score": 2
+                },
+                {
+                  "quote": "I'm mildly worried if it was an insecure API that was exposed to the world. I'm extremely worried if it was a technical bug and access to servers was gained some other way.",
+                  "score": 5
+                },
+                {
+                  "quote": "There will probably be a policy and approach shift in terms of how data is handled moving forward because we have to accept that no company can ensure total protection of data in this day and age.",
+                  "score": 59
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Users display outrage and sarcasm about Singapore's inadequate regulatory enforcement, the prevalence of data breaches, and corporate negligence in prioritizing cost-cutting over cybersecurity investment. The frustration is amplified by cynicism about the system's failures and the recurring nature of such incidents in Singapore specifically.",
+              "quotes": [
+                {
+                  "quote": "No credit card or banking details were compromised. The bar is really low these days lol",
+                  "score": 133
+                },
+                {
+                  "quote": "PDPC still busy monitoring, then dishing out ikan bilis penalties of few cents per affected customer. Might as well remove the bar altogether and stop pretending that they care.",
+                  "score": 16
+                },
+                {
+                  "quote": "Always cheaper to leak data than to hire cybersecurity team 😂😂",
+                  "score": 15
+                },
+                {
+                  "quote": "Losing your booking details is crazy, a bad actor can cancel your flight",
+                  "score": 12
+                },
+                {
+                  "quote": "More leaks than the fucking Titanic",
+                  "score": 39
+                },
+                {
+                  "quote": "Eh yes you can - it is ridiculous how often this is happening in Singapore. I have accounts in many other countries- interestingly it's always a Singapore company sending the sorry we got hacked email. The reason is simple: it's cost of doing business- it's cheaper to get hacked than investing in secure infrastructure.",
+                  "score": 1
+                },
+                {
+                  "quote": "We were promised the cure to cancer. Instead we get identity theft and scams.",
+                  "score": 26
+                },
+                {
+                  "quote": "You will own nothing and love it. You have no privacy and love it.",
+                  "score": 64
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yh4o1c",
+          "title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh4o1c/sweetheart_dont_come_in_spore_envoy_testifies/",
+          "score": 123,
+          "num_comments": 16,
+          "created_at": "2026-12-09T23:57:32.074000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yh4o1c",
+            "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "Commenters express genuine concern about personal safety in Malaysia, with one person considering relocating back to Singapore or avoiding going out for work. While the fear is real and impacts decision-making, it remains a measured concern rather than panic.",
+              "quotes": [
+                {
+                  "quote": "Can't imagine the after effects now. I'd just want to move back to SG or never go out if I had to be in MY for work",
+                  "score": 16
+                },
+                {
+                  "quote": "Mys is so nice, chill and affordable but these robberies are really scary.",
+                  "score": 5
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "There is clear frustration about delayed reporting of the incident and perceived inefficiency in Malaysian police response, though expressed through questioning and observations rather than angry outbursts. The tone reflects exasperation with institutional failures rather than intense outrage.",
+              "quotes": [
+                {
+                  "quote": "How are we only now hearing about this? An ambassador getting robbed in the country he is based in should be national news the next day. But we are hearing about this after months??",
+                  "score": 44
+                },
+                {
+                  "quote": "if ordinary guys the PDRM sometimes just no action or just drag their feet.",
+                  "score": 9
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Commenters express positive sentiment about the envoy's character and gratitude that he survived the ordeal, reflecting genuine appreciation and relief. The optimism is grounded in relief and respect for the individual rather than broader enthusiasm or excitement.",
+              "quotes": [
+                {
+                  "quote": "He was damn lucky seriously. Easily could have been dead",
+                  "score": 44
+                },
+                {
+                  "quote": "Lucky man.",
+                  "score": 16
+                },
+                {
+                  "quote": "This guy is super nice to everyone, humble as they come. One of the best diplomat that we have.",
+                  "score": 33
+                },
+                {
+                  "quote": "My spouse said the same thing about him. No airs and really nice guy.",
+                  "score": 5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhcec2",
+          "title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhcec2/jail_fine_for_masseuse_who_used_female_colleagues/",
+          "score": 104,
+          "num_comments": 44,
+          "created_at": "2026-12-10T06:53:53.882000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yhcec2",
+            "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is genuine concern about social stigma and reputation damage from being associated with massage establishments, with people taking precautions like only visiting with partners or avoiding local establishments altogether.",
+              "quotes": [
+                {
+                  "quote": "if someone I know spots me there, rumours will still fly even if I'm completely innocent",
+                  "score": 27
+                },
+                {
+                  "quote": "I only go with my girlfriend or not at all. Both overseas and locally.",
+                  "score": 12
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Commenters express practical frustrations about trade-offs between legitimate and illicit massage services, noting quality inconsistencies and pricing issues, along with disappointment about false advertising in the industry.",
+              "quotes": [
+                {
+                  "quote": "the illicit places usually give pretty lousy or at best inconsistent massages",
+                  "score": 5
+                },
+                {
+                  "quote": "They're usually much more expensive than the illicit places",
+                  "score": 5
+                },
+                {
+                  "quote": "Imagine thinking they are meeting some chiobu then become a dinobu massage them",
+                  "score": 21
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhbbk3",
+          "title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhbbk3/disposable_drink_container_review_1_koufu_hot/",
+          "score": 90,
+          "num_comments": 20,
+          "created_at": "2026-12-10T05:48:14.332000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yhbbk3",
+            "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "A passing concern about cup design quality with a hopeful suggestion to use reusable containers in the future, expressed casually without urgency.",
+              "quotes": [
+                {
+                  "quote": "Looks like mcd ice cream cups lol. Well hopefully we can do better and BYOC instead in future.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear complaints about practical issues with disposable cups including leaking and inadequate packaging, with one emphatic expression of disappointment about pricing and a sarcastic jab at the plastic bag replacement.",
+              "quotes": [
+                {
+                  "quote": "This kind always leak from the top after i cycle home",
+                  "score": 3
+                },
+                {
+                  "quote": "Plastic bags are useless, they always spill inside it… i rather they give raffia strings or cords",
+                  "score": 2
+                },
+                {
+                  "quote": "better be good for how much they charge 😡",
+                  "score": 2
+                },
+                {
+                  "quote": "Gimme back the plastic bag pls... Lmao.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Genuine appreciation for the review series with anticipation for future installments and encouragement to explore other brands, showing clear enthusiasm for the content.",
+              "quotes": [
+                {
+                  "quote": "Bro doing gods work",
+                  "score": 2
+                },
+                {
+                  "quote": "Love this series (if there are others) looking forward to the next cup",
+                  "score": 1
+                },
+                {
+                  "quote": "Try toast box one, it's one of the best",
+                  "score": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yh7rhp",
+          "title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh7rhp/hougang_restaurant_accused_of_misusing/",
+          "score": 79,
+          "num_comments": 28,
+          "created_at": "2026-12-10T02:32:13.082000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yh7rhp",
+            "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Commenters express clear dissatisfaction with the restaurant's food quality and pricing, the mall's poor design, layout, and lack of vitality, as well as concerns about hygiene issues. The complaints reflect noticeable annoyance about urban planning decisions and the mall's sterile atmosphere compared to the old market it replaced.",
+              "quotes": [
+                {
+                  "quote": "Food was meh, prices were high.",
+                  "score": 34
+                },
+                {
+                  "quote": "That mall itself is mostly dead.",
+                  "score": 34
+                },
+                {
+                  "quote": "The shops turnover also quite high.",
+                  "score": 3
+                },
+                {
+                  "quote": "That corner is so odd. You won't even know it's there unless you know to look for it. Badly design mall by HDB for sure. Most of the HDB malls are kinda crap if I'm honest.",
+                  "score": 1
+                },
+                {
+                  "quote": "Imaging getting sewage smell seeping in your bread and you eat it. Abit wtf also",
+                  "score": 1
+                },
+                {
+                  "quote": "Can't understand why the Old Mkt cum Hawker Centre was torn down for a relatively lifeless n sterile mall",
+                  "score": 7
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "One commenter mildly appreciates the quieter atmosphere of the mall as a casual positive aspect, though this is a minor sentiment overshadowed by other criticisms.",
+              "quotes": [
+                {
+                  "quote": "Actually don't mind that it's a quieter mall compared to others in the same area",
+                  "score": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1ygu6j8",
+          "title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+          "url": "https://www.reddit.com/r/singapore/comments/1ygu6j8/singapore_to_review_regulatory_frameworks_amid/",
+          "score": 69,
+          "num_comments": 10,
+          "created_at": "2026-12-09T16:28:51.908000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1ygu6j8",
+            "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There are clear concerns about smart glasses being misused in sensitive contexts, particularly regarding privacy invasion in professional settings like real estate and security-sensitive environments. The worries are grounded in specific scenarios but expressed with measured concern rather than panic.",
+              "quotes": [
+                {
+                  "quote": "So far the only person I've noticed in SG wearing smart glasses was a property agent, and my opinion towards property agents notwithstanding, when you think about what they do and where they go, that's pretty concerning.",
+                  "score": 17
+                },
+                {
+                  "quote": "Ive already heard of people working in sensitive environment getting smart glasses, using company benefits somemore.",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "There is sharp cynicism and outrage about the government's anticipated regulatory approach, with sarcastic predictions that authorities will exempt themselves while banning public use and failing to enforce laws effectively. The frustration reflects deep distrust in the system's fairness and competence, heightened by Singaporean concerns about selective rule-making (\"kpkb\" sentiment).",
+              "quotes": [
+                {
+                  "quote": "Government will convene a task force - Authorities can use smart glasses - Public use of smart glasses will be illegal - There will be no enforcement - Law will apply only when you are caught - We will become a hub for smart glasses in SEA",
+                  "score": 71
+                },
+                {
+                  "quote": "The word is monitor",
+                  "score": 9
+                },
+                {
+                  "quote": "I don't trust anyone with thick rimmed glasses anymore",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "There is minimal but genuine relief that the government is finally taking action on smart glasses regulation. The brief exclamation represents cautious hope rather than strong confidence.",
+              "quotes": [
+                {
+                  "quote": "Yes! Finally!",
+                  "score": 11
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhfovm",
+          "title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhfovm/20000_bto_flats_to_be_launched_in_2027_record/",
+          "score": 52,
+          "num_comments": 42,
+          "created_at": "2026-12-10T10:35:15.887000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yhfovm",
+            "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "Concerns about Singapore following Hong Kong's path and anxieties about shrinking living spaces making it difficult to raise families, though expressed with some restraint rather than panic.",
+              "quotes": [
+                {
+                  "quote": "Gradually going the way of HK",
+                  "score": 3
+                },
+                {
+                  "quote": "The BTO flats have been decreasing in living space and are ridiculously small to raise a family in. 1 kid maybe, 2? And that's even before factoring the ludicrous cost.",
+                  "score": 23
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Deep frustration over unaddressed systemic issues including declining BTO quality, ineffective elderly care services, rising housing costs outpacing salary growth, and persistent supply-demand imbalances for singles, expressed through sarcasm, sarcastic applause, and evidence-based criticism.",
+              "quotes": [
+                {
+                  "quote": "Didn't we hear this for the past few years with the percentage slowly going down? At what point can we consider it not to be a \"small percentage\"? 50%?",
+                  "score": 40
+                },
+                {
+                  "quote": "I'd like to see them really address some underlying problems. They can build shitloads of community care apartments but if they don't address the quality of the services provided, it makes no sense for the elderly to buy them. The rates they charge for services is quite high and only the first project was fully taken up. Recent launches were below 1 in terms of subscription rate. Iirc the total cost of the services were few tens of thousands and there was still an incident of an elderly falling at home, pressing the bell and nobody heard her. She had to drag herself to her front door and neighbour had to save her. What's the point of spending hard earned retirement funds on that then? Might as well stay in a normal 2rm without paying for the services if they don't even come save u when sth happens. Same thing for singles subscription rate, i remember subscription rates of 7+, now they quoted 8.8 in the article, seems like nothing has been getting better at all. 🤷🏻‍♀️",
+                  "score": 15
+                },
+                {
+                  "quote": "??? According to HDB resale price index, Q4 2019 131.5 Baseline Q4 2020 138.1 +5.0% Q4 2021 155.7 +18.4% Q4 2022 171.9 +30.7% Q4 2023 180.4 +37.2% Q4 2024 197.9 +50.5% Q4 2025 203.6 +54.8% Q3 2026 202.5 +54.0% Less than 1% drop this year, well done!! 👏 Should've done the salary increment earlier.",
+                  "score": 10
+                },
+                {
+                  "quote": "I'll believe it when the ratio drop. Based on the current situation. Single applicant rate kept going up as the number of singles eligible continues to outpace the number of 2-room flats being built. Not forgetting a section of 2 rooms is reserved for the elderly.",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhfc77",
+          "title": "Fallen tree along Rail Corridor, near Buona Vista",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhfc77/fallen_tree_along_rail_corridor_near_buona_vista/",
+          "score": 51,
+          "num_comments": 13,
+          "created_at": "2026-12-10T10:12:19.621000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yhfc77",
+            "post_title": "Fallen tree along Rail Corridor, near Buona Vista",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "The commenter expresses significant frustration about fallen trees occurring almost daily during rainy season, with three incidents in just one week highlighting the recurring and worsening nature of the problem.",
+              "quotes": [
+                {
+                  "quote": "Almost every day during the rainy season, 3x in the last 1 week",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yh4kr6",
+          "title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh4kr6/is_jakarta_on_the_brink_of_a_fullblown_trade_war/",
+          "score": 46,
+          "num_comments": 37,
+          "created_at": "2026-12-09T23:53:00.656000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yh4kr6",
+            "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Deep concern about long-term geopolitical consequences as anti-Singapore sentiment becomes entrenched in Indonesia's younger generation through government propaganda, creating a self-perpetuating cycle of hostility that could destabilize ASEAN for decades.",
+              "quotes": [
+                {
+                  "quote": "The problem is that their grandstanding locks in beliefs in the people below them. While it might be convenient for them to stay in power with a scapegoat, the ignored side effects are huge. For one, it locks the other party into a \"confirmed enemy\" of Indonesia, even if the scapegoat did nothing wrong, which means that once in a while, their public will \"attack the enemy\" and cause trouble, from something that is only from their end but they don't know because they have been fed the lies for too long. And think it through. Their government is not going to stay in power until they are all 80 or 90 years old, sooner or later, the younger generation are going to take over. The same younger generation that for decades have been fed the line that Singapore is Indonesia's enemy and they would not know that it was mostly manipulation from their own side, so now you have a self-righteous government that is hostile to you thinking that you sabotaged them in the past. A stable ASEAN is good, but these games are setting up a time bomb for the future.",
+                  "score": 14
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Clear exasperation with Indonesia's economic desperation driving aggressive posturing toward Singapore as a convenient scapegoat, while Singaporeans feel they have more pressing concerns and no patience for such political games.",
+              "quotes": [
+                {
+                  "quote": "Indonesia is seriously in need of money and their government is desperate and frustrated with their own mounting issues. So, when a small neighbour like Singapore complained about their haze, it seemed to trigger them. They are just flexing and diverting Indonesians attention to Singapore instead of their own economy and problems. For Singapore, we just do our part and move on. We have no time for a temperamental big baby. We need to find money ourselves too.",
+                  "score": 53
+                },
+                {
+                  "quote": "Basically that's the issue that they are trying to solve. Companies are off shoring their businesses here and booking $$$ here. On their end, they need money because of his policies that are basically a money sink.",
+                  "score": 35
+                },
+                {
+                  "quote": "Prabo's administration have already tried to blame their potential stock market delisting on us, plus tried to hold us responsible for their smog.",
+                  "score": 14
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Cautious confidence that Indonesia's threats lack real substance due to internet-savvy younger generations seeing through propaganda, and that Singapore can weather such political posturing without serious damage.",
+              "quotes": [
+                {
+                  "quote": "\"Confirmed enemy\" means lesser in this day and age because people are more internet savvy and better educated. You will always have your MAGA equivalent in other countries. Heck in Singapore you also have these folks. But seeing the riots and protests in Indonesia from the younger gen means that this shit isn't working as well like last time.",
+                  "score": 5
+                },
+                {
+                  "quote": "Nah we won't trade war one. It's mainly political posturing especially if their gahmen is under pressure",
+                  "score": 48
+                },
+                {
+                  "quote": "This. Most of the political posturing is to keep up appearances. They are like non-venomous snakes trying to look vicious. They don't have bite, and even if they tried, the only harm will be to themselves.",
+                  "score": 20
+                },
+                {
+                  "quote": "Odd, yet here we are going on fine through Indonesia tantrums. Guess our benchmark for \"won't know how\" is pretty high",
+                  "score": 15
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "askSingapore",
+      "posts_analyzed": 10,
+      "comments_analyzed": 95,
+      "top_posts": [
+        {
+          "id": "t3_1yh2y0m",
+          "title": "Finding a job, Experience with career coach",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yh2y0m/finding_a_job_experience_with_career_coach/",
+          "score": 13,
+          "num_comments": 7,
+          "created_at": "2026-12-09T22:35:56.278000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yh2y0m",
+            "post_title": "Finding a job, Experience with career coach",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "A casual questioning of the usefulness of career coaches, expressed as a passing doubt rather than strong discontent.",
+              "quotes": [
+                {
+                  "quote": "Even I wonder what use is there for career coaches.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Clear satisfaction and gratitude for the career coach's tangible help with resume and interview tips, culminating in successful job placement within 4 months. The detailed positive outcome demonstrates genuine appreciation and confidence in the value provided.",
+              "quotes": [
+                {
+                  "quote": "They did help a lot in my resume and gave good tips on doing interview. I managed to get a job in 4 months by following the tips and advices that I learnt from the career coach during the sessions.",
+                  "score": 26
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1ygudik",
+          "title": "SIM Cyber course laptop recommendation",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1ygudik/sim_cyber_course_laptop_recommendation/",
+          "score": 8,
+          "num_comments": 8,
+          "created_at": "2026-12-09T16:36:47.753000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1ygudik",
+            "post_title": "SIM Cyber course laptop recommendation",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "Student expresses mild uncertainty about the course content due to lack of online information, but it's framed as a casual concern rather than deep anxiety.",
+              "quotes": [
+                {
+                  "quote": "Thanks!! cause i cant find any info of this course online. Not sure what we will be doing",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Student shows clear frustration about rising hardware prices driven by AI demand, indicating a noticeable concern about the financial burden of purchasing a suitable laptop.",
+              "quotes": [
+                {
+                  "quote": "RAM and SSD prices went up very sharply in the past 2 years thanks to AI.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhg298",
+          "title": "Coin-operated weighing machine",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yhg298/coinoperated_weighing_machine/",
+          "score": 5,
+          "num_comments": 4,
+          "created_at": "2026-12-10T10:59:41.123000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yhg298",
+            "post_title": "Coin-operated weighing machine",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "A casual observation about the rarity of fortune card variants, expressed as a simple factual statement rather than strong complaint.",
+              "quotes": [
+                {
+                  "quote": "the fortune card ones are way rarer",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "Soft hopeful remarks about still spotting coin-operated weighing machines at older malls and pasar malam locations, suggesting cautious optimism about their continued existence.",
+              "quotes": [
+                {
+                  "quote": "i think i still see those coin ones at some older malls and near pasar malam spots",
+                  "score": 3
+                },
+                {
+                  "quote": "I think the one at Kovan might still be there",
+                  "score": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yheven",
+          "title": "30M, feeling quite lost career-wise. Too late to switch?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yheven/30m_feeling_quite_lost_careerwise_too_late_to/",
+          "score": 5,
+          "num_comments": 39,
+          "created_at": "2026-12-10T09:41:08.140000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yheven",
+            "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The poster expresses genuine concerns about job security, capability gaps after time away from corporate work, and anxiety about career transition challenges. These worries are clear and definite, though expressed with measured language rather than panic or extreme distress.",
+              "quotes": [
+                {
+                  "quote": "I'm also worried that if I stay for another few years and the company eventually goes under, it'll be even harder for me to find something decent.",
+                  "score": 0
+                },
+                {
+                  "quote": "Part of me feels like that's exactly what I want to do, but another part of me doubts whether I can handle it after being away from the corporate environment for so long.",
+                  "score": 1
+                },
+                {
+                  "quote": "Just looking at some of the JDs makes me nervous tbh.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "There is noticeable frustration about the disadvantages of working in SME, particularly around lost industry connections and the monotony of current work. The frustration is evident but tempered, reflecting resigned acceptance rather than outrage or strong anger.",
+              "quotes": [
+                {
+                  "quote": "yea. that's the problem with working in sme for so long. I've pretty much lost touch with the industry and everyone in it, so I barely have any connections to begin with.",
+                  "score": 4
+                },
+                {
+                  "quote": "I feel like that's putting me at quite a disadvantage when it comes to making a career switch now.",
+                  "score": 1
+                },
+                {
+                  "quote": "corporate banking credit - a bit routine and mundane after awhile",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "The poster shows genuine passion for finance and investing, with appreciation for learning and growth opportunities, and receptiveness to encouragement from others. The optimism is sincere and grounded in personal passion, though balanced against the concerns expressed elsewhere.",
+              "quotes": [
+                {
+                  "quote": "Comparison is the thief of joy. Don't worry, you're still young. Life is not a race.",
+                  "score": 8
+                },
+                {
+                  "quote": "It's actually my passion. I do my own investing as well and enjoy digging into companies, understanding their businesses and figuring out whether they're worth investing in.",
+                  "score": 6
+                },
+                {
+                  "quote": "I'm of the view that there's much intangible benefit from the qualification; it's been really rigorous and has already shaped how I've viewed markets/ finance. think the knowledge and breadth of the curriculum is in and of itself rewarding and something worth pursuing",
+                  "score": 3
+                },
+                {
+                  "quote": "Really appreciate the encouragement!",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhim49",
+          "title": "knife sharpening classes in singapore",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yhim49/knife_sharpening_classes_in_singapore/",
+          "score": 2,
+          "num_comments": 3,
+          "created_at": "2026-12-10T13:23:07.508000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yhim49",
+            "post_title": "knife sharpening classes in singapore",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhjw9j",
+          "title": "What's the best website for full cloud gaming PCs?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yhjw9j/whats_the_best_website_for_full_cloud_gaming_pcs/",
+          "score": 2,
+          "num_comments": 13,
+          "created_at": "2026-12-10T14:22:49.829000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yhjw9j",
+            "post_title": "What's the best website for full cloud gaming PCs?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The user expresses clear concern about technical limitations like latency and input delay that could significantly impact cloud gaming performance. These are definite, practical worries about whether the technology will meet their needs rather than panic or extreme anxiety.",
+              "quotes": [
+                {
+                  "quote": "Even if you manage to get the port onto a local VM with a dedicated GPU, the latency the whole chain would add to your experience will make it not worth it at all.",
+                  "score": 1
+                },
+                {
+                  "quote": "Youre gonna have to rent a \"nasa\" PC to go past 30 fps without FG, which btw makes it look smooth but only increases latency and input delay.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "The user shows casual frustration about limited options and practical setup inconveniences, with a resigned tone ('seems like I don't really have any options then :/') rather than strong complaint or outrage.",
+              "quotes": [
+                {
+                  "quote": "Seems like I don't really have any options then :/",
+                  "score": 1
+                },
+                {
+                  "quote": "since I don't currently own a TV or a monitor and it would be a hassle to set up",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yh9zeu",
+          "title": "Tcm in fortune centre any good?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yh9zeu/tcm_in_fortune_centre_any_good/",
+          "score": 2,
+          "num_comments": 2,
+          "created_at": "2026-12-10T04:31:09.879000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yh9zeu",
+            "post_title": "Tcm in fortune centre any good?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhgcif",
+          "title": "experience teaching primary school kids with autism",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yhgcif/experience_teaching_primary_school_kids_with/",
+          "score": 2,
+          "num_comments": 7,
+          "created_at": "2026-12-10T11:17:28.475000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yhgcif",
+            "post_title": "experience teaching primary school kids with autism",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The speaker expresses clear concern about sensory triggers and emotional dysregulation in autistic children, acknowledging specific challenges like meltdowns and difficulty with transitions. These are presented as genuine concerns rather than minor worries, reflecting practical awareness of potential difficulties.",
+              "quotes": [
+                {
+                  "quote": "Too much sensation, uncomfortable/unfamiliar sensations, or even being asked to move on from an activity that they are really enjoying can trigger meltdowns or cause distress.",
+                  "score": 1
+                },
+                {
+                  "quote": "A child in primary school might not be able to regulate their emotions well yet.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "The speaker offers encouraging, supportive advice with phrases like 'You got this!' and emphasizes self-compassion and grace during the learning process. This reflects a balanced, constructive approach rather than casual positivity, showing genuine confidence in the person's ability to succeed.",
+              "quotes": [
+                {
+                  "quote": "Start slow, give the child and yourself lots of grace and compassion while you are getting used to each other! You got this!",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yh3x8v",
+          "title": "BTO Reno: PM + Contractor suggestions?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yh3x8v/bto_reno_pm_contractor_suggestions/",
+          "score": 2,
+          "num_comments": 24,
+          "created_at": "2026-12-09T23:21:49.436000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yh3x8v",
+            "post_title": "BTO Reno: PM + Contractor suggestions?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There are clear concerns about contractor prioritization and project management during renovation, though these worries are balanced by reassurance from having a clear timeline.",
+              "quotes": [
+                {
+                  "quote": "They won't prioritise your place, usually juggling like 10 worksites or sth Only you will prioritise your place.",
+                  "score": 4
+                },
+                {
+                  "quote": "reno is an anxiety-inducing experience as it is but having this timetable in my head is really reassuring",
+                  "score": 0
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Multiple substantive complaints about contractor pricing margins, lack of choice in renovation schemes, inability to oversee work, and functional issues with final outcomes reflect deep dissatisfaction with the renovation process.",
+              "quotes": [
+                {
+                  "quote": "My experience with the 4-5 quotes I've received from IDs has not been the case, their margins look to averaging 30-40% with some refusing to take any projects below 60K.",
+                  "score": -2
+                },
+                {
+                  "quote": "I wasn't given the chance to opt in for OCS given it was a SBF and it had passed the timeframe, no choice there.",
+                  "score": 2
+                },
+                {
+                  "quote": "Doesn't change the fact that I won't be there to oversee for the full Monday to Friday however.",
+                  "score": -1
+                },
+                {
+                  "quote": "Look nice, but functionality is a bit lacking. The issues come from maintenance later, everything is boxed up nicely but no access work.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Positive experiences with contractor responsiveness and project completion are expressed with genuine satisfaction, though the overall tone suggests guarded optimism rather than exuberance.",
+              "quotes": [
+                {
+                  "quote": "Very responsive and responsible.",
+                  "score": 1
+                },
+                {
+                  "quote": "So touched.",
+                  "score": 1
+                },
+                {
+                  "quote": "Just completed my reno. No regrets.",
+                  "score": 0
+                },
+                {
+                  "quote": "Satisfied with the outcome.",
+                  "score": 0
+                },
+                {
+                  "quote": "having this timetable in my head is really reassuring",
+                  "score": 0
+                },
+                {
+                  "quote": "We had a timeline of 10 weeks, he delivered in 8.",
+                  "score": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhj7af",
+          "title": "Third Party Courier Service (US to SG)",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yhj7af/third_party_courier_service_us_to_sg/",
+          "score": 1,
+          "num_comments": 2,
+          "created_at": "2026-12-10T13:51:36.627000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yhj7af",
+            "post_title": "Third Party Courier Service (US to SG)",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The user expresses genuine worry about the shipping delivery, using emotional language and multiple emoji to emphasize concern about whether the package will arrive safely.",
+              "quotes": [
+                {
+                  "quote": "I really hope the shipping makes through 😭😭😭",
+                  "score": 0
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Users express confidence in the courier service based on positive track records, with straightforward affirmation of its legitimacy and long-term reliability.",
+              "quotes": [
+                {
+                  "quote": "Zero issues, they are a legit company",
+                  "score": 1
+                },
+                {
+                  "quote": "Been using them for years",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SingaporeRaw",
+      "posts_analyzed": 10,
+      "comments_analyzed": 107,
+      "top_posts": [
+        {
+          "id": "t3_1yhc4ux",
+          "title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhc4ux/amos_yee_gets_his_2nd_free_haircut_from_a_minor/",
+          "score": 26,
+          "num_comments": 19,
+          "created_at": "2026-12-10T06:36:57.885000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhc4ux",
+            "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Commenters express deep concern and alarm about Amos Yee's predatory behavior and potential sexual interests in minors, with explicit worry about his disturbing fixation on increasingly younger children and suspicious excitement.",
+              "quotes": [
+                {
+                  "quote": "i wont be surprised if he is bricked up from receiving free hair cuts from \"minors\".. guy looks way too excited, like some fetish.. and his creepy ass comment \"his 13 years old, you know getting even younger\" da heck is that supposed to mean..",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Intense outrage and exasperation that a convicted child sex offender remains free and continues to pursue minors, with commenters expressing emphatic disbelief and anger that he hasn't been re-incarcerated and is seeking attention through provocative behavior.",
+              "quotes": [
+                {
+                  "quote": "Why he haven't go in changi sia",
+                  "score": 41
+                },
+                {
+                  "quote": "When jail",
+                  "score": 34
+                },
+                {
+                  "quote": "Stop giving this attention hoe the attention he seeks",
+                  "score": 31
+                },
+                {
+                  "quote": "Istg people just dumb af or seem to forget what he got convicted for.",
+                  "score": 10
+                },
+                {
+                  "quote": "WTH is wrong with this guy?",
+                  "score": 2
+                },
+                {
+                  "quote": "Sure but he's definitely baiting people's reaction.",
+                  "score": 3
+                },
+                {
+                  "quote": "He's a convicted child sex offender jailed in the US for grooming a 14yo and possessing child p0rn, then re-arrested for violating parole. Any normal guy doing this is fine. A convicted child groomer seeking out a 15yo and now a 13yo? That's the problem.",
+                  "score": 9
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhb5qa",
+          "title": "Chinese national charged a second time with offering $50 bribe to ICA officer",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhb5qa/chinese_national_charged_a_second_time_with/",
+          "score": 23,
+          "num_comments": 12,
+          "created_at": "2026-12-10T05:38:27.904000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhb5qa",
+            "post_title": "Chinese national charged a second time with offering $50 bribe to ICA officer",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Officers express frustration about the inadequacy of bribe amounts relative to their actual salaries and the impracticality of splitting such meager sums. The tone reflects a sarcastic commentary on the absurdity of the offer rather than intense outrage.",
+              "quotes": [
+                {
+                  "quote": "My senior once said, our pay is so much vs their bribe. Still got to share with the other PO that I patrol with. $50 divide by 2 is $25 each. So little not worth it",
+                  "score": 19
+                },
+                {
+                  "quote": "So cheap. Guess it works in China.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yheii5",
+          "title": "Jialat Changi Airport hit by cybersecurity incident",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yheii5/jialat_changi_airport_hit_by_cybersecurity/",
+          "score": 18,
+          "num_comments": 15,
+          "created_at": "2026-12-10T09:15:48.099000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yheii5",
+            "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "Users express concern about Singapore being targeted in potential cyber warfare, with worries about automated AI-powered attacks on critical infrastructure. The tone suggests genuine apprehension about systemic vulnerability rather than panic.",
+              "quotes": [
+                {
+                  "quote": "wonder why SG has been getting hit by so many cyber security attacks recently... seems like SG is in cyber warfare now? i suspect someone out there is trying to wage cyber warfare against our infrastructure.. indonesia??",
+                  "score": 0
+                },
+                {
+                  "quote": "because ai has gotten so good that you can deploy a swarm of them to attack every internet exposed system in a matter of seconds. the era of the hackerman wearing mask smashing keyboard at their black and green terminal is over, everything is automated now",
+                  "score": 2
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Users are clearly angered by the mishandling of crisis communication, using strong language ('fucking headline') and expressing skepticism about the official narrative regarding data security. There's an emphatic demand for transparency and accountability.",
+              "quotes": [
+                {
+                  "quote": "Initial checks have confirmed that personal data of about 1.7 million passengers tied to flight bookings, including passport information, has been exfiltrated, the company added. This should be the fucking headline or lead paragraph, not near the end of the news update.",
+                  "score": 18
+                },
+                {
+                  "quote": "How do they know no credit card info was taken?",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "Brief, lighthearted mentions of personal benefits unaffected by the breach show casual positivity. The tone is dismissive of the severity, treating the incident with humor rather than genuine hopefulness.",
+              "quotes": [
+                {
+                  "quote": "Heng my changi rewards point still there",
+                  "score": 13
+                },
+                {
+                  "quote": "Can redeem free parking 😁",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhbyyl",
+          "title": "Why do successful men cheat, even when they seemingly have it all?",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhbyyl/why_do_successful_men_cheat_even_when_they/",
+          "score": 14,
+          "num_comments": 34,
+          "created_at": "2026-12-10T06:26:30.604000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhbyyl",
+            "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "There is a subtle undercurrent of concern about infidelity being an inevitable human tendency rooted in discontent, rather than explicit fear or anxiety expressed in the quotes.",
+              "quotes": [
+                {
+                  "quote": "But his first wife died of \"illness\"",
+                  "score": -7
+                },
+                {
+                  "quote": "Nothing is enough in this world until you recognize that you have enough. Cheating is common everywhere, whether or not you're successful. If you have a mind that you're not content, with your wife, husband's, girlfriends, boyfriends, it's only a matter of time.",
+                  "score": 2
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Commenters express sharp cynicism and frustration about male entitlement and infidelity, using emphatic language ('stupid title', 'fucking harem') and dismissive attitudes toward monogamy, reflecting deep exasperation with this behavior.",
+              "quotes": [
+                {
+                  "quote": "They cheat because they haven't had all the women they want yet.",
+                  "score": 50
+                },
+                {
+                  "quote": "What a stupid title. Having it all means having a wife, kids, and as many mistresses as they can keep up with, to many guys.",
+                  "score": 23
+                },
+                {
+                  "quote": "What's the first thing that Kings, lords, and emperors get when they got rich and powerful? A fucking harem.",
+                  "score": 19
+                },
+                {
+                  "quote": "Because they can",
+                  "score": 4
+                },
+                {
+                  "quote": "Most men like younger women. If you have money, even when you keep your hands to yourself, young, hot ladies will throw themselves at you. Everywhere. I've seen enough to know…",
+                  "score": 2
+                },
+                {
+                  "quote": "They probably didn't work so hard to just have one mate.",
+                  "score": 1
+                },
+                {
+                  "quote": "They feel they've outgrown their wife, can do better for themselves with a younger hotter babe",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhd3pk",
+          "title": "Notorious facebook user: MENG L LYE",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhd3pk/notorious_facebook_user_meng_l_lye/",
+          "score": 0,
+          "num_comments": 0,
+          "created_at": "2026-12-10T07:39:24.722000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhd3pk",
+            "post_title": "Notorious facebook user: MENG L LYE",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhiw2e",
+          "title": "Wu-Tang Clan live on Youtube",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhiw2e/wutang_clan_live_on_youtube/",
+          "score": 0,
+          "num_comments": 0,
+          "created_at": "2026-12-10T13:36:31.101000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhiw2e",
+            "post_title": "Wu-Tang Clan live on Youtube",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhcuop",
+          "title": "Excessive waiting times to see subsidised medical specialist in public hospital is incompatible with new healthierSG (capitation model) ethos: CEO KPI should be to reduce the pte Vs subsidised waiting time discrepancy to 10% max.",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yhcuop/excessive_waiting_times_to_see_subsidised_medical/",
+          "score": 0,
+          "num_comments": 0,
+          "created_at": "2026-12-10T07:22:49.074000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yhcuop",
+            "post_title": "Excessive waiting times to see subsidised medical specialist in public hospital is incompatible with new healthierSG (capitation model) ethos: CEO KPI should be to reduce the pte Vs subsidised waiting time discrepancy to 10% max.",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yha92v",
+          "title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yha92v/average_salary_from_work_in_singapore_to_reach/",
+          "score": 0,
+          "num_comments": 30,
+          "created_at": "2026-12-10T04:46:19.426000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yha92v",
+            "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Users express disappointment about being below median salary and skepticism about the statistics, citing concerns that the data includes inflated figures like employer CPF and bonuses while failing to address wealth inequality. The tone suggests discontent with income metrics and distrust of the narrative presented.",
+              "quotes": [
+                {
+                  "quote": "I was quite surprised median degree is > 9 k though. I'm under median. Sad.",
+                  "score": 9
+                },
+                {
+                  "quote": "Sad.",
+                  "score": 1
+                },
+                {
+                  "quote": "Income inequality might shrink. But wealth inequality may not. But I guess this sub is too dumb to come up a reasonable critique of this propaganda piece.",
+                  "score": 18
+                },
+                {
+                  "quote": "These stats always add in employee cpf, EMPLOYER cpf, variable EOY bonuses and other cash benefits. Take with a huge grain of salt.",
+                  "score": 4
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "One user sees the salary report as an opportunity to initiate pay negotiations with their employer, displaying casual and practical optimism rather than enthusiasm.",
+              "quotes": [
+                {
+                  "quote": "Looks like I'm below average salary and just in time for my conversation with my boss on pay adjustment. Let me go ask for more money",
+                  "score": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1ygtkln",
+          "title": "Unpopular opinion: Time for SG to stop private insurance freeloading on Medishield by requiring 30% copayment?",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1ygtkln/unpopular_opinion_time_for_sg_to_stop_private/",
+          "score": 0,
+          "num_comments": 9,
+          "created_at": "2026-12-09T16:04:32.209000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1ygtkln",
+            "post_title": "Unpopular opinion: Time for SG to stop private insurance freeloading on Medishield by requiring 30% copayment?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "There is a passing concern about medical inflation trends without strong emotional intensity or urgency expressed.",
+              "quotes": [
+                {
+                  "quote": "With spiralling medical inflation, it's only a matter of time",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear frustration is expressed about the burden of copayments falling disproportionately on younger people and the unfair extraction from those dependent on Medishield.",
+              "quotes": [
+                {
+                  "quote": "Asking for 30% co-payment is basically just asking the young to pay more medical bills of their parents.",
+                  "score": 8
+                },
+                {
+                  "quote": "it's not an issue for those not built on medishield. but those built on medishield is really extracting a disproportionate chunk out",
+                  "score": -3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yh743t",
+          "title": "Wasian offended that nobody believe she went Hwa Chong?",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yh743t/wasian_offended_that_nobody_believe_she_went_hwa/",
+          "score": 0,
+          "num_comments": 6,
+          "created_at": "2026-12-10T01:58:18.962000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yh743t",
+            "post_title": "Wasian offended that nobody believe she went Hwa Chong?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Commenters express strong annoyance and dismissiveness about the focus on school credentials, using vulgar language ('cb fuck') and blunt criticism ('lousy school'). The frustration is directed at the perceived shallowness of caring about which school someone attended.",
+              "quotes": [
+                {
+                  "quote": "It's not that I don't believe her, it's that I just don't care",
+                  "score": 16
+                },
+                {
+                  "quote": "Must be a lousy school",
+                  "score": 3
+                },
+                {
+                  "quote": "Who the shallow cb fuck cares about school?",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "singaporefi",
+      "posts_analyzed": 3,
+      "comments_analyzed": 51,
+      "top_posts": [
+        {
+          "id": "t3_1yh6srb",
+          "title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yh6srb/private_mortgage_rate_inching_back_to_hdb/",
+          "score": 9,
+          "num_comments": 26,
+          "created_at": "2026-12-10T01:41:45.515000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yh6srb",
+            "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "A casual hope that mortgage rates will decrease before 2028, expressed with a simple emoji rather than deep anxiety about financial impact.",
+              "quotes": [
+                {
+                  "quote": "Hopefully rates come down before 2028 📉",
+                  "score": 2
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear annoyance at people bragging about their low mortgage rate locks, with Singaporean colloquialism 'jialat lo' (things are bad) expressing noticeable irritation at others' boasting behavior.",
+              "quotes": [
+                {
+                  "quote": "Also love how people here all wanna Hao Lian how they lock in 1%+ rates for XYZ years haha.",
+                  "score": 2
+                },
+                {
+                  "quote": "jialat lo...",
+                  "score": 0
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Enthusiastic celebration of successfully securing low mortgage rates, with multiple users expressing excitement about timing the market bottom perfectly, shown through emphatic language like 'heng', 'lmao', and 'Love it'.",
+              "quotes": [
+                {
+                  "quote": "Managed to get 1.85% 2 years just in the nick of time",
+                  "score": 11
+                },
+                {
+                  "quote": "1.55% 3 year Feb 2026 timed the market bottom lmao",
+                  "score": 8
+                },
+                {
+                  "quote": "heng had 1.4% in August for 3 years",
+                  "score": 1
+                },
+                {
+                  "quote": "Love it",
+                  "score": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yhg3eb",
+          "title": "Consideration using srs to buy amundi world etf using POEMS",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yhg3eb/consideration_using_srs_to_buy_amundi_world_etf/",
+          "score": 4,
+          "num_comments": 17,
+          "created_at": "2026-12-10T11:01:19.461000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yhg3eb",
+            "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "Concern about potential issues with a new ETF product, including liquidity and tracking error, expressed as a cautionary note rather than deep anxiety.",
+              "quotes": [
+                {
+                  "quote": "However, XWR is still fairly new, and there's likely issues with bid/ask spread, liquidity and tracking error for now.",
+                  "score": 3
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear frustration with limited investment options, fee structures, and administrative inconveniences in SRS investment platforms, with multiple specific complaints about constraints and inefficiencies.",
+              "quotes": [
+                {
+                  "quote": "I only use CPF OA to buy because as of now there are no alternatives.",
+                  "score": 3
+                },
+                {
+                  "quote": "Or put a bigger amount for each buy to make the fees lesser percentage which I don't like as I like to make more different txn getting better average price since now is bear market.",
+                  "score": 1
+                },
+                {
+                  "quote": "Cash Plus has this requirement every quarter must have trade else charge you fees.",
+                  "score": 2
+                },
+                {
+                  "quote": "if Cash Plus you use SRS you need to top-up cash first then later they refund you back after they deduct SRS successfully.",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yhe5n3",
+          "title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yhe5n3/18yearold_with_100k_inheritance_hysa_or_better/",
+          "score": 0,
+          "num_comments": 11,
+          "created_at": "2026-12-10T08:51:17.703000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yhe5n3",
+            "post_title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is clear concern about the 18-year-old's ability to resist spending temptation and manage the inheritance wisely. Multiple comments express worry about impulsive spending and the challenges of financial discipline at a young age.",
+              "quotes": [
+                {
+                  "quote": "I don't think it is a good idea to put into HYSA, and then this 18 yo can just go ham spending it.",
+                  "score": 7
+                },
+                {
+                  "quote": "At a young age, the temptation to spent the money is real and to resist it is challenging.",
+                  "score": 2
+                },
+                {
+                  "quote": "I'm not planning on letting them touch it anytime soon, as they'll probably blow it on something stupid.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "A brief compassionate message expresses hope for emotional wellbeing, though it is secondary to the main financial discussion and lacks strong conviction or enthusiasm.",
+              "quotes": [
+                {
+                  "quote": "I hope you and your sibling are coping emotionally.. please take care 🙏",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "all_quotes": {
+    "fears": [
+      {
+        "text": "If the government made the announcement on a comprehensive new underground express train service today, chances are it would only come online in the 2040s.",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I sincerely believe that at some point, personal data protection would no longer be necessary since eventually all will become public data.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 180,
+        "intensity": "strong"
+      },
+      {
+        "text": "if they have flight data, they already have your passport number, DOB, gender, citizenship etc. There is enough there to pull off impersonation scams, including resetting your password with any service that doesn't use two-factor authentication (2FA).",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "I'm mildly worried if it was an insecure API that was exposed to the world. I'm extremely worried if it was a technical bug and access to servers was gained some other way.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "There will probably be a policy and approach shift in terms of how data is handled moving forward because we have to accept that no company can ensure total protection of data in this day and age.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 59,
+        "intensity": "strong"
+      },
+      {
+        "text": "Can't imagine the after effects now. I'd just want to move back to SG or never go out if I had to be in MY for work",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 16,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Mys is so nice, chill and affordable but these robberies are really scary.",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "if someone I know spots me there, rumours will still fly even if I'm completely innocent",
+        "post_id": "t3_1yhcec2",
+        "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+        "subreddit": "singapore",
+        "score": 104,
+        "comment_score": 27,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I only go with my girlfriend or not at all. Both overseas and locally.",
+        "post_id": "t3_1yhcec2",
+        "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+        "subreddit": "singapore",
+        "score": 104,
+        "comment_score": 12,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Looks like mcd ice cream cups lol. Well hopefully we can do better and BYOC instead in future.",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "So far the only person I've noticed in SG wearing smart glasses was a property agent, and my opinion towards property agents notwithstanding, when you think about what they do and where they go, that's pretty concerning.",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 17,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Ive already heard of people working in sensitive environment getting smart glasses, using company benefits somemore.",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Gradually going the way of HK",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "The BTO flats have been decreasing in living space and are ridiculously small to raise a family in. 1 kid maybe, 2? And that's even before factoring the ludicrous cost.",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 23,
+        "intensity": "moderate"
+      },
+      {
+        "text": "The problem is that their grandstanding locks in beliefs in the people below them. While it might be convenient for them to stay in power with a scapegoat, the ignored side effects are huge. For one, it locks the other party into a \"confirmed enemy\" of Indonesia, even if the scapegoat did nothing wrong, which means that once in a while, their public will \"attack the enemy\" and cause trouble, from something that is only from their end but they don't know because they have been fed the lies for too long. And think it through. Their government is not going to stay in power until they are all 80 or 90 years old, sooner or later, the younger generation are going to take over. The same younger generation that for decades have been fed the line that Singapore is Indonesia's enemy and they would not know that it was mostly manipulation from their own side, so now you have a self-righteous government that is hostile to you thinking that you sabotaged them in the past. A stable ASEAN is good, but these games are setting up a time bomb for the future.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 14,
+        "intensity": "strong"
+      },
+      {
+        "text": "Thanks!! cause i cant find any info of this course online. Not sure what we will be doing",
+        "post_id": "t3_1ygudik",
+        "post_title": "SIM Cyber course laptop recommendation",
+        "subreddit": "askSingapore",
+        "score": 8,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "I'm also worried that if I stay for another few years and the company eventually goes under, it'll be even harder for me to find something decent.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Part of me feels like that's exactly what I want to do, but another part of me doubts whether I can handle it after being away from the corporate environment for so long.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Just looking at some of the JDs makes me nervous tbh.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Even if you manage to get the port onto a local VM with a dedicated GPU, the latency the whole chain would add to your experience will make it not worth it at all.",
+        "post_id": "t3_1yhjw9j",
+        "post_title": "What's the best website for full cloud gaming PCs?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Youre gonna have to rent a \"nasa\" PC to go past 30 fps without FG, which btw makes it look smooth but only increases latency and input delay.",
+        "post_id": "t3_1yhjw9j",
+        "post_title": "What's the best website for full cloud gaming PCs?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Too much sensation, uncomfortable/unfamiliar sensations, or even being asked to move on from an activity that they are really enjoying can trigger meltdowns or cause distress.",
+        "post_id": "t3_1yhgcif",
+        "post_title": "experience teaching primary school kids with autism",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "A child in primary school might not be able to regulate their emotions well yet.",
+        "post_id": "t3_1yhgcif",
+        "post_title": "experience teaching primary school kids with autism",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "They won't prioritise your place, usually juggling like 10 worksites or sth Only you will prioritise your place.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "reno is an anxiety-inducing experience as it is but having this timetable in my head is really reassuring",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I really hope the shipping makes through 😭😭😭",
+        "post_id": "t3_1yhj7af",
+        "post_title": "Third Party Courier Service (US to SG)",
+        "subreddit": "askSingapore",
+        "score": 1,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "i wont be surprised if he is bricked up from receiving free hair cuts from \"minors\".. guy looks way too excited, like some fetish.. and his creepy ass comment \"his 13 years old, you know getting even younger\" da heck is that supposed to mean..",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "wonder why SG has been getting hit by so many cyber security attacks recently... seems like SG is in cyber warfare now? i suspect someone out there is trying to wage cyber warfare against our infrastructure.. indonesia??",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "because ai has gotten so good that you can deploy a swarm of them to attack every internet exposed system in a matter of seconds. the era of the hackerman wearing mask smashing keyboard at their black and green terminal is over, everything is automated now",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "But his first wife died of \"illness\"",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": -7,
+        "intensity": "mild"
+      },
+      {
+        "text": "Nothing is enough in this world until you recognize that you have enough. Cheating is common everywhere, whether or not you're successful. If you have a mind that you're not content, with your wife, husband's, girlfriends, boyfriends, it's only a matter of time.",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "With spiralling medical inflation, it's only a matter of time",
+        "post_id": "t3_1ygtkln",
+        "post_title": "Unpopular opinion: Time for SG to stop private insurance freeloading on Medishield by requiring 30% copayment?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "Hopefully rates come down before 2028 📉",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "However, XWR is still fairly new, and there's likely issues with bid/ask spread, liquidity and tracking error for now.",
+        "post_id": "t3_1yhg3eb",
+        "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 3,
+        "intensity": "mild"
+      },
+      {
+        "text": "I don't think it is a good idea to put into HYSA, and then this 18 yo can just go ham spending it.",
+        "post_id": "t3_1yhe5n3",
+        "post_title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 7,
+        "intensity": "moderate"
+      },
+      {
+        "text": "At a young age, the temptation to spent the money is real and to resist it is challenging.",
+        "post_id": "t3_1yhe5n3",
+        "post_title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I'm not planning on letting them touch it anytime soon, as they'll probably blow it on something stupid.",
+        "post_id": "t3_1yhe5n3",
+        "post_title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "moderate"
+      }
+    ],
+    "frustrations": [
+      {
+        "text": "For all the faults of the MRT, the slowness does not get discussed enough. The people in charge seem to think that Singaporeans have nothing to do besides go to and from the workplace and that they should be okay spending 2 hours daily on the MRT.",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 185,
+        "intensity": "strong"
+      },
+      {
+        "text": "Exactly, I spent 2 hours a day commuting; can you blame me for wanting a faster rail commute?",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 74,
+        "intensity": "strong"
+      },
+      {
+        "text": "2 hours is 2 hours. It's unacceptable in such a small country.",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 50,
+        "intensity": "strong"
+      },
+      {
+        "text": "Jesus H Christ. We're paying the price so that LTA's leadership never need to answer for another MRT breakdown.",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 7,
+        "intensity": "strong"
+      },
+      {
+        "text": "They would rather price you out with the car prices & mediocre travel times on public transport than making your commute a more pleasant experience",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 51,
+        "intensity": "strong"
+      },
+      {
+        "text": "We build the fast commuting infra... for cars",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 26,
+        "intensity": "strong"
+      },
+      {
+        "text": "Look, if the MRT Corp and LTA had built passing loops at several stations in the 1980s, all of this wouldn't be necessary, just saying…",
+        "post_id": "t3_1yh49j7",
+        "post_title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+        "subreddit": "singapore",
+        "score": 196,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "No credit card or banking details were compromised. The bar is really low these days lol",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 133,
+        "intensity": "strong"
+      },
+      {
+        "text": "PDPC still busy monitoring, then dishing out ikan bilis penalties of few cents per affected customer. Might as well remove the bar altogether and stop pretending that they care.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 16,
+        "intensity": "strong"
+      },
+      {
+        "text": "Always cheaper to leak data than to hire cybersecurity team 😂😂",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 15,
+        "intensity": "strong"
+      },
+      {
+        "text": "Losing your booking details is crazy, a bad actor can cancel your flight",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 12,
+        "intensity": "strong"
+      },
+      {
+        "text": "More leaks than the fucking Titanic",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 39,
+        "intensity": "strong"
+      },
+      {
+        "text": "Eh yes you can - it is ridiculous how often this is happening in Singapore. I have accounts in many other countries- interestingly it's always a Singapore company sending the sorry we got hacked email. The reason is simple: it's cost of doing business- it's cheaper to get hacked than investing in secure infrastructure.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "We were promised the cure to cancer. Instead we get identity theft and scams.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 26,
+        "intensity": "strong"
+      },
+      {
+        "text": "You will own nothing and love it. You have no privacy and love it.",
+        "post_id": "t3_1yhej4u",
+        "post_title": "Cybersecurity incident at Changi Airport",
+        "subreddit": "singapore",
+        "score": 164,
+        "comment_score": 64,
+        "intensity": "strong"
+      },
+      {
+        "text": "How are we only now hearing about this? An ambassador getting robbed in the country he is based in should be national news the next day. But we are hearing about this after months??",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 44,
+        "intensity": "moderate"
+      },
+      {
+        "text": "if ordinary guys the PDRM sometimes just no action or just drag their feet.",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 9,
+        "intensity": "moderate"
+      },
+      {
+        "text": "the illicit places usually give pretty lousy or at best inconsistent massages",
+        "post_id": "t3_1yhcec2",
+        "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+        "subreddit": "singapore",
+        "score": 104,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "They're usually much more expensive than the illicit places",
+        "post_id": "t3_1yhcec2",
+        "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+        "subreddit": "singapore",
+        "score": 104,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Imagine thinking they are meeting some chiobu then become a dinobu massage them",
+        "post_id": "t3_1yhcec2",
+        "post_title": "Jail, fine for masseuse who used female colleagues' lingerie photos to lure clients",
+        "subreddit": "singapore",
+        "score": 104,
+        "comment_score": 21,
+        "intensity": "moderate"
+      },
+      {
+        "text": "This kind always leak from the top after i cycle home",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Plastic bags are useless, they always spill inside it… i rather they give raffia strings or cords",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "better be good for how much they charge 😡",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Gimme back the plastic bag pls... Lmao.",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Food was meh, prices were high.",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 34,
+        "intensity": "moderate"
+      },
+      {
+        "text": "That mall itself is mostly dead.",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 34,
+        "intensity": "moderate"
+      },
+      {
+        "text": "The shops turnover also quite high.",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "That corner is so odd. You won't even know it's there unless you know to look for it. Badly design mall by HDB for sure. Most of the HDB malls are kinda crap if I'm honest.",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Imaging getting sewage smell seeping in your bread and you eat it. Abit wtf also",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Can't understand why the Old Mkt cum Hawker Centre was torn down for a relatively lifeless n sterile mall",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 7,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Government will convene a task force - Authorities can use smart glasses - Public use of smart glasses will be illegal - There will be no enforcement - Law will apply only when you are caught - We will become a hub for smart glasses in SEA",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 71,
+        "intensity": "strong"
+      },
+      {
+        "text": "The word is monitor",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 9,
+        "intensity": "strong"
+      },
+      {
+        "text": "I don't trust anyone with thick rimmed glasses anymore",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "Didn't we hear this for the past few years with the percentage slowly going down? At what point can we consider it not to be a \"small percentage\"? 50%?",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 40,
+        "intensity": "strong"
+      },
+      {
+        "text": "I'd like to see them really address some underlying problems. They can build shitloads of community care apartments but if they don't address the quality of the services provided, it makes no sense for the elderly to buy them. The rates they charge for services is quite high and only the first project was fully taken up. Recent launches were below 1 in terms of subscription rate. Iirc the total cost of the services were few tens of thousands and there was still an incident of an elderly falling at home, pressing the bell and nobody heard her. She had to drag herself to her front door and neighbour had to save her. What's the point of spending hard earned retirement funds on that then? Might as well stay in a normal 2rm without paying for the services if they don't even come save u when sth happens. Same thing for singles subscription rate, i remember subscription rates of 7+, now they quoted 8.8 in the article, seems like nothing has been getting better at all. 🤷🏻‍♀️",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 15,
+        "intensity": "strong"
+      },
+      {
+        "text": "??? According to HDB resale price index, Q4 2019 131.5 Baseline Q4 2020 138.1 +5.0% Q4 2021 155.7 +18.4% Q4 2022 171.9 +30.7% Q4 2023 180.4 +37.2% Q4 2024 197.9 +50.5% Q4 2025 203.6 +54.8% Q3 2026 202.5 +54.0% Less than 1% drop this year, well done!! 👏 Should've done the salary increment earlier.",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 10,
+        "intensity": "strong"
+      },
+      {
+        "text": "I'll believe it when the ratio drop. Based on the current situation. Single applicant rate kept going up as the number of singles eligible continues to outpace the number of 2-room flats being built. Not forgetting a section of 2 rooms is reserved for the elderly.",
+        "post_id": "t3_1yhfovm",
+        "post_title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+        "subreddit": "singapore",
+        "score": 52,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Almost every day during the rainy season, 3x in the last 1 week",
+        "post_id": "t3_1yhfc77",
+        "post_title": "Fallen tree along Rail Corridor, near Buona Vista",
+        "subreddit": "singapore",
+        "score": 51,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Indonesia is seriously in need of money and their government is desperate and frustrated with their own mounting issues. So, when a small neighbour like Singapore complained about their haze, it seemed to trigger them. They are just flexing and diverting Indonesians attention to Singapore instead of their own economy and problems. For Singapore, we just do our part and move on. We have no time for a temperamental big baby. We need to find money ourselves too.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 53,
+        "intensity": "strong"
+      },
+      {
+        "text": "Basically that's the issue that they are trying to solve. Companies are off shoring their businesses here and booking $$$ here. On their end, they need money because of his policies that are basically a money sink.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 35,
+        "intensity": "strong"
+      },
+      {
+        "text": "Prabo's administration have already tried to blame their potential stock market delisting on us, plus tried to hold us responsible for their smog.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 14,
+        "intensity": "strong"
+      },
+      {
+        "text": "Even I wonder what use is there for career coaches.",
+        "post_id": "t3_1yh2y0m",
+        "post_title": "Finding a job, Experience with career coach",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 3,
+        "intensity": "mild"
+      },
+      {
+        "text": "RAM and SSD prices went up very sharply in the past 2 years thanks to AI.",
+        "post_id": "t3_1ygudik",
+        "post_title": "SIM Cyber course laptop recommendation",
+        "subreddit": "askSingapore",
+        "score": 8,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "the fortune card ones are way rarer",
+        "post_id": "t3_1yhg298",
+        "post_title": "Coin-operated weighing machine",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 3,
+        "intensity": "mild"
+      },
+      {
+        "text": "yea. that's the problem with working in sme for so long. I've pretty much lost touch with the industry and everyone in it, so I barely have any connections to begin with.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I feel like that's putting me at quite a disadvantage when it comes to making a career switch now.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "corporate banking credit - a bit routine and mundane after awhile",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Seems like I don't really have any options then :/",
+        "post_id": "t3_1yhjw9j",
+        "post_title": "What's the best website for full cloud gaming PCs?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "since I don't currently own a TV or a monitor and it would be a hassle to set up",
+        "post_id": "t3_1yhjw9j",
+        "post_title": "What's the best website for full cloud gaming PCs?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "My experience with the 4-5 quotes I've received from IDs has not been the case, their margins look to averaging 30-40% with some refusing to take any projects below 60K.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": -2,
+        "intensity": "strong"
+      },
+      {
+        "text": "I wasn't given the chance to opt in for OCS given it was a SBF and it had passed the timeframe, no choice there.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Doesn't change the fact that I won't be there to oversee for the full Monday to Friday however.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": -1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Look nice, but functionality is a bit lacking. The issues come from maintenance later, everything is boxed up nicely but no access work.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Why he haven't go in changi sia",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 41,
+        "intensity": "strong"
+      },
+      {
+        "text": "When jail",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 34,
+        "intensity": "strong"
+      },
+      {
+        "text": "Stop giving this attention hoe the attention he seeks",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 31,
+        "intensity": "strong"
+      },
+      {
+        "text": "Istg people just dumb af or seem to forget what he got convicted for.",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 10,
+        "intensity": "strong"
+      },
+      {
+        "text": "WTH is wrong with this guy?",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Sure but he's definitely baiting people's reaction.",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "He's a convicted child sex offender jailed in the US for grooming a 14yo and possessing child p0rn, then re-arrested for violating parole. Any normal guy doing this is fine. A convicted child groomer seeking out a 15yo and now a 13yo? That's the problem.",
+        "post_id": "t3_1yhc4ux",
+        "post_title": "Amos Yee gets his 2nd free haircut from a minor — first a 15yo, now a 13yo (\"getting even younger\")",
+        "subreddit": "SingaporeRaw",
+        "score": 26,
+        "comment_score": 9,
+        "intensity": "strong"
+      },
+      {
+        "text": "My senior once said, our pay is so much vs their bribe. Still got to share with the other PO that I patrol with. $50 divide by 2 is $25 each. So little not worth it",
+        "post_id": "t3_1yhb5qa",
+        "post_title": "Chinese national charged a second time with offering $50 bribe to ICA officer",
+        "subreddit": "SingaporeRaw",
+        "score": 23,
+        "comment_score": 19,
+        "intensity": "moderate"
+      },
+      {
+        "text": "So cheap. Guess it works in China.",
+        "post_id": "t3_1yhb5qa",
+        "post_title": "Chinese national charged a second time with offering $50 bribe to ICA officer",
+        "subreddit": "SingaporeRaw",
+        "score": 23,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Initial checks have confirmed that personal data of about 1.7 million passengers tied to flight bookings, including passport information, has been exfiltrated, the company added. This should be the fucking headline or lead paragraph, not near the end of the news update.",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 18,
+        "intensity": "strong"
+      },
+      {
+        "text": "How do they know no credit card info was taken?",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "They cheat because they haven't had all the women they want yet.",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 50,
+        "intensity": "strong"
+      },
+      {
+        "text": "What a stupid title. Having it all means having a wife, kids, and as many mistresses as they can keep up with, to many guys.",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 23,
+        "intensity": "strong"
+      },
+      {
+        "text": "What's the first thing that Kings, lords, and emperors get when they got rich and powerful? A fucking harem.",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 19,
+        "intensity": "strong"
+      },
+      {
+        "text": "Because they can",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "Most men like younger women. If you have money, even when you keep your hands to yourself, young, hot ladies will throw themselves at you. Everywhere. I've seen enough to know…",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "They probably didn't work so hard to just have one mate.",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "They feel they've outgrown their wife, can do better for themselves with a younger hotter babe",
+        "post_id": "t3_1yhbyyl",
+        "post_title": "Why do successful men cheat, even when they seemingly have it all?",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I was quite surprised median degree is > 9 k though. I'm under median. Sad.",
+        "post_id": "t3_1yha92v",
+        "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 9,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Sad.",
+        "post_id": "t3_1yha92v",
+        "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Income inequality might shrink. But wealth inequality may not. But I guess this sub is too dumb to come up a reasonable critique of this propaganda piece.",
+        "post_id": "t3_1yha92v",
+        "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 18,
+        "intensity": "moderate"
+      },
+      {
+        "text": "These stats always add in employee cpf, EMPLOYER cpf, variable EOY bonuses and other cash benefits. Take with a huge grain of salt.",
+        "post_id": "t3_1yha92v",
+        "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Asking for 30% co-payment is basically just asking the young to pay more medical bills of their parents.",
+        "post_id": "t3_1ygtkln",
+        "post_title": "Unpopular opinion: Time for SG to stop private insurance freeloading on Medishield by requiring 30% copayment?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 8,
+        "intensity": "moderate"
+      },
+      {
+        "text": "it's not an issue for those not built on medishield. but those built on medishield is really extracting a disproportionate chunk out",
+        "post_id": "t3_1ygtkln",
+        "post_title": "Unpopular opinion: Time for SG to stop private insurance freeloading on Medishield by requiring 30% copayment?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": -3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "It's not that I don't believe her, it's that I just don't care",
+        "post_id": "t3_1yh743t",
+        "post_title": "Wasian offended that nobody believe she went Hwa Chong?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 16,
+        "intensity": "strong"
+      },
+      {
+        "text": "Must be a lousy school",
+        "post_id": "t3_1yh743t",
+        "post_title": "Wasian offended that nobody believe she went Hwa Chong?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "Who the shallow cb fuck cares about school?",
+        "post_id": "t3_1yh743t",
+        "post_title": "Wasian offended that nobody believe she went Hwa Chong?",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Also love how people here all wanna Hao Lian how they lock in 1%+ rates for XYZ years haha.",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "jialat lo...",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I only use CPF OA to buy because as of now there are no alternatives.",
+        "post_id": "t3_1yhg3eb",
+        "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Or put a bigger amount for each buy to make the fees lesser percentage which I don't like as I like to make more different txn getting better average price since now is bear market.",
+        "post_id": "t3_1yhg3eb",
+        "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Cash Plus has this requirement every quarter must have trade else charge you fees.",
+        "post_id": "t3_1yhg3eb",
+        "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "if Cash Plus you use SRS you need to top-up cash first then later they refund you back after they deduct SRS successfully.",
+        "post_id": "t3_1yhg3eb",
+        "post_title": "Consideration using srs to buy amundi world etf using POEMS",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 2,
+        "intensity": "moderate"
+      }
+    ],
+    "optimism": [
+      {
+        "text": "He was damn lucky seriously. Easily could have been dead",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 44,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Lucky man.",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 16,
+        "intensity": "moderate"
+      },
+      {
+        "text": "This guy is super nice to everyone, humble as they come. One of the best diplomat that we have.",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 33,
+        "intensity": "moderate"
+      },
+      {
+        "text": "My spouse said the same thing about him. No airs and really nice guy.",
+        "post_id": "t3_1yh4o1c",
+        "post_title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+        "subreddit": "singapore",
+        "score": 123,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Bro doing gods work",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Love this series (if there are others) looking forward to the next cup",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Try toast box one, it's one of the best",
+        "post_id": "t3_1yhbbk3",
+        "post_title": "Disposable Drink Container Review 1: Koufu Hot Beverage",
+        "subreddit": "singapore",
+        "score": 90,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Actually don't mind that it's a quieter mall compared to others in the same area",
+        "post_id": "t3_1yh7rhp",
+        "post_title": "Hougang restaurant accused of misusing celebrities' images to promote ginger duck",
+        "subreddit": "singapore",
+        "score": 79,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "Yes! Finally!",
+        "post_id": "t3_1ygu6j8",
+        "post_title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 11,
+        "intensity": "mild"
+      },
+      {
+        "text": "\"Confirmed enemy\" means lesser in this day and age because people are more internet savvy and better educated. You will always have your MAGA equivalent in other countries. Heck in Singapore you also have these folks. But seeing the riots and protests in Indonesia from the younger gen means that this shit isn't working as well like last time.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Nah we won't trade war one. It's mainly political posturing especially if their gahmen is under pressure",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 48,
+        "intensity": "moderate"
+      },
+      {
+        "text": "This. Most of the political posturing is to keep up appearances. They are like non-venomous snakes trying to look vicious. They don't have bite, and even if they tried, the only harm will be to themselves.",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 20,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Odd, yet here we are going on fine through Indonesia tantrums. Guess our benchmark for \"won't know how\" is pretty high",
+        "post_id": "t3_1yh4kr6",
+        "post_title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+        "subreddit": "singapore",
+        "score": 46,
+        "comment_score": 15,
+        "intensity": "moderate"
+      },
+      {
+        "text": "They did help a lot in my resume and gave good tips on doing interview. I managed to get a job in 4 months by following the tips and advices that I learnt from the career coach during the sessions.",
+        "post_id": "t3_1yh2y0m",
+        "post_title": "Finding a job, Experience with career coach",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 26,
+        "intensity": "strong"
+      },
+      {
+        "text": "i think i still see those coin ones at some older malls and near pasar malam spots",
+        "post_id": "t3_1yhg298",
+        "post_title": "Coin-operated weighing machine",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 3,
+        "intensity": "mild"
+      },
+      {
+        "text": "I think the one at Kovan might still be there",
+        "post_id": "t3_1yhg298",
+        "post_title": "Coin-operated weighing machine",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "Comparison is the thief of joy. Don't worry, you're still young. Life is not a race.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 8,
+        "intensity": "moderate"
+      },
+      {
+        "text": "It's actually my passion. I do my own investing as well and enjoy digging into companies, understanding their businesses and figuring out whether they're worth investing in.",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 6,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I'm of the view that there's much intangible benefit from the qualification; it's been really rigorous and has already shaped how I've viewed markets/ finance. think the knowledge and breadth of the curriculum is in and of itself rewarding and something worth pursuing",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Really appreciate the encouragement!",
+        "post_id": "t3_1yheven",
+        "post_title": "30M, feeling quite lost career-wise. Too late to switch?",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Start slow, give the child and yourself lots of grace and compassion while you are getting used to each other! You got this!",
+        "post_id": "t3_1yhgcif",
+        "post_title": "experience teaching primary school kids with autism",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Very responsive and responsible.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "So touched.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Just completed my reno. No regrets.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Satisfied with the outcome.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "having this timetable in my head is really reassuring",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "We had a timeline of 10 weeks, he delivered in 8.",
+        "post_id": "t3_1yh3x8v",
+        "post_title": "BTO Reno: PM + Contractor suggestions?",
+        "subreddit": "askSingapore",
+        "score": 2,
+        "comment_score": 0,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Zero issues, they are a legit company",
+        "post_id": "t3_1yhj7af",
+        "post_title": "Third Party Courier Service (US to SG)",
+        "subreddit": "askSingapore",
+        "score": 1,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Been using them for years",
+        "post_id": "t3_1yhj7af",
+        "post_title": "Third Party Courier Service (US to SG)",
+        "subreddit": "askSingapore",
+        "score": 1,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Heng my changi rewards point still there",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 13,
+        "intensity": "mild"
+      },
+      {
+        "text": "Can redeem free parking 😁",
+        "post_id": "t3_1yheii5",
+        "post_title": "Jialat Changi Airport hit by cybersecurity incident",
+        "subreddit": "SingaporeRaw",
+        "score": 18,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "Looks like I'm below average salary and just in time for my conversation with my boss on pay adjustment. Let me go ask for more money",
+        "post_id": "t3_1yha92v",
+        "post_title": "Average salary from work in Singapore to reach S$7,000 in 2027 as income inequality shrinks",
+        "subreddit": "SingaporeRaw",
+        "score": 0,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "Managed to get 1.85% 2 years just in the nick of time",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "1.55% 3 year Feb 2026 timed the market bottom lmao",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 8,
+        "intensity": "strong"
+      },
+      {
+        "text": "heng had 1.4% in August for 3 years",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Love it",
+        "post_id": "t3_1yh6srb",
+        "post_title": "private mortgage rate inching back to HDB mortgage rate 2.6% after 3Q25-3Q26 low",
+        "subreddit": "singaporefi",
+        "score": 9,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "I hope you and your sibling are coping emotionally.. please take care 🙏",
+        "post_id": "t3_1yhe5n3",
+        "post_title": "18-year-old with $100k inheritance – HYSA or better alternatives?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "mild"
+      }
+    ]
+  },
+  "thematic_clusters": [
+    {
+      "topic": "MRT Slowness Sparks Faster Rail Alternatives Debate",
+      "engagement_score": 196,
+      "dominant_emotion": "frustration",
+      "sample_posts": [
+        {
+          "title": "What If We Built A Faster Rail-based Alternative to the MRT: The Express Rail Transit (ERT), a Non-Credible Transit Solution",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh49j7/what_if_we_built_a_faster_railbased_alternative/"
+        }
+      ],
+      "entities": [
+        "MRT",
+        "LTA",
+        "ERT",
+        "Public Transport",
+        "Rail Infrastructure"
+      ]
+    },
+    {
+      "topic": "Changi Airport Cybersecurity Breach and Data Privacy",
+      "engagement_score": 182,
+      "dominant_emotion": "fear",
+      "sample_posts": [
+        {
+          "title": "Cybersecurity incident at Changi Airport",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhej4u/cybersecurity_incident_at_changi_airport/"
+        },
+        {
+          "title": "Jialat Changi Airport hit by cybersecurity incident",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yheii5/jialat_changi_airport_hit_by_cybersecurity/"
+        },
+        {
+          "title": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses",
+          "url": "https://www.reddit.com/r/singapore/comments/1ygu6j8/singapore_to_review_regulatory_frameworks_amid/"
+        }
+      ],
+      "entities": [
+        "Changi Airport",
+        "PDPC",
+        "Cybersecurity",
+        "Personal Data",
+        "2FA"
+      ]
+    },
+    {
+      "topic": "Singapore Envoy Testifies About Violent Malaysia Robbery",
+      "engagement_score": 123,
+      "dominant_emotion": "fear",
+      "sample_posts": [
+        {
+          "title": "'Sweetheart, don't come in': S'pore envoy testifies about ordeal, struggle during Bangsar gang robbery",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh4o1c/sweetheart_dont_come_in_spore_envoy_testifies/"
+        }
+      ],
+      "entities": [
+        "MFA",
+        "Bangsar",
+        "Malaysia",
+        "Personal Safety"
+      ]
+    },
+    {
+      "topic": "BTO Record Flats Launched for Singles and Seniors",
+      "engagement_score": 61,
+      "dominant_emotion": "optimism",
+      "sample_posts": [
+        {
+          "title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+          "url": "https://www.reddit.com/r/singapore/comments/1yhfovm/20000_bto_flats_to_be_launched_in_2027_record/"
+        },
+        {
+          "title": "BTO Reno: PM + Contractor suggestions?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yh3x8v/bto_reno_pm_contractor_suggestions/"
+        }
+      ],
+      "entities": [
+        "BTO",
+        "HDB",
+        "Housing",
+        "Singles",
+        "Seniors",
+        "Two-Room Flexi"
+      ]
+    },
+    {
+      "topic": "Singapore Indonesia Trade War Risk and Regional Tensions",
+      "engagement_score": 46,
+      "dominant_emotion": "fear",
+      "sample_posts": [
+        {
+          "title": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+          "url": "https://www.reddit.com/r/singapore/comments/1yh4kr6/is_jakarta_on_the_brink_of_a_fullblown_trade_war/"
+        }
+      ],
+      "entities": [
+        "Indonesia",
+        "Jakarta",
+        "Trade",
+        "Regional Relations",
+        "Tariffs"
+      ]
+    }
+  ],
+  "insights": {
+    "headline": "Singaporeans Are Losing Faith in Institutions: MRT Slowness and Changi Data Breach Drive Sentiment to a 6-Week Low",
+    "key_takeaways": [
+      "MRT commute time is the week's dominant frustration, not reliability — a critical distinction. The viral +196 upvote cluster reveals that public anger has shifted from breakdown frequency to systemic speed failure, with the 2-hour daily commute framed as a quality-of-life injustice in a city-state smaller than many metro areas. LTA and SMRT's traditional 'we fixed the breakdowns' narrative is no longer sufficient.",
+      "Optimism collapsed 42% week-over-week — the sharpest single-metric drop across all sentiment categories — and notably, the remaining positive sentiment is community-driven (praise for the Singapore envoy, peer encouragement in career forums) rather than policy or institution-driven. This signals a trust deficit with official channels that marketers and public comms teams should not ignore.",
+      "The Changi Airport breach is catalysing a fatalistic shift in data privacy attitudes: the +164 comment predicting 'all data will eventually become public' is not fringe thinking — it reflects a growing resignation that is dangerous for fintech, healthtech, and any brand whose value proposition rests on data security assurances.",
+      "A subtle positive signal is emerging in housing: private mortgage rates converging toward HDB rates is generating genuine, grounded optimism among property watchers. This is a narrow but real opportunity window for financial products and property platforms before sentiment hardens again.",
+      "The MRT discourse has organically surfaced infrastructure alternatives (passing loops, express services) with users citing 1980s planning decisions — indicating a sophisticated, historically-aware public that will scrutinise any new rail announcements with deep scepticism, especially given the viral quip that new lines announced today would only open in the 2040s."
+    ],
+    "opportunities": [
+      "Cybersecurity and identity protection brands (e.g., 2FA apps, password managers, identity theft insurance) have a rare high-urgency entry point: the Changi breach has made the abstract threat of impersonation scams viscerally concrete to a mass audience. Campaigns that lead with the specific breach vector — 'your passport number + DOB is enough to reset passwords on services without 2FA' — will resonate far more than generic 'protect your data' messaging. Act within the next 2–3 weeks while the incident is top of mind.",
+      "Commute productivity and wellness brands (podcasts, audiobook platforms, mobile learning apps, ergonomic commuter accessories) can tap into the MRT commute frustration by reframing the 2-hour daily commute not as wasted time but as reclaimed time — a sharp contrast to the anger narrative and a message that meets commuters where they already are. Transit advertising placements on the MRT itself would create a high-impact ironic resonance.",
+      "Property platforms and mortgage brokers should fast-track content and tools targeting HDB upgraders and private property fence-sitters, capitalising on the emerging optimism around private mortgage rates converging toward HDB levels. A rate comparison calculator or 'Is now the right time to upgrade?' decision tool would capture high-intent users while this narrow optimism window is open.",
+      "Employers and HR platforms focused on flexible or remote work can leverage the MRT commute discourse to position hybrid work policies as a tangible employee benefit — quantifying the value as '2 hours of daily life returned' will resonate directly with the language already circulating organically on Reddit."
+    ],
+    "risks": [
+      "Any government agency, statutory board, or large institution planning a public data initiative, digital service launch, or cybersecurity-adjacent announcement in the next 4–6 weeks faces a severely hostile reception environment. The Changi breach has primed Singaporeans to assume institutional complacency ('LTA's leadership never need to answer' sentiment directly transfers). Communications teams should delay non-urgent launches and prepare robust, specific — not generic — security transparency disclosures.",
+      "The 42% collapse in optimism, combined with frustrations remaining at elevated absolute levels (86 count), signals a potential sentiment trough that could amplify negative reactions to any adverse news cycle — a secondary breach, an MRT disruption, or a BTO ballot disappointment could trigger outsized backlash. Brands with ongoing Singapore campaigns should monitor for a compounding negative event in the next 2 weeks and have crisis communication playbooks ready.",
+      "The Singapore-Indonesia trade war thread, while currently yielding cautious optimism, represents a latent macro risk for businesses with regional supply chains or Indonesia-facing revenue. Sentiment on this topic could pivot sharply negative if diplomatic signals worsen, and given the already-low optimism baseline, there is little buffer to absorb a geopolitical shock.",
+      "Businesses using celebrity or public figure imagery in marketing face immediate legal and reputational exposure following the image misuse discourse flagged in this week's frustrations. With Singaporeans already primed for institutional anger, a brand caught in an unauthorised image scandal this week would face disproportionate community pile-on. Legal teams should audit all current campaigns for consent compliance."
+    ]
+  },
+  "trends": {
+    "has_previous_day": true,
+    "previous_date": "2026-12-09",
+    "fears": {
+      "direction": "down",
+      "change_pct": -17.8,
+      "intensity_shift": "stable",
+      "previous_count": 45,
+      "current_count": 37
+    },
+    "frustrations": {
+      "direction": "down",
+      "change_pct": -16.5,
+      "intensity_shift": "stable",
+      "previous_count": 103,
+      "current_count": 86
+    },
+    "optimism": {
+      "direction": "down",
+      "change_pct": -42.2,
+      "intensity_shift": "stable",
+      "previous_count": 64,
+      "current_count": 37
+    }
+  },
+  "theme_clusters": [
+    {
+      "theme": "Singapore's Chronic MRT Speed and Infrastructure Deficit",
+      "description": "Singaporeans are frustrated with slow public transit commute times, poor long-term infrastructure planning, and a system that prioritises cars over rail efficiency.",
+      "category": "frustration",
+      "quote_count": 7,
+      "sample_quotes": [
+        "2 hours is 2 hours. It's unacceptable in such a small country.",
+        "They would rather price you out with the car prices & mediocre travel times on public transport than making your commute a more pleasant experience",
+        "If the government made the announcement on a comprehensive new underground express train service today, chances are it would only come online in the 2040s."
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Corporate Data Breach Culture and Cybersecurity Negligence",
+      "description": "Singaporeans are angry and resigned over the frequency of data breaches, weak regulatory penalties, and companies treating data leaks as an acceptable cost of doing business.",
+      "category": "frustration",
+      "quote_count": 10,
+      "sample_quotes": [
+        "Always cheaper to leak data than to hire cybersecurity team",
+        "Eh yes you can - it is ridiculous how often this is happening in Singapore. I have accounts in many other countries- interestingly it's always a Singapore company sending the sorry we got hacked email.",
+        "PDPC still busy monitoring, then dishing out ikan bilis penalties of few cents per affected customer. Might as well remove the bar altogether and stop pretending that they care."
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Personal Safety and Privacy Fears in Public Spaces",
+      "description": "Singaporeans fear erosion of personal privacy through smart surveillance technology, crime risks abroad, and the social consequences of being seen in stigmatised locations.",
+      "category": "fear",
+      "quote_count": 5,
+      "sample_quotes": [
+        "So far the only person I've noticed in SG wearing smart glasses was a property agent, and my opinion towards property agents notwithstanding, when you think about what they do and where they go, that's pretty concerning.",
+        "if someone I know spots me there, rumours will still fly even if I'm completely innocent",
+        "Mys is so nice, chill and affordable but these robberies are really scary."
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Indonesia-Singapore Geopolitical Tensions and Long-Term ASEAN Stability",
+      "description": "Singaporeans debate the real threat posed by Indonesian political posturing, with fears about manufactured anti-Singapore sentiment becoming entrenched across generations balanced against optimism that regional pragmatism will prevail.",
+      "category": "fear",
+      "quote_count": 5,
+      "sample_quotes": [
+        "Their government is not going to stay in power until they are all 80 or 90 years old, sooner or later, the younger generation are going to take over. The same younger generation that for decades have been fed the line that Singapore is Indonesia's enemy.",
+        "Nah we won't trade war one. It's mainly political posturing especially if their gahmen is under pressure",
+        "Odd, yet here we are going on fine through Indonesia tantrums. Guess our benchmark for 'won't know how' is pretty high"
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Everyday Singaporean Warmth and Small Wins",
+      "description": "Amid broader anxieties, Singaporeans find genuine positivity in personal resilience, good people, modest local pleasures, and practical life progress.",
+      "category": "optimism",
+      "quote_count": 8,
+      "sample_quotes": [
+        "This guy is super nice to everyone, humble as they come. One of the best diplomat that we have.",
+        "They did help a lot in my resume and gave good tips on doing interview. I managed to get a job in 4 months by following the tips and advices that I learnt from the career coach during the sessions.",
+        "Try toast box one, it's one of the best"
+      ],
+      "avg_score": 0.0
+    }
+  ],
+  "signals": [
+    {
+      "signal_type": "intensity_spike",
+      "title": "Frustrations Heavily Skewed Toward Strong Intensity",
+      "description": "57% of frustration quotes (49 out of 86) are strong intensity, with only 4 mild — a heavily lopsided distribution indicating deeply felt grievances rather than casual complaints. This pattern suggests the frustrations being expressed are not minor inconveniences but substantive, recurring issues that resonate strongly with the community.",
+      "category": "frustration",
+      "related_quotes": [
+        "Jesus H Christ. We're paying the price so that LTA's leadership never need to answer for another MRT breakdown.",
+        "They would rather price you out with the car prices & mediocre travel times on public transport than making your commute a more pleasant experience"
+      ],
+      "urgency": "high"
+    },
+    {
+      "signal_type": "high_engagement",
+      "title": "MRT Commute Time Draws Cluster of 196-Upvote Quotes",
+      "description": "Eight separate quotes each reached a score of 196, all centered on MRT slowness and transit infrastructure failures. This clustering of identically high scores on a single topic is unusual and signals exceptionally broad community agreement. Specific grievances — 2-hour daily commutes, LTA accountability gaps, and car-centric infrastructure choices — are each independently validated by the community at the same high engagement level.",
+      "category": "frustration",
+      "related_quotes": [
+        "2 hours is 2 hours. It's unacceptable in such a small country.",
+        "For all the faults of the MRT, the slowness does not get discussed enough. The people in charge seem to think that Singaporeans have nothing to do besides go to and from the workplace and that they should be okay spending 2 hours daily on the MRT."
+      ],
+      "urgency": "high"
+    },
+    {
+      "signal_type": "emerging_topic",
+      "title": "Data Privacy Fatalism Surfaces Around Airport Breach",
+      "description": "The Changi Airport cybersecurity breach has surfaced a notable fatalistic sentiment around personal data protection — with one quote suggesting data privacy will eventually become irrelevant as all data becomes public. Paired with a practical concern about passport-level data enabling impersonation scams, this represents an emerging erosion of public trust in institutional data handling, beyond just this single incident.",
+      "category": "fear",
+      "related_quotes": [
+        "I sincerely believe that at some point, personal data protection would no longer be necessary since eventually all will become public data.",
+        "if they have flight data, they already have your passport number, DOB, gender, citizenship etc. There is enough there to pull off impersonation scams, including resetting your password with any service that doesn't use two-factor authentication (2FA)."
+      ],
+      "urgency": "medium"
+    },
+    {
+      "signal_type": "volume_spike",
+      "title": "Optimism Down 42% While Frustrations Remain Dominant",
+      "description": "Optimism dropped 42.2% week-over-week (64 to 37 quotes), the steepest decline of any category, while frustrations remain the highest-volume category at 86 quotes — more than 2x either fears or optimism. The simultaneous drop in optimism and sustained volume of frustrations points to a widening sentiment gap, with positive community voices receding as critical voices hold steady.",
+      "category": "optimism",
+      "related_quotes": [
+        "If the government made the announcement on a comprehensive new underground express train service today, chances are it would only come online in the 2040s.",
+        "We build the fast commuting infra... for cars"
+      ],
+      "urgency": "medium"
+    }
+  ]
+}
