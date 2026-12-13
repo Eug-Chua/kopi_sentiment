@@ -1,12 +1,12 @@
 {
   "schema_version": "analytics_v1",
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-13",
   "data_range_start": "2026-01-18",
-  "data_range_end": "2026-12-06",
-  "days_analyzed": 47,
+  "data_range_end": "2026-12-13",
+  "days_analyzed": 48,
   "sentiment_timeseries": {
     "start_date": "2026-01-18",
-    "end_date": "2026-12-06",
+    "end_date": "2026-12-13",
     "data_points": [
       {
         "date": "2026-01-18",
@@ -853,98 +853,116 @@
         "ema_positivity": -56.12222035541144,
         "total_engagement": 10789,
         "avg_engagement": 15.983703703703704
+      },
+      {
+        "date": "2026-12-13",
+        "fears_count": 146,
+        "frustrations_count": 371,
+        "optimism_count": 189,
+        "total_quotes": 706,
+        "fears_zscore_sum": -33.43999999999998,
+        "frustrations_zscore_sum": 130.90999999999946,
+        "optimism_zscore_sum": -92.41000000000003,
+        "negativity_score": 97.46999999999947,
+        "positivity_score": -92.41000000000003,
+        "composite_score": -189.87999999999948,
+        "ema_score": -172.1825897306287,
+        "ema_negativity": 106.9884244640701,
+        "ema_positivity": -65.19416526655858,
+        "total_engagement": 9229,
+        "avg_engagement": 13.072237960339944
       }
     ],
-    "mean_score": -187.57659574468087,
-    "std_dev": 58.13126230974485,
+    "mean_score": -187.62458333333333,
+    "std_dev": 57.5104807084073,
     "min_score": -318.7500000000005,
     "max_score": -74.91999999999967,
     "overall_trend": "stable",
-    "trend_slope": 0.07149167437557935,
-    "trend_r_squared": 0.0002843474115127309
+    "trend_slope": 0.06123860182371075,
+    "trend_r_squared": 0.00022223507751084615
   },
   "momentum": {
-    "report_date": "2026-12-06",
+    "report_date": "2026-12-13",
     "lookback_days": 7,
     "fears": {
       "category": "fears",
-      "current_count": 162,
-      "current_zscore_sum": -16.17999999999997,
-      "roc_1d": 63.302336130641926,
-      "roc_3d": -62.94058408862018,
-      "roc_7d": 58.61892583120213,
-      "ema_momentum": 3.3292661697123527,
-      "trend": "rising",
-      "trend_strength": "strong"
+      "current_count": 146,
+      "current_zscore_sum": -33.43999999999998,
+      "roc_1d": -106.67490729295453,
+      "roc_3d": -122.19269102990017,
+      "roc_7d": 8.408655162969,
+      "ema_momentum": -1.8180503727157387,
+      "trend": "stable",
+      "trend_strength": "weak"
     },
     "frustrations": {
       "category": "frustrations",
-      "current_count": 349,
-      "current_zscore_sum": 141.38999999999965,
-      "roc_1d": 8.427914110429644,
-      "roc_3d": 143.44008264462752,
-      "roc_7d": -38.09815682325679,
-      "ema_momentum": 1.6870140197727337,
-      "trend": "falling",
-      "trend_strength": "strong"
-    },
-    "optimism": {
-      "category": "optimism",
-      "current_count": 164,
-      "current_zscore_sum": -87.96000000000001,
-      "roc_1d": -67.83056668574702,
-      "roc_3d": -85.92263792010155,
-      "roc_7d": -17.97210300429183,
-      "ema_momentum": -10.612623159155396,
+      "current_count": 371,
+      "current_zscore_sum": 130.90999999999946,
+      "roc_1d": -7.412122498055178,
+      "roc_3d": 53.90312720432625,
+      "roc_7d": -13.71605589243385,
+      "ema_momentum": -1.354739485170497,
       "trend": "falling",
       "trend_strength": "moderate"
     },
+    "optimism": {
+      "category": "optimism",
+      "current_count": 189,
+      "current_zscore_sum": -92.41000000000003,
+      "roc_1d": -5.059117780809478,
+      "roc_3d": -1782.0773930753674,
+      "roc_7d": -359.5226255594259,
+      "ema_momentum": -9.07196736936655,
+      "trend": "falling",
+      "trend_strength": "strong"
+    },
     "fastest_rising": "fears",
-    "fastest_falling": "frustrations"
+    "fastest_falling": "optimism"
   },
   "velocity": {
-    "report_date": "2026-12-06",
+    "report_date": "2026-12-13",
     "lookback_days": 7,
     "metrics": [
       {
         "metric_name": "composite_score",
-        "current_value": -213.16999999999967,
-        "velocity": -74.45000000000022,
-        "velocity_zscore": -0.9097550807746861,
-        "acceleration": -10.650000000000432,
-        "historical_mean": -0.5026666666666633,
-        "historical_std": 81.28268244499935,
+        "current_value": -189.87999999999948,
+        "velocity": 23.29000000000019,
+        "velocity_zscore": 0.3131553457882746,
+        "acceleration": 97.7400000000004,
+        "historical_mean": -2.1102173913043494,
+        "historical_std": 81.11059808788228,
         "alert_level": "none"
       },
       {
         "metric_name": "fears_zscore_sum",
-        "current_value": -16.17999999999997,
-        "velocity": 27.910000000000018,
-        "velocity_zscore": 1.0749850164014632,
-        "acceleration": 56.95,
-        "historical_mean": -0.7588888888888887,
-        "historical_std": 26.669105570288473,
-        "alert_level": "notable"
+        "current_value": -33.43999999999998,
+        "velocity": -17.260000000000012,
+        "velocity_zscore": -0.6411754907879325,
+        "acceleration": -45.17000000000003,
+        "historical_mean": -0.13565217391304296,
+        "historical_std": 26.70773925722437,
+        "alert_level": "none"
       },
       {
         "metric_name": "frustrations_zscore_sum",
-        "current_value": 141.38999999999965,
-        "velocity": 10.990000000000208,
-        "velocity_zscore": 0.19214294372436805,
-        "acceleration": -34.349999999999525,
-        "historical_mean": 0.5302222222222183,
-        "historical_std": 54.437480633078565,
+        "current_value": 130.90999999999946,
+        "velocity": -10.480000000000189,
+        "velocity_zscore": -0.20867846783386873,
+        "acceleration": -21.470000000000397,
+        "historical_mean": 0.7576086956521746,
+        "historical_std": 53.851309204545004,
         "alert_level": "none"
       },
       {
         "metric_name": "optimism_zscore_sum",
-        "current_value": -87.96000000000001,
-        "velocity": -35.55000000000001,
-        "velocity_zscore": -1.0044169804016143,
-        "acceleration": 11.95000000000001,
-        "historical_mean": -0.7313333333333335,
-        "historical_std": 34.66554961341305,
-        "alert_level": "notable"
+        "current_value": -92.41000000000003,
+        "velocity": -4.450000000000017,
+        "velocity_zscore": -0.08544995348616993,
+        "acceleration": 31.099999999999994,
+        "historical_mean": -1.4882608695652177,
+        "historical_std": 34.660511909045766,
+        "alert_level": "none"
       }
     ],
     "alerts": [],
@@ -952,46 +970,46 @@
     "alert_count": 0,
     "warning_count": 0
   },
-  "headline": "Stable negative sentiment this week (score: -213.2)",
+  "headline": "Stable negative sentiment this week (score: -189.9)",
   "key_insights": [
-    "Frustrations dominates this week with 349 quotes (score: +141.4)",
-    "Overall sentiment down 74.5 points from last week",
-    "Fears momentum up 59% (strong trend)"
+    "Frustrations dominates this week with 371 quotes (score: +130.9)",
+    "Overall sentiment up 23.3 points from last week",
+    "Fears momentum up 8% (weak trend)"
   ],
-  "sentiment_commentary": "\u2022 Frustrations dominate with 349 quotes and an overwhelming 268 at strong intensity, driving a high score of 141.4 as people are venting forcefully today.\n\u2022 This frustration level sits in the upper third of the 47-day range, reflecting sustained but not peak discontent.\n\u2022 Optimism has dropped sharply to -88.0 \u2014 nearly its lowest point in 47 days \u2014 while Fears have eased somewhat from yesterday's deeper negative.",
+  "sentiment_commentary": "\u2022 Frustrations dominate with 371 quotes and an outsized 274 at strong intensity, meaning people are venting forcefully today.\n\u2022 Frustration levels are holding steady near yesterday's reading and sit in the mid-range of the 48-day window (58.1 to 299.3), suggesting this is an elevated but not extreme day.\n\u2022 Optimism has hit its 48-day floor at -92.4, a notable low point even as its score barely moved from yesterday.",
   "methodology": "Weekly analytics from aggregated weekly reports. Each data point represents one week's sentiment. Momentum/velocity calculated week-over-week.",
   "entity_trends": {
-    "generated_at": "2026-12-06",
+    "generated_at": "2026-12-13",
     "days_analyzed": 1,
     "top_entities": [
       {
-        "entity": "AVIATION",
-        "total_engagement": 422,
+        "entity": "HDB",
+        "total_engagement": 365,
         "total_mentions": 2,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 422,
+            "date": "2026-12-13",
+            "engagement": 365,
             "mention_count": 2,
             "categories": [
-              "optimism",
-              "frustration"
+              "fear",
+              "optimism"
             ]
           }
         ],
-        "dominant_category": "optimism",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
-        "entity": "METI",
-        "total_engagement": 358,
+        "entity": "DBS",
+        "total_engagement": 300,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 358,
+            "date": "2026-12-13",
+            "engagement": 300,
             "mention_count": 1,
             "categories": [
               "frustration"
@@ -999,240 +1017,240 @@
           }
         ],
         "dominant_category": "frustration",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "UOB",
+        "total_engagement": 300,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 300,
+            "mention_count": 1,
+            "categories": [
+              "frustration"
+            ]
+          }
+        ],
+        "dominant_category": "frustration",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "OCBC",
+        "total_engagement": 300,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 300,
+            "mention_count": 1,
+            "categories": [
+              "frustration"
+            ]
+          }
+        ],
+        "dominant_category": "frustration",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "BANKING SECTOR",
+        "total_engagement": 300,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 300,
+            "mention_count": 1,
+            "categories": [
+              "frustration"
+            ]
+          }
+        ],
+        "dominant_category": "frustration",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "SGX",
+        "total_engagement": 300,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 300,
+            "mention_count": 1,
+            "categories": [
+              "frustration"
+            ]
+          }
+        ],
+        "dominant_category": "frustration",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "BTO",
+        "total_engagement": 220,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 220,
+            "mention_count": 1,
+            "categories": [
+              "fear"
+            ]
+          }
+        ],
+        "dominant_category": "fear",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "RESALE MARKET",
+        "total_engagement": 220,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 220,
+            "mention_count": 1,
+            "categories": [
+              "fear"
+            ]
+          }
+        ],
+        "dominant_category": "fear",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "SINGLES HOUSING",
+        "total_engagement": 220,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 220,
+            "mention_count": 1,
+            "categories": [
+              "fear"
+            ]
+          }
+        ],
+        "dominant_category": "fear",
+        "trend_direction": "stable"
+      },
+      {
+        "entity": "SENIORS HOUSING",
+        "total_engagement": 220,
+        "total_mentions": 1,
+        "days_present": 1,
+        "daily_data": [
+          {
+            "date": "2026-12-13",
+            "engagement": 220,
+            "mention_count": 1,
+            "categories": [
+              "fear"
+            ]
+          }
+        ],
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
         "entity": "INDONESIA",
-        "total_engagement": 358,
+        "total_engagement": 167,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 358,
+            "date": "2026-12-13",
+            "engagement": 167,
             "mention_count": 1,
             "categories": [
-              "frustration"
+              "fear"
             ]
           }
         ],
-        "dominant_category": "frustration",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
-        "entity": "ENERGY IMPORT",
-        "total_engagement": 358,
+        "entity": "JAKARTA",
+        "total_engagement": 167,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 358,
+            "date": "2026-12-13",
+            "engagement": 167,
             "mention_count": 1,
             "categories": [
-              "frustration"
+              "fear"
             ]
           }
         ],
-        "dominant_category": "frustration",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
-        "entity": "ENERGY SECURITY",
-        "total_engagement": 358,
+        "entity": "ASEAN",
+        "total_engagement": 167,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 358,
+            "date": "2026-12-13",
+            "engagement": 167,
             "mention_count": 1,
             "categories": [
-              "frustration"
+              "fear"
             ]
           }
         ],
-        "dominant_category": "frustration",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
-        "entity": "ELECTRICITY PRICING",
-        "total_engagement": 358,
+        "entity": "TRADE WAR",
+        "total_engagement": 167,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 358,
+            "date": "2026-12-13",
+            "engagement": 167,
             "mention_count": 1,
             "categories": [
-              "frustration"
+              "fear"
             ]
           }
         ],
-        "dominant_category": "frustration",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       },
       {
-        "entity": "SIA",
-        "total_engagement": 232,
+        "entity": "LION CITY SAILORS",
+        "total_engagement": 167,
         "total_mentions": 1,
         "days_present": 1,
         "daily_data": [
           {
-            "date": "2026-12-06",
-            "engagement": 232,
+            "date": "2026-12-13",
+            "engagement": 167,
             "mention_count": 1,
             "categories": [
-              "frustration"
+              "fear"
             ]
           }
         ],
-        "dominant_category": "frustration",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "AIR INDIA",
-        "total_engagement": 232,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 232,
-            "mention_count": 1,
-            "categories": [
-              "frustration"
-            ]
-          }
-        ],
-        "dominant_category": "frustration",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "TATA SONS",
-        "total_engagement": 232,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 232,
-            "mention_count": 1,
-            "categories": [
-              "frustration"
-            ]
-          }
-        ],
-        "dominant_category": "frustration",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "FOREIGN INVESTMENT",
-        "total_engagement": 232,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 232,
-            "mention_count": 1,
-            "categories": [
-              "frustration"
-            ]
-          }
-        ],
-        "dominant_category": "frustration",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "JETSTAR",
-        "total_engagement": 190,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 190,
-            "mention_count": 1,
-            "categories": [
-              "optimism"
-            ]
-          }
-        ],
-        "dominant_category": "optimism",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "DELTA AIR LINES",
-        "total_engagement": 190,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 190,
-            "mention_count": 1,
-            "categories": [
-              "optimism"
-            ]
-          }
-        ],
-        "dominant_category": "optimism",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "BUDGET AIRLINES",
-        "total_engagement": 190,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 190,
-            "mention_count": 1,
-            "categories": [
-              "optimism"
-            ]
-          }
-        ],
-        "dominant_category": "optimism",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "LCC",
-        "total_engagement": 190,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 190,
-            "mention_count": 1,
-            "categories": [
-              "optimism"
-            ]
-          }
-        ],
-        "dominant_category": "optimism",
-        "trend_direction": "stable"
-      },
-      {
-        "entity": "NPARKS",
-        "total_engagement": 181,
-        "total_mentions": 1,
-        "days_present": 1,
-        "daily_data": [
-          {
-            "date": "2026-12-06",
-            "engagement": 181,
-            "mention_count": 1,
-            "categories": [
-              "frustration"
-            ]
-          }
-        ],
-        "dominant_category": "frustration",
+        "dominant_category": "fear",
         "trend_direction": "stable"
       }
     ]
