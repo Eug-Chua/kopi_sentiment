@@ -1,0 +1,3894 @@
+{
+  "schema_version": "daily_report_v1",
+  "date_id": "2026-12-31",
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T18:18:45.775884",
+  "metadata": {
+    "total_posts_analyzed": 37,
+    "total_comments_analyzed": 520,
+    "subreddits": [
+      "singapore",
+      "askSingapore",
+      "SingaporeRaw",
+      "singaporefi"
+    ]
+  },
+  "overall_sentiment": {
+    "fears": {
+      "intensity": "strong",
+      "summary": "Cybersecurity anxiety is dominating Singaporean fears as 2026 draws to a close. A cascade of high-profile breaches — spanning police e-services, Thomson Medical, NHG Health, and Maybank — has left many resigned to the grim reality that personal data exposure is now near-inevitable, with one commenter noting they expect 'everyone's personal information to be more or less leaked online already.' The healthcare sector's vulnerability feels especially alarming, with ransom demands received and ransomware traced to overseas IP addresses raising fears of systemic failure. Beyond cybersecurity, unease lingers around financial portfolio concentration and the IBKR money-draining saga, suggesting broader anxiety about the safety of digital financial infrastructure.",
+      "quote_count": 50,
+      "intensity_breakdown": {
+        "mild": 3,
+        "moderate": 21,
+        "strong": 26
+      }
+    },
+    "frustrations": {
+      "intensity": "strong",
+      "summary": "Anger over data breaches is running at a fever pitch, with Singaporeans venting that the leaking of personal information 'has become a norm already' — a normalisation many find deeply unacceptable. There's sharp cynicism toward the cybersecurity industry itself, with pointed criticism that firms are more focused on internal phishing drills than stopping actual AI-powered attackers. Beyond cybersecurity, strong frustrations surfaced around an EV driver allegedly stealing electricity at a Sengkang carpark, the last-minute scramble over expiring CDC vouchers, and the perceived recklessness of a drug-impaired driver who killed a pedestrian in Pasir Ris. The overarching mood is one of eroding trust — in institutions, infrastructure, and civic responsibility alike.",
+      "quote_count": 81,
+      "intensity_breakdown": {
+        "mild": 7,
+        "moderate": 17,
+        "strong": 57
+      }
+    },
+    "optimism": {
+      "intensity": "moderate",
+      "summary": "Optimism today is measured and largely personal rather than systemic. Bright spots include excitement around hotel stays and New Year celebrations, with lively discussion on Capitol Kempinski versus Marina Bay Sands, and warm community threads on HDB greenery and language exchange friendships. The Workers' Party's co-option of a fresh GE2025 face into its central executive committee drew cautious hope from those who see political renewal as a healthy sign. Even within the cybersecurity gloom, a few voices pointed to silver linings — Maybank's flaw appearing isolated rather than systemic, and the sheer volume of blocked threats suggesting Singapore's defences are at least partially holding.",
+      "quote_count": 48,
+      "intensity_breakdown": {
+        "mild": 11,
+        "moderate": 14,
+        "strong": 23
+      }
+    }
+  },
+  "subreddits": [
+    {
+      "name": "singapore",
+      "posts_analyzed": 10,
+      "comments_analyzed": 197,
+      "top_posts": [
+        {
+          "id": "t3_1yxcfn8",
+          "title": "Personal data of more than 200 people compromised in police e-services breach",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxcfn8/personal_data_of_more_than_200_people_compromised/",
+          "score": 296,
+          "num_comments": 82,
+          "created_at": "2026-12-30T15:06:55.391000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxcfn8",
+            "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is clear concern about escalating data breaches now affecting government services, with worry about undetected breaches occurring beyond those being announced.",
+              "quotes": [
+                {
+                  "quote": "Scary part these are the ones being detected and announced",
+                  "score": 62
+                },
+                {
+                  "quote": "Breaches are getting closer to government services",
+                  "score": 37
+                },
+                {
+                  "quote": "What a nightmare",
+                  "score": 29
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "There is intense frustration and cynicism about data breaches becoming normalized, with pointed criticism of cybersecurity practices and ironic anger at security firms themselves being part of the problem.",
+              "quotes": [
+                {
+                  "quote": "Can't believe that data breaches are now the norm... Cybersecurity will be in demand",
+                  "score": 198
+                },
+                {
+                  "quote": "Cybersecurity more interested in sending u phishing email to fault u for opening the bait link while actual hackers use ai and skip all this bullshit",
+                  "score": 7
+                },
+                {
+                  "quote": "some breaches are actually because of said cybersecurity firms",
+                  "score": 26
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "There is a casual, opportunistic observation that the heightened attention to cybersecurity will create employment demand, though the tone is more pragmatic than genuinely positive.",
+              "quotes": [
+                {
+                  "quote": "Now it will become red hot like iron. Time to strike",
+                  "score": 19
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxwio4",
+          "title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxwio4/st_live_healthcare_sector_under_attack_by_hackers/",
+          "score": 279,
+          "num_comments": 137,
+          "created_at": "2026-12-31T05:54:09.829000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxwio4",
+            "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Respondents express deep anxiety about widespread data breaches and personal information being compromised, with a pervasive sense that privacy violations are inevitable and systemic. The resigned tone ('would expect everyone's personal information to be more or less leaked') indicates this fear has moved beyond concern into fatalistic worry about future exploitation and insurance exclusions.",
+              "quotes": [
+                {
+                  "quote": "All more scams coming since all these personal information is out there",
+                  "score": 8
+                },
+                {
+                  "quote": "Frankly speaking at the rate which things are going, I would expect everyone's personal information to be more or less leaked online already by now.",
+                  "score": 193
+                },
+                {
+                  "quote": "When certain conditions get 'excluded' from the medical policies next year, we all know what is up.",
+                  "score": 14
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "There is intense frustration with the normalization of data breaches, inadequate penalties for companies, and the erosion of privacy protections, expressed through weary language and cynical commentary. The frustration is compounded by sympathy for overworked IT personnel and a sense of helplessness about systemic failures ('Nothing is personal anymore').",
+              "quotes": [
+                {
+                  "quote": "groups of very tired IT personnel are quietly watching their New Year and CNY plans dissolve into the ether.",
+                  "score": 239
+                },
+                {
+                  "quote": "leaking of personal info has become a norm already",
+                  "score": 7
+                },
+                {
+                  "quote": "This is what you get when the penalties for data breaches are so laughable that companies would rather pay the fine than to invest in cybersecurity.",
+                  "score": 55
+                },
+                {
+                  "quote": "Nothing is personal anymore",
+                  "score": 12
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxvvmo",
+          "title": "RIP ERP Gantry (1998-2026)",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxvvmo/rip_erp_gantry_19982026/",
+          "score": 208,
+          "num_comments": 31,
+          "created_at": "2026-12-31T05:18:57.958000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxvvmo",
+            "post_title": "RIP ERP Gantry (1998-2026)",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is concern that while physical ERP gantries are being removed, the system will persist in digital form through satellite-based ERP, perpetuating the ongoing burden on drivers.",
+              "quotes": [
+                {
+                  "quote": "Sad to say, the ghost of the ERP gantries will remain with us forever as invisible satellite ERP.",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Strong resentment toward ERP is expressed through emphatic language (caps, profanity), with drivers expressing that they won't miss it and prefer the old system over proposed alternatives.",
+              "quotes": [
+                {
+                  "quote": "You will not be missed",
+                  "score": 14
+                },
+                {
+                  "quote": "I rather have this than ERP 2.0",
+                  "score": 11
+                },
+                {
+                  "quote": "RIP? fk that. I hope ERP rots in hell for eternity",
+                  "score": 5
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "A casual positive reflection where the removal of gantries has sparked nostalgic appreciation for the ERP system, though expressed in a lighthearted rather than passionate manner.",
+              "quotes": [
+                {
+                  "quote": "This made me appreciate ERP gantries more and feel kinda nostalgic now.",
+                  "score": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yx7eda",
+          "title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+          "url": "https://www.reddit.com/r/singapore/comments/1yx7eda/electric_vehicle_in_sengkang_car_park_seen/",
+          "score": 150,
+          "num_comments": 31,
+          "created_at": "2026-12-30T10:55:12.456000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yx7eda",
+            "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "A single technical concern raised about potential electrical hazards from improper EV charging, expressed as a hypothetical risk rather than acute anxiety.",
+              "quotes": [
+                {
+                  "quote": "if the power supply there isn't high enough, drawing say 11A by charging an EV may trip the power or burn the outlet due to overheating.",
+                  "score": 6
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Intense frustration and moral outrage over perceived dishonesty, entitlement, and systemic unfairness, with sharp language ('scum', 'xia suay') and broader complaints about car culture and regulatory loopholes in Singapore.",
+              "quotes": [
+                {
+                  "quote": "All these poor folks, spend all their money on the car, but nothing left to charge their EV.",
+                  "score": 38
+                },
+                {
+                  "quote": "Why should taxpayers pay for his personal vehicle charging.",
+                  "score": 24
+                },
+                {
+                  "quote": "What a scum.",
+                  "score": 24
+                },
+                {
+                  "quote": "Buy expensive EV, steal electricity. Xia suay",
+                  "score": 17
+                },
+                {
+                  "quote": "What's the point of getting a car when you clearly cannot afford to? Boggles my mind",
+                  "score": 7
+                },
+                {
+                  "quote": "It's just SG being SG. \"Abundance of caution\", etc etc.",
+                  "score": -6
+                },
+                {
+                  "quote": "Seen many ID Buzz here being used more as personal vehicle going as fast as 90km/h while registered as goods vehicle. That's half the price of the authorised Cat B ID Buzz MPV for virtually the same car. I don't know how LTA let this slip.",
+                  "score": 65
+                },
+                {
+                  "quote": "This has been around for 20 years or more. There have been so many commercial double cab pickups on the road. At this point, it is by design",
+                  "score": 40
+                },
+                {
+                  "quote": "Despite car infrastructure taking up 12% of land in Singapore, not even including car parks. Most entitled group of people.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxc391",
+          "title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxc391/thomson_medical_latest_to_suffer_cyberbreach_says/",
+          "score": 124,
+          "num_comments": 22,
+          "created_at": "2026-12-30T14:52:49.729000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxc391",
+            "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Commenters express deep anxiety about Singapore's cybersecurity landscape, with questions about whether the country is in active cyber war and warnings about systemic vulnerabilities from inadequate AI safeguards. The tone reflects genuine alarm about escalating attacks with no clear resolution in sight.",
+              "quotes": [
+                {
+                  "quote": "Is Singapore in a cyber war? What the hell is going on",
+                  "score": 56
+                },
+                {
+                  "quote": "Welcome to your new normal! People have sounded the alarm for the lack of proper legislation for AI well before OpenAI blew up. Countries decided to hold off on safeguards in order to prioritize gaining economical leverage in the industry. This is simply the result of said lack of care. Now the entire world is having to face attack after attack, and it won't let up. Pandora's box was opened after all.",
+                  "score": 44
+                },
+                {
+                  "quote": "I wonder if go will sweep all these under the rug. In sensible country it will be class action lawsuit and resignations",
+                  "score": 10
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Singaporeans express outrage over repeated cyberbreaches, corporate negligence, and leadership incompetence in protecting citizen data. The frustration is compounded by systemic issues like profit-driven security choices and perceived cover-ups, with cynicism about accountability.",
+              "quotes": [
+                {
+                  "quote": "The whole world is in a cyber war. Lots of attacks worldwide.",
+                  "score": 79
+                },
+                {
+                  "quote": "The ones at the top are not technology experts, so it's hardly surprising.",
+                  "score": 54
+                },
+                {
+                  "quote": "Add that to the endless list of attacks heee",
+                  "score": 13
+                },
+                {
+                  "quote": "Thomson is happy they announced this around SPF's announcement.",
+                  "score": 11
+                },
+                {
+                  "quote": "Useless companies with zero concern over protecting their customers' information.",
+                  "score": 5
+                },
+                {
+                  "quote": "cyber security is a cost to the company that most won't pay 💰",
+                  "score": 6
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yx70uh",
+          "title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+          "url": "https://www.reddit.com/r/singapore/comments/1yx70uh/53_million_cyberthreats_targeting_singapores/",
+          "score": 106,
+          "num_comments": 15,
+          "created_at": "2026-12-30T10:31:47.373000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yx70uh",
+            "post_title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Deep anxiety about the asymmetrical nature of cybersecurity where defenders must succeed constantly while attackers need only one victory, suggesting fundamental vulnerability in defensive strategies.",
+              "quotes": [
+                {
+                  "quote": "Defenders need to win every battle, while attackers only need to win once.",
+                  "score": 9
+                },
+                {
+                  "quote": "Offense will always win",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear skepticism that the 5.3 million blocked threats represent meaningful progress, with concern that more sophisticated attacks may still slip through despite the impressive numbers.",
+              "quotes": [
+                {
+                  "quote": "Yeah 5.3 million could be like babies and they fail to stop the more \"adult\" or sophosticated cyber threats",
+                  "score": 19
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxpirx",
+          "title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxpirx/maybank_cyberattack_arose_from_weaknesses/",
+          "score": 94,
+          "num_comments": 10,
+          "created_at": "2026-12-31T00:04:28.415000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxpirx",
+            "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is genuine concern about cybersecurity preparedness across the banking sector, with an acknowledgment that this incident serves as a wake-up call for the industry rather than an isolated event.",
+              "quotes": [
+                {
+                  "quote": "Well, I hope that other banks would've woken up from Maybank's incident and have been putting in more resources to shore up their cybersecurity capabilities. Because it's no longer a matter of if, but when.",
+                  "score": 5
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Sharp frustration is directed at Maybank's outdated systems, negligent security practices, and apparent lack of urgency in addressing known vulnerabilities, expressed through emphatic language and sarcasm.",
+              "quotes": [
+                {
+                  "quote": "My spouse used to have SME Biz banking with them. The web interface looks like it was developed 15 years ago, there isn't even a proper way to generate a pdf statement but has the audacity to take $10 every month. No faqing wonder they got hacked with systems developed ages ago and never refreshed.",
+                  "score": 11
+                },
+                {
+                  "quote": "i wouldn't be surprised if they WERE aware of it and were just lazy to do anything about it.",
+                  "score": 0
+                },
+                {
+                  "quote": "So who is the cybersecurity comapny maybank is working with? So lousy",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "There is cautious relief that the vulnerability appears isolated to Maybank's app rather than representing a systemic banking sector issue.",
+              "quotes": [
+                {
+                  "quote": "The good news is the flaw looks specific to Maybank's app rather than a shared bank-wide bug, so it's not really systemic.",
+                  "score": 32
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxsudd",
+          "title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxsudd/workers_party_coopts_ge2025_tampines_grc/",
+          "score": 88,
+          "num_comments": 21,
+          "created_at": "2026-12-31T02:43:09.242000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxsudd",
+            "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There are clear concerns about how opposition politics may deter talented candidates and anxieties about Singapore's future challenges like population density. The worries are expressed thoughtfully rather than with panic, reflecting genuine but measured apprehension.",
+              "quotes": [
+                {
+                  "quote": "This will really disincentivise quality candidates from joining opposition",
+                  "score": 3
+                },
+                {
+                  "quote": "The situation is gradually becoming more serious now, especially with the ever-increasing population density ala Hong Kong, etc.",
+                  "score": 19
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "There is palpable frustration and disappointment about systemic disadvantages faced by opposition politicians, with specific examples of how talented individuals like Paul Tambyah have been marginalized despite significant contributions. The repeated use of phrases like 'very sad' and detailed accounts convey deep emotional discontent with institutional inequities.",
+              "quotes": [
+                {
+                  "quote": "He was disadvantaged in many small ways - if you ever meet him, ask him about this. Look at COVID: he was (and still is) a leading voice in infectious disease management, helped massively during SARS, was voted in as President of the International Society of Infectious Disease in June 2020 (among many other international roles). But we don't see him involved in public efforts throughout COVID. Funnily, he did end up receiving a COVID medla.... From MOE instead of MOH.",
+                  "score": 8
+                },
+                {
+                  "quote": "To me it's very sad that opposition politicians have to do such things when entering politics I mean there have been many cases of opposition politicians either bring kicked out indirectly or disadvantaged when they join the opposition (see Paul Tambyah)",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "There is cautious hope for improved mental health advocacy in parliament and appreciation for the candidate's personal character and kindness. The optimism is expressed gently and personally rather than with passionate conviction about broader political change.",
+              "quotes": [
+                {
+                  "quote": "Great, hope for more motions related to mental-health wellness being tabled in parliament.",
+                  "score": 19
+                },
+                {
+                  "quote": "Man is truly a nice guy, am a junior and had to seek his help with some presentation that has 0 benefit for him at all but he was so nice and patient and guided me along the way",
+                  "score": 12
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxvhpt",
+          "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxvhpt/man_charged_with_driving_under_influence_of_drugs/",
+          "score": 71,
+          "num_comments": 52,
+          "created_at": "2026-12-31T04:59:27.622000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxvhpt",
+            "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "Commenters express concern about recurring incidents of dangerous driving and worry about the credibility of someone convicted of such a serious offense holding a medical position.",
+              "quotes": [
+                {
+                  "quote": "I wonder how many more times we will read headlines like this before something changes.",
+                  "score": 81
+                },
+                {
+                  "quote": "The scariest thing is this impulsive murder er is probably now a medical doctor.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Strong outrage over lenient sentencing for fatal DUI incidents, with repeated emphatic language ('bloody lenient', 'get away with') reflecting deep anger at the perceived injustice and inadequacy of the legal system's punishment.",
+              "quotes": [
+                {
+                  "quote": "And once again, a motorist gets away with a slap on the wrist for killing someone under the influence.",
+                  "score": 81
+                },
+                {
+                  "quote": "I still feel that a max of 8 years seems lenient, even for a first time driver.",
+                  "score": 3
+                },
+                {
+                  "quote": "Why soo bloody lenient?",
+                  "score": 5
+                },
+                {
+                  "quote": "You can get away with killing someone in Singapore by using a car.",
+                  "score": 81
+                },
+                {
+                  "quote": "I am not asking for a sentence as high as life imprisonment, but I still feel that a max of 8 years seems lenient, even for a first time driver.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxhyye",
+          "title": "Meet the young Zoroastrians keeping one of the world’s oldest religions alive in Singapore",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxhyye/meet_the_young_zoroastrians_keeping_one_of_the/",
+          "score": 69,
+          "num_comments": 6,
+          "created_at": "2026-12-30T18:46:03.015000Z",
+          "subreddit": "singapore",
+          "analysis": {
+            "post_id": "t3_1yxhyye",
+            "post_title": "Meet the young Zoroastrians keeping one of the world’s oldest religions alive in Singapore",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is a clear concern about the Zoroastrian community facing demographic extinction risks. This represents a definite existential worry about the community's long-term survival.",
+              "quotes": [
+                {
+                  "quote": "Threatened with the risk of demographic extinction",
+                  "score": 22
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "There is noticeable positivity about the Parsi community's progressive stance on interfaith marriage and inclusivity in accepting new members. The repeated use of 'glad' indicates a clear, appreciative sentiment about these modernizing changes.",
+              "quotes": [
+                {
+                  "quote": "glad to see that the Parsi community in Singapore is starting to eschew the orthodox position on interfaith marriage and adopt a more moderate stance in accepting children of either Zoroastrian parent into the faith",
+                  "score": 22
+                },
+                {
+                  "quote": "Glad to hear",
+                  "score": 3
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "askSingapore",
+      "posts_analyzed": 10,
+      "comments_analyzed": 188,
+      "top_posts": [
+        {
+          "id": "t3_1yxggok",
+          "title": "Looking for Japanese language learning friends!",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxggok/looking_for_japanese_language_learning_friends/",
+          "score": 25,
+          "num_comments": 21,
+          "created_at": "2026-12-30T17:47:29.506000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxggok",
+            "post_title": "Looking for Japanese language learning friends!",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Users express clear frustration about their language proficiency, particularly regarding weak listening comprehension and vocabulary, as well as concerning lack of practice and skill deterioration over time.",
+              "quotes": [
+                {
+                  "quote": "my listening comprehension and my vocabulary is still terrible 😭 It's quite a bit of lack of practice",
+                  "score": 4
+                },
+                {
+                  "quote": "I was pretty good once upon a time but horribly out of practice now",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Participants show definite enthusiasm about restarting their Japanese learning journey and are actively seeking community support through study groups and direct engagement.",
+              "quotes": [
+                {
+                  "quote": "Sent u a DM!",
+                  "score": 1
+                },
+                {
+                  "quote": "I just got started learning the language again!",
+                  "score": 1
+                },
+                {
+                  "quote": "would be cool to have a study group!",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxwfll",
+          "title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxwfll/procrastinators_who_held_onto_their_cdc_vouchers/",
+          "score": 18,
+          "num_comments": 45,
+          "created_at": "2026-12-31T05:49:31.553000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxwfll",
+            "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Users express significant dissatisfaction with NTUC's durian quality, pricing, and their own purchasing decisions, with complaints about bad experiences, potential scams, and lastminute partner revelations. The tone reflects genuine annoyance and regret using colloquial expressions like 'cmi' (cannot make it) and 'wa' (exclamation of disappointment).",
+              "quotes": [
+                {
+                  "quote": "NTUC durian supplier cmi and expensive.",
+                  "score": 19
+                },
+                {
+                  "quote": "I bought once from ntuc and wa the worst leh.. never again.",
+                  "score": 9
+                },
+                {
+                  "quote": "I got sick from their durian.",
+                  "score": 5
+                },
+                {
+                  "quote": "I spent about 90. It wasn't that great. Seeds were big. probably scammed :x",
+                  "score": 6
+                },
+                {
+                  "quote": "Durian from a minor crop is rarely any good to begin with. Plus it's been raining over the past week so the quality will be even worse.",
+                  "score": 4
+                },
+                {
+                  "quote": "My wife only told me last week her CDC was unspent.",
+                  "score": 11
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "Casual positive sentiments about CDC voucher redemptions, with users sharing what they bought or hoping to find desired items, though expressed in a light and understated manner.",
+              "quotes": [
+                {
+                  "quote": "Venus, bought 1 year worth of pad lol",
+                  "score": 17
+                },
+                {
+                  "quote": "Hope it got the stuff i want",
+                  "score": 8
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxwxhk",
+          "title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxwxhk/capitol_kempinski_hotel_vs_marina_bay_sands/",
+          "score": 17,
+          "num_comments": 34,
+          "created_at": "2026-12-31T06:16:36.380000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxwxhk",
+            "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Users express clear dissatisfaction with MBS being generic and dated, while finding Kempinski underwhelming, with concerns about impersonal service and limited nearby dining options. The tone is critical but not intensely angry, using casual language like 'lol' and 'old n dated' rather than emphatic frustration.",
+              "quotes": [
+                {
+                  "quote": "MBS is just your typical casino resort hotel.",
+                  "score": 25
+                },
+                {
+                  "quote": "service will be more impersonal and there are fewer cheap eats nearby",
+                  "score": 10
+                },
+                {
+                  "quote": "Kempinski is really underwhelming lol",
+                  "score": 1
+                },
+                {
+                  "quote": "Mbs old n dated",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Users enthusiastically praise the hotels' renovations, amenities, and service quality with vivid language like 'looks nuts,' 'amazing,' 'spectacular,' and heartfelt appreciation for unique experiences. The numerous positive comments with exclamatory praise demonstrate genuine excitement and satisfaction with the properties.",
+              "quotes": [
+                {
+                  "quote": "It's been fully refitted now. It looks nuts, super high luxury, not like the old Holiday Inn style.",
+                  "score": 4
+                },
+                {
+                  "quote": "Kempinski is small and pretty, kinda boutique-like, fewer facilities but with great service (esp as GHA Titanium) and an amazing breakfast.",
+                  "score": 10
+                },
+                {
+                  "quote": "MBS pool is actually a highlight of the Singapore experience.",
+                  "score": 1
+                },
+                {
+                  "quote": "MBS for the pool. It truly is spectacular.",
+                  "score": 5
+                },
+                {
+                  "quote": "capella is amazing, but clan hotel has a special place in my heart for it's amazing service and the vibe you get as you return back to the hotel.",
+                  "score": 3
+                },
+                {
+                  "quote": "It's so good.",
+                  "score": 5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yx75iz",
+          "title": "How often do you actually see your partner's family?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yx75iz/how_often_do_you_actually_see_your_partners_family/",
+          "score": 13,
+          "num_comments": 21,
+          "created_at": "2026-12-30T10:39:54.727000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yx75iz",
+            "post_title": "How often do you actually see your partner's family?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is a genuine concern about mortality and regret, with people acknowledging that aging parents require intentional time investment. The fear is expressed as a reflective worry rather than panic, showing mature awareness of life's transience.",
+              "quotes": [
+                {
+                  "quote": "Dont wanna hold regret for not spending enough time when theyre gone.",
+                  "score": 34
+                },
+                {
+                  "quote": "They're not getting younger so it's something I do out of my own desire to spend time with them.",
+                  "score": 6
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Multiple frustrations are articulated with concrete examples and clear dissatisfaction, including family visit frequency, environmental incompatibility, communication barriers, and emotional exhaustion. The repeated complaints and specific grievances indicate genuine irritation and exhaustion with the situation.",
+              "quotes": [
+                {
+                  "quote": "I see them more than I see my own and I hate to say it's more enjoyable at times.",
+                  "score": 50
+                },
+                {
+                  "quote": "Sometimes it gets too much.",
+                  "score": 4
+                },
+                {
+                  "quote": "his house is way too violent and noisy for us to chill, and my house is way too awkward and stifling for us to be ourselves.",
+                  "score": 1
+                },
+                {
+                  "quote": "Definitely overstayed the welcome imo.",
+                  "score": 1
+                },
+                {
+                  "quote": "I get like one week break in between their visits.",
+                  "score": 1
+                },
+                {
+                  "quote": "After all, they choose not to speak in a common language with us",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "There is cautious positivity about maintaining separate relationships and establishing healthy boundaries, but it comes across as pragmatic acceptance rather than enthusiastic optimism. The sentiment is more about finding balance than expressing genuine excitement.",
+              "quotes": [
+                {
+                  "quote": "Mainly because they feel more like a family.",
+                  "score": 50
+                },
+                {
+                  "quote": "I also visit my own parents without her.",
+                  "score": 7
+                },
+                {
+                  "quote": "We need space to breathe also, and also have time to ourselves as our own family.",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxdnu7",
+          "title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxdnu7/renting_an_hdb_room_from_a_main_tenant_nonowner/",
+          "score": 12,
+          "num_comments": 20,
+          "created_at": "2026-12-30T15:56:28.180000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxdnu7",
+            "post_title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Renters express intense anxiety about financial and legal risks, including unauthorized subletting, non-payment of rent by intermediaries, and potential HDB eviction for illegal partitioning arrangements. These concerns reflect deep worry about losing deposits and housing stability due to dealing with non-owner tenants.",
+              "quotes": [
+                {
+                  "quote": "My biggest concern is paying a deposit to someone who isn't the actual owner, only to discover later that the owner never authorised the rental or that I cannot be registered with HDB.",
+                  "score": 0
+                },
+                {
+                  "quote": "Another concern is if the master tenant collect rent from you but never pay the landlord, you think the landlord will be kind enough to let you stay for free?",
+                  "score": 12
+                },
+                {
+                  "quote": "if the HDB room has partition rented out (regardless to you or to other tenants in the unit), it's illegal. Have seen cases before where HDB found out and all tenants get evicted cos it's not a legal arrangement.",
+                  "score": 12
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "There is clear appreciation for the practical benefits of renting from a main tenant, such as avoiding direct landlord oversight and enjoying lower rental costs compared to direct arrangements with property owners.",
+              "quotes": [
+                {
+                  "quote": "The upsides are that you don't have the landlord living with you (rules are made with the other tenants) and my rent was cheaper than if I had rented a common room directly from a landlord.",
+                  "score": 14
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxq4hc",
+          "title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxq4hc/which_hdb_estatesprojects_have_small_parks_and/",
+          "score": 9,
+          "num_comments": 17,
+          "created_at": "2026-12-31T00:31:00.272000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxq4hc",
+            "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "A minor observation about crowding during evenings is mentioned, but it's immediately balanced with appreciation for the space's active use.",
+              "quotes": [
+                {
+                  "quote": "It's crowded in the evenings but I really love that people enjoy playing and using the space there.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Strong positive sentiment expressed through multiple emphatic statements about enjoying parks, playgrounds, and green spaces, with nostalgic appreciation for childhood memories and new housing experiences.",
+              "quotes": [
+                {
+                  "quote": "I was very impressed by the park, it's been so long since I saw a sand playground.",
+                  "score": 1
+                },
+                {
+                  "quote": "I really love that people enjoy playing and using the space there.",
+                  "score": 1
+                },
+                {
+                  "quote": "Love the huge park space I used to learn cycling when I was a child going in circles",
+                  "score": 1
+                },
+                {
+                  "quote": "just got my flat there",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxu3jj",
+          "title": "Mandarin reccomendations for sg CNY company gifts for clients",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxu3jj/mandarin_reccomendations_for_sg_cny_company_gifts/",
+          "score": 7,
+          "num_comments": 8,
+          "created_at": "2026-12-31T03:45:50.119000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxu3jj",
+            "post_title": "Mandarin reccomendations for sg CNY company gifts for clients",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "A casual concern about product availability during the CNY season, mentioned as a practical consideration rather than expressed with urgency or anxiety.",
+              "quotes": [
+                {
+                  "quote": "nice gift boxes sell out fast a couple of weeks before CNY",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxc7tp",
+          "title": "First time visitor...Shangri-la vs Conrad Orchard",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yxc7tp/first_time_visitorshangrila_vs_conrad_orchard/",
+          "score": 6,
+          "num_comments": 28,
+          "created_at": "2026-12-30T14:58:17.260000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yxc7tp",
+            "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "A passing concern about potential security complications during peak delegate meeting seasons, mentioned as a minor note rather than a significant worry.",
+              "quotes": [
+                {
+                  "quote": "do note that ShangriLa is often choose as a hotel for delegate meetings, I remember around August - October period, security is tighter and more hassle to go in.",
+                  "score": 0
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear and recurring frustration about Shangri-La's inconvenient location away from public transport, with multiple commenters emphasizing accessibility issues and recommending to skip the hotel based on this drawback.",
+              "quotes": [
+                {
+                  "quote": "Only book the Shangri-La if you are going to take a taxi everywhere. It is quite a long walk from the nearest bus stop, let alone the MRT.",
+                  "score": 20
+                },
+                {
+                  "quote": "Shangri-la is difficult to access. Skip it.",
+                  "score": 13
+                },
+                {
+                  "quote": "That other hotel isn't near any MRT",
+                  "score": 6
+                },
+                {
+                  "quote": "Shang for if you have kids. It's a popular hotel with kids and I bring my kids there over the holidays.",
+                  "score": 2
+                },
+                {
+                  "quote": "Conrad inside is meh.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Enthusiastic and passionate praise for Shangri-La's resort-like amenities, garden atmosphere, kid-friendly facilities, and recent renovations, with multiple detailed recommendations highlighting its strengths.",
+              "quotes": [
+                {
+                  "quote": "However, if you like a garden-like atmosphere, the Shang is hard to beat.",
+                  "score": 20
+                },
+                {
+                  "quote": "If u value privacy, shangri la.",
+                  "score": 8
+                },
+                {
+                  "quote": "If you have kids the Buds playground at Shangri La is one of the best",
+                  "score": 3
+                },
+                {
+                  "quote": "Shangri La has a recently renovated wing which is superb.",
+                  "score": 1
+                },
+                {
+                  "quote": "ShangriLa is much more kid friendly with kids club, a huge pool, and comfortable room.",
+                  "score": 0
+                },
+                {
+                  "quote": "Shangri-La is like a small resort, Splash (waterpark) and Buds (indoor playground) for kids.",
+                  "score": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yy0cmo",
+          "title": "What shoes do you guys wear???",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yy0cmo/what_shoes_do_you_guys_wear/",
+          "score": 5,
+          "num_comments": 25,
+          "created_at": "2026-12-31T09:49:29.805000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yy0cmo",
+            "post_title": "What shoes do you guys wear???",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "strong",
+              "summary": "Respondents express enthusiastic endorsement of their shoe choices with passionate testimonials about comfort, health benefits, and long-term satisfaction. The language reflects deep appreciation and conviction, with phrases like 'swear by this shoe with my life,' detailed personal experiences of pain relief, and vivid descriptions of product benefits indicating strong positive sentiment.",
+              "quotes": [
+                {
+                  "quote": "Skechers for everyday wear and long walks. Lightweight, comfortable and well-cushioned and I just slip them on.",
+                  "score": 1
+                },
+                {
+                  "quote": "My podiatrist literally recommend me this. Especially Asics kayano. After wearing it, my feet never hurts from the walking.",
+                  "score": 1
+                },
+                {
+                  "quote": "Vivobarefoot and Xero for walking. Highly recommended, barefoot shoes make my foot pain disappear. And it's quite fun to walk around when you can feel the ground even if it's concrete pavement. I like stepping on the steps and stretching my calves while climbing up the stairs, and the tactile paths in MRT stations are fun to give yourself a massage while walking. After wearing barefoot shoes for 1 year+, I can also spread my toes apart. The best part is that, the shoes have almost no foam that degrades, which means they can last very long.",
+                  "score": 1
+                },
+                {
+                  "quote": "New balance made in USA. I swear by this shoe with my life. Well made, comfortable right out of the box and has great support.",
+                  "score": 1
+                },
+                {
+                  "quote": "I'm at this age where I truly value my Sketchers.",
+                  "score": 1
+                },
+                {
+                  "quote": "Vivobarefoot! For every occasion except formal event!",
+                  "score": 1
+                },
+                {
+                  "quote": "Yeezy 350, like walking on a cloud.",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yx73a2",
+          "title": "Where to buy shower set with climate voucher",
+          "url": "https://www.reddit.com/r/askSingapore/comments/1yx73a2/where_to_buy_shower_set_with_climate_voucher/",
+          "score": 4,
+          "num_comments": 7,
+          "created_at": "2026-12-30T10:35:59.691000Z",
+          "subreddit": "askSingapore",
+          "analysis": {
+            "post_id": "t3_1yx73a2",
+            "post_title": "Where to buy shower set with climate voucher",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "Limited product selection at shops, particularly items meeting the 3-tick environmental standard, presents a minor inconvenience for shoppers.",
+              "quotes": [
+                {
+                  "quote": "Looking to change mine, but some of the shops I visited have very little choices that have the 3 ticks.",
+                  "score": 0
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Successfully purchased multiple fixtures and utilized climate vouchers to reduce costs, showing practical satisfaction with the scheme and product availability.",
+              "quotes": [
+                {
+                  "quote": "Bought my toilet, sink, and shower set from them and used climate vouchers to offset some of the cost.",
+                  "score": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SingaporeRaw",
+      "posts_analyzed": 10,
+      "comments_analyzed": 67,
+      "top_posts": [
+        {
+          "id": "t3_1yxcu1f",
+          "title": "Malaysian vehicles without SG motor insurance should not be allowed into Singapore",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxcu1f/malaysian_vehicles_without_sg_motor_insurance/",
+          "score": 34,
+          "num_comments": 8,
+          "created_at": "2026-12-30T15:23:13.458000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxcu1f",
+            "post_title": "Malaysian vehicles without SG motor insurance should not be allowed into Singapore",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is a clear concern about financial liability and uninsured Malaysian vehicles creating risks for Singaporean policyholders and riders, with worry that insurance gaps could lead to unrecoverable losses.",
+              "quotes": [
+                {
+                  "quote": "Ultimately, Singaporean policyholders indirectly funds this payout if we cannot recover it.",
+                  "score": 9
+                },
+                {
+                  "quote": "This means that every pillion riding out of Malaysia are uninsured and therefore every rider with pillion are riding illegally without insurance.",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "A passing acknowledgment of the insurance coverage problem without emphatic complaint or strong emotional expression.",
+              "quotes": [
+                {
+                  "quote": "Malaysian insurance doesn't cover.",
+                  "score": 13
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxwd3w",
+          "title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxwd3w/prc_man_claims_spore_is_best_for_money_laundering/",
+          "score": 31,
+          "num_comments": 36,
+          "created_at": "2026-12-31T05:45:38.549000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxwd3w",
+            "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Deep anxiety about China's arbitrary economic power and potential retaliation against businesses that offend the CCP, with concern that companies could be destroyed overnight through customs harassment or sanctions.",
+              "quotes": [
+                {
+                  "quote": "All you need is for one of your companies to offend China and suddenly all goods coming from and bound for your country will be found with minor technical breaches which will make you wait months for customs clearance.",
+                  "score": 30
+                },
+                {
+                  "quote": "if you offend ccp,your co. is gone.",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Intense exasperation with Singapore's governance being portrayed as corrupt and self-serving, combined with dismissal of the PRC's hypocrisy and inconsistent policies, expressed with sarcasm and sarcasm-laden criticism.",
+              "quotes": [
+                {
+                  "quote": "Meanwhile well-living and self-righteous sinkie frogs think money laundering is bad and should be eliminated from the country at all costs.",
+                  "score": 11
+                },
+                {
+                  "quote": "Singapore is run by the gangster mafia, which reserves seats in parliament for own party members, should what do U expect?",
+                  "score": 3
+                },
+                {
+                  "quote": "It's an open secret, isn't it? Same as \"zero corruption\" in Singapore, as the older folks like to claim.",
+                  "score": 3
+                },
+                {
+                  "quote": "More nonsense from the PRC and their brain-washed population.",
+                  "score": 2
+                },
+                {
+                  "quote": "the PRC flip flops faster than you can blink when it comes to policies.",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Measured confidence in Singapore's rule of law, predictability, and financial stability as advantages over arbitrary regimes, balanced recognition that legal certainty attracts business and strengthens currency.",
+              "quotes": [
+                {
+                  "quote": "No business can easily price that kind of arbitrariness risk. On the other hand, Singapore offers much more certainty in that as long as you abide by the letter of the law, you can guarantee that your goods will move.",
+                  "score": 30
+                },
+                {
+                  "quote": "More money kept in our banks means more trust in the SGD and more financial stability.",
+                  "score": 7
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yx7jo6",
+          "title": "More than 14,000 jobs vanished in Singapore in 2026. Here are the affected industries.",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yx7jo6/more_than_14000_jobs_vanished_in_singapore_in/",
+          "score": 16,
+          "num_comments": 4,
+          "created_at": "2026-12-30T11:03:38.406000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yx7jo6",
+            "post_title": "More than 14,000 jobs vanished in Singapore in 2026. Here are the affected industries.",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is clear concern about job losses and the need for careful economic transition management, though expressed with measured caution rather than panic. The speaker acknowledges potential risks while advocating for proactive planning rather than complacency.",
+              "quotes": [
+                {
+                  "quote": "This is not likely to lead to immediate, economy-wide job losses. But neither should we be complacent. We need to manage this transition well.",
+                  "score": 8
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Sharp frustration expressed through explicit language directed at the source or nature of the job losses. The intensity is evident in the use of profanity, indicating strong disapproval or irritation.",
+              "quotes": [
+                {
+                  "quote": "Yeah fuck Vulcan post",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxsvfi",
+          "title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxsvfi/workers_party_coopts_ge2025_tampines_grc/",
+          "score": 14,
+          "num_comments": 11,
+          "created_at": "2026-12-31T02:44:44.909000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxsvfi",
+            "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is concern about potential scandals involving the new candidate based on WP's past experiences, combined with worries about escalating mental health issues that require parliamentary attention.",
+              "quotes": [
+                {
+                  "quote": "Given WP's history with candidates (RK, NS..) it's only a matter of time before this guy gets into a scandal that ruins WP's credibility",
+                  "score": -5
+                },
+                {
+                  "quote": "Great, hope for more motions related to mental-health wellness being tabled in parliament. The situation is gradually becoming more serious now.",
+                  "score": 5
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "A casual expression of gladness about Dr Ong's presence in addressing mental health wellness matters.",
+              "quotes": [
+                {
+                  "quote": "Am glad that we have Dr Ong in this regard.",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxr7c8",
+          "title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxr7c8/personal_data_of_over_200_people_compromised_in/",
+          "score": 14,
+          "num_comments": 8,
+          "created_at": "2026-12-31T01:22:15.430000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxr7c8",
+            "post_title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "There is concern about the escalating nature of cyberattacks, with worry that even high-level government institutions like PMO or Mindef could be vulnerable next.",
+              "quotes": [
+                {
+                  "quote": "Man the next high level office I can think of is the PMO or Mindef lol.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "There is significant frustration and exasperation that even police services are being breached, coupled with a sense of resignation and apathy that cyberattacks have become normalized and commonplace without public outcry.",
+              "quotes": [
+                {
+                  "quote": "Even police kena breached…",
+                  "score": 2
+                },
+                {
+                  "quote": "I remember many years ago there was Anonymous that was like a big thing whenever any official agencies got hacked, nowadays it's an everyday thing and nobody bats an eyelid.",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yx7rhu",
+          "title": "NHG Health breach: Healthier SG data of about 246,000 people also accessed, traced to overseas IP addresses",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yx7rhu/nhg_health_breach_healthier_sg_data_of_about/",
+          "score": 11,
+          "num_comments": 0,
+          "created_at": "2026-12-30T11:16:38.394000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yx7rhu",
+            "post_title": "NHG Health breach: Healthier SG data of about 246,000 people also accessed, traced to overseas IP addresses",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yx7ujd",
+          "title": "Yeoh Lam Keong, Ku Swee Yong and Tay Kheng Soon to launch updated HDB reform paper on 17 January 2027",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yx7ujd/yeoh_lam_keong_ku_swee_yong_and_tay_kheng_soon_to/",
+          "score": 11,
+          "num_comments": 1,
+          "created_at": "2026-12-30T11:21:50.502000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yx7ujd",
+            "post_title": "Yeoh Lam Keong, Ku Swee Yong and Tay Kheng Soon to launch updated HDB reform paper on 17 January 2027",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "The commenter expresses genuine appreciation for independent civic engagement and intellectual discourse on housing policy outside of political and government structures, viewing it positively as a sign of active public participation in future planning.",
+              "quotes": [
+                {
+                  "quote": "I find it great that people outside of politics (PAP/WP/affiliates or government funded project) are actively having discussions and ideas about our future and giving suggestions and ideas.",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxxcz3",
+          "title": "Experience what it's like to be on call as a junior doctor (house officer) in one of Singapore's public hospitals",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxxcz3/experience_what_its_like_to_be_on_call_as_a/",
+          "score": 8,
+          "num_comments": 1,
+          "created_at": "2026-12-31T06:41:40.907000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxxcz3",
+            "post_title": "Experience what it's like to be on call as a junior doctor (house officer) in one of Singapore's public hospitals",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "The commenter expresses intense frustration about being interrupted during breaks and facing unreasonable demands, using 'ptsd' to emphasize the severity of their emotional response to these workplace experiences.",
+              "quotes": [
+                {
+                  "quote": "the 'why need priority text' and 'i'm on break' are spot on… wah gave me ptsd.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "There is clear appreciation for the initiative and hopeful sentiment that it could improve public understanding and address staff abuse issues in healthcare, though expressed in a measured tone rather than with intense enthusiasm.",
+              "quotes": [
+                {
+                  "quote": "fantastic work! would love for the gen public to try it.",
+                  "score": 1
+                },
+                {
+                  "quote": "hopefully this bridges the gap (esp given the context of how prevalent staff abuse is within the healthcare setting)!",
+                  "score": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxyxme",
+          "title": "PRC man charged with stealing bag at Changi Airport, attempted theft on Scoot flight",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxyxme/prc_man_charged_with_stealing_bag_at_changi/",
+          "score": 7,
+          "num_comments": 4,
+          "created_at": "2026-12-31T08:16:16.697000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxyxme",
+            "post_title": "PRC man charged with stealing bag at Changi Airport, attempted theft on Scoot flight",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "The commenter expresses frustration with Reddit's moderation policies, suggesting they have been repeatedly banned for their previous comments and feel constrained in what they can freely express.",
+              "quotes": [
+                {
+                  "quote": "I shall not say anything to get banned by Reddit AI for the 5th time",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxx3y1",
+          "title": "17 Singapore civil society groups condemn ‘illegal’ US attack on Cuba, warn that small states are at risk",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yxx3y1/17_singapore_civil_society_groups_condemn_illegal/",
+          "score": 4,
+          "num_comments": 8,
+          "created_at": "2026-12-31T06:27:08.686000Z",
+          "subreddit": "SingaporeRaw",
+          "analysis": {
+            "post_id": "t3_1yxx3y1",
+            "post_title": "17 Singapore civil society groups condemn ‘illegal’ US attack on Cuba, warn that small states are at risk",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Deep anxiety about US military intervention and its potential to colonize smaller nations, with concerns about geopolitical vulnerability and power imbalance. The use of 'Knn' (Singaporean expletive) emphasizes the intensity of worry about small states being at risk.",
+              "quotes": [
+                {
+                  "quote": "If the US can be struck for causing insurgency, Cuba also should be struck. Knn if the US go in, they can turn it into another state.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear disapproval of civil society groups prioritizing international politics over domestic issues affecting Singapore. The commenter expresses a definite stance that these groups should focus on local matters rather than external affairs.",
+              "quotes": [
+                {
+                  "quote": "I'd rather they concern themselves with positive change in Singapore society than to meddle in international politics outside their domain.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "singaporefi",
+      "posts_analyzed": 7,
+      "comments_analyzed": 68,
+      "top_posts": [
+        {
+          "id": "t3_1yxpfvv",
+          "title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxpfvv/aiming_for_fi_in_20_years_with_a_nearly_allus/",
+          "score": 5,
+          "num_comments": 11,
+          "created_at": "2026-12-31T00:01:26.973000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxpfvv",
+            "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Commenters express existential anxieties about humanity's survival within the 20-year investment timeframe, with dark humor and genuine concern about whether long-term planning is even viable given AI developments and civilizational risks.",
+              "quotes": [
+                {
+                  "quote": "that's assuming we will all still be alive in 20 years tho",
+                  "score": 0
+                },
+                {
+                  "quote": "With the way AI is moving, we might all be dead and gone in 2 years lol",
+                  "score": 0
+                },
+                {
+                  "quote": "Moving forward, it's unknown if its good returns will continue.",
+                  "score": 0
+                },
+                {
+                  "quote": "I dont think there is 20 years left in mankind.",
+                  "score": 0
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "Concerns are raised about portfolio concentration risk and underperformance relative to index funds, but expressed matter-of-factly without heated language or emotional intensity.",
+              "quotes": [
+                {
+                  "quote": "you are taking too much \"concentration risk\".",
+                  "score": 2
+                },
+                {
+                  "quote": "my returns were worse than index fund.",
+                  "score": 0
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "moderate",
+              "summary": "Commenters acknowledge tech's strong historical performance and future potential, while pragmatically recognizing that FI success depends more on disciplined savings and expense management than exceptional investment returns.",
+              "quotes": [
+                {
+                  "quote": "there really are higher returns in the past few years over the s&p500 and tech is likely still the way to go forward.",
+                  "score": -1
+                },
+                {
+                  "quote": "My FI is due to high savings rate, low expenses and ok (but not good) investment returns.",
+                  "score": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "t3_1yxx2vl",
+          "title": "Saxo Markets as a secondary brokerage account after IBKR",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxx2vl/saxo_markets_as_a_secondary_brokerage_account/",
+          "score": 4,
+          "num_comments": 7,
+          "created_at": "2026-12-31T06:25:25.491000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxx2vl",
+            "post_title": "Saxo Markets as a secondary brokerage account after IBKR",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "The user expresses clear dissatisfaction with IBKR's user interface complexity and onboarding process, while also noting concerns about Saxo's historical FX spread costs. These are definite complaints rather than passing remarks, though not expressed with extreme intensity.",
+              "quotes": [
+                {
+                  "quote": "I don't like IBKR (their apps website make even the simplest thing overly complicated and the onboarding was excruciating )",
+                  "score": 3
+                },
+                {
+                  "quote": "Saxo's FX spreads used to be criminal.",
+                  "score": 3
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxqqvm",
+          "title": "IBKR limit orders and currency conversion",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxqqvm/ibkr_limit_orders_and_currency_conversion/",
+          "score": 0,
+          "num_comments": 4,
+          "created_at": "2026-12-31T01:00:28.730000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxqqvm",
+            "post_title": "IBKR limit orders and currency conversion",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The user expresses practical concerns about potential issues with IBKR's limit orders and currency conversion, particularly regarding insufficient buffer funds and exchange rate fluctuations during order execution.",
+              "quotes": [
+                {
+                  "quote": "You will have a lot of issues without a buffer.",
+                  "score": 4
+                },
+                {
+                  "quote": "IBKR will over-estimate how much SGD is needed when you preview each order. Because it needs to be prepared that the exchange rate fluctuates against you at the time the limit order goes through.",
+                  "score": 4
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxfowh",
+          "title": "Savings Plan or ILP?",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxfowh/savings_plan_or_ilp/",
+          "score": 0,
+          "num_comments": 22,
+          "created_at": "2026-12-30T17:16:57.172000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxfowh",
+            "post_title": "Savings Plan or ILP?",
+            "fears": {
+              "category": "fear",
+              "intensity": "moderate",
+              "summary": "The person expresses uncertainty about managing DIY investments and reveals underlying worry about financial security in relationships, suggesting practical concerns about personal financial independence.",
+              "quotes": [
+                {
+                  "quote": "not really sure how to do diy investments i mean its ok if one day the relationship dont work out, at least i know she have money to tide through",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "moderate",
+              "summary": "Clear frustration with FWD Invest's high fees eroding investment returns over time, leading to a deliberate decision to cancel the policy after experiencing slow growth.",
+              "quotes": [
+                {
+                  "quote": "Was investing into FWD invest first since 2022 and cancelled it this year as returns were too slow because my returns kept getting eaten by the fees.",
+                  "score": 1
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxdekh",
+          "title": "Data Analyst (UK retail & consumer panel exp) exploring SG / KL market — realistic advice on sponsorship & hiring?",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxdekh/data_analyst_uk_retail_consumer_panel_exp/",
+          "score": 0,
+          "num_comments": 2,
+          "created_at": "2026-12-30T15:46:21.663000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxdekh",
+            "post_title": "Data Analyst (UK retail & consumer panel exp) exploring SG / KL market — realistic advice on sponsorship & hiring?",
+            "fears": {
+              "category": "fear",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxx61u",
+          "title": "Which brokerage account is the most safe from data breach?",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxx61u/which_brokerage_account_is_the_most_safe_from/",
+          "score": 0,
+          "num_comments": 12,
+          "created_at": "2026-12-31T06:30:27.162000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxx61u",
+            "post_title": "Which brokerage account is the most safe from data breach?",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Respondents express deep anxiety about cybersecurity, with absolute statements that no financial institution can be trusted to protect against hacking threats.",
+              "quotes": [
+                {
+                  "quote": "No financial institution is safe, from all these cyber hacking.",
+                  "score": 0
+                },
+                {
+                  "quote": "None is.",
+                  "score": 0
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "strong",
+              "summary": "Strong exasperation is conveyed through the use of 'tf' (casual profanity) and an exclamation mark, reflecting frustration about the impossibility of assessing institutional safety.",
+              "quotes": [
+                {
+                  "quote": "how tf will we know?!",
+                  "score": 4
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        },
+        {
+          "id": "t3_1yxf09p",
+          "title": "Recent IBKR money draining saga",
+          "url": "https://www.reddit.com/r/singaporefi/comments/1yxf09p/recent_ibkr_money_draining_saga/",
+          "score": 0,
+          "num_comments": 13,
+          "created_at": "2026-12-30T16:50:03.473000Z",
+          "subreddit": "singaporefi",
+          "analysis": {
+            "post_id": "t3_1yxf09p",
+            "post_title": "Recent IBKR money draining saga",
+            "fears": {
+              "category": "fear",
+              "intensity": "strong",
+              "summary": "Users express deep anxiety about account security and financial loss, with heightened paranoia about IBKR's vulnerability to fraud despite taking precautions like password changes and 2FA. The repeated concern about unexplained account drains and lack of platform reassurance reflects genuine, intense worry about systemic security failures.",
+              "quotes": [
+                {
+                  "quote": "Honestly I'm starting to get paranoid over the multiple post in the past month on people's account getting drained through selling low & buying high on thinly-shared ETFs or penny stocks.",
+                  "score": 0
+                },
+                {
+                  "quote": "I have changed password, double check everything yet there seems to be no news/assurance from IBKR platform.",
+                  "score": 0
+                },
+                {
+                  "quote": "wouldn't want to lose my money outta nowhere…",
+                  "score": 0
+                },
+                {
+                  "quote": "Yea but there's like 2-3 post quoting email not compromised & using IPHONE with 2FA on as well.",
+                  "score": 3
+                },
+                {
+                  "quote": "If IBKR has such security issues, there will be way more than 2 to 3 posts about it.",
+                  "score": 1
+                },
+                {
+                  "quote": "I say no brokers are spared. So fast this post appears. I repeat no brokers animal or non-animal will be spared only matter of when and how serious.",
+                  "score": 1
+                }
+              ]
+            },
+            "frustrations": {
+              "category": "frustration",
+              "intensity": "mild",
+              "summary": "Users express minor annoyance about UX design choices and forum post organization rather than core issues. These complaints are casual observations rather than passionate expressions of anger.",
+              "quotes": [
+                {
+                  "quote": "wild that this is buried in the settings instead of being automatic tbh",
+                  "score": 2
+                },
+                {
+                  "quote": "Why don't you just link the threads in the post body properly instead of asking everyone to find them",
+                  "score": 2
+                }
+              ]
+            },
+            "optimism": {
+              "category": "optimism",
+              "intensity": "mild",
+              "summary": "No relevant comments found.",
+              "quotes": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "all_quotes": {
+    "fears": [
+      {
+        "text": "Scary part these are the ones being detected and announced",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 62,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Breaches are getting closer to government services",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 37,
+        "intensity": "moderate"
+      },
+      {
+        "text": "What a nightmare",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 29,
+        "intensity": "moderate"
+      },
+      {
+        "text": "All more scams coming since all these personal information is out there",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 8,
+        "intensity": "strong"
+      },
+      {
+        "text": "Frankly speaking at the rate which things are going, I would expect everyone's personal information to be more or less leaked online already by now.",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 193,
+        "intensity": "strong"
+      },
+      {
+        "text": "When certain conditions get 'excluded' from the medical policies next year, we all know what is up.",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 14,
+        "intensity": "strong"
+      },
+      {
+        "text": "Sad to say, the ghost of the ERP gantries will remain with us forever as invisible satellite ERP.",
+        "post_id": "t3_1yxvvmo",
+        "post_title": "RIP ERP Gantry (1998-2026)",
+        "subreddit": "singapore",
+        "score": 208,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "if the power supply there isn't high enough, drawing say 11A by charging an EV may trip the power or burn the outlet due to overheating.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 6,
+        "intensity": "mild"
+      },
+      {
+        "text": "Is Singapore in a cyber war? What the hell is going on",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 56,
+        "intensity": "strong"
+      },
+      {
+        "text": "Welcome to your new normal! People have sounded the alarm for the lack of proper legislation for AI well before OpenAI blew up. Countries decided to hold off on safeguards in order to prioritize gaining economical leverage in the industry. This is simply the result of said lack of care. Now the entire world is having to face attack after attack, and it won't let up. Pandora's box was opened after all.",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 44,
+        "intensity": "strong"
+      },
+      {
+        "text": "I wonder if go will sweep all these under the rug. In sensible country it will be class action lawsuit and resignations",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 10,
+        "intensity": "strong"
+      },
+      {
+        "text": "Defenders need to win every battle, while attackers only need to win once.",
+        "post_id": "t3_1yx70uh",
+        "post_title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+        "subreddit": "singapore",
+        "score": 106,
+        "comment_score": 9,
+        "intensity": "strong"
+      },
+      {
+        "text": "Offense will always win",
+        "post_id": "t3_1yx70uh",
+        "post_title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+        "subreddit": "singapore",
+        "score": 106,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Well, I hope that other banks would've woken up from Maybank's incident and have been putting in more resources to shore up their cybersecurity capabilities. Because it's no longer a matter of if, but when.",
+        "post_id": "t3_1yxpirx",
+        "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+        "subreddit": "singapore",
+        "score": 94,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "This will really disincentivise quality candidates from joining opposition",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "The situation is gradually becoming more serious now, especially with the ever-increasing population density ala Hong Kong, etc.",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 19,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I wonder how many more times we will read headlines like this before something changes.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 81,
+        "intensity": "moderate"
+      },
+      {
+        "text": "The scariest thing is this impulsive murder er is probably now a medical doctor.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Threatened with the risk of demographic extinction",
+        "post_id": "t3_1yxhyye",
+        "post_title": "Meet the young Zoroastrians keeping one of the world’s oldest religions alive in Singapore",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 22,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Dont wanna hold regret for not spending enough time when theyre gone.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 34,
+        "intensity": "moderate"
+      },
+      {
+        "text": "They're not getting younger so it's something I do out of my own desire to spend time with them.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 6,
+        "intensity": "moderate"
+      },
+      {
+        "text": "My biggest concern is paying a deposit to someone who isn't the actual owner, only to discover later that the owner never authorised the rental or that I cannot be registered with HDB.",
+        "post_id": "t3_1yxdnu7",
+        "post_title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+        "subreddit": "askSingapore",
+        "score": 12,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Another concern is if the master tenant collect rent from you but never pay the landlord, you think the landlord will be kind enough to let you stay for free?",
+        "post_id": "t3_1yxdnu7",
+        "post_title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+        "subreddit": "askSingapore",
+        "score": 12,
+        "comment_score": 12,
+        "intensity": "strong"
+      },
+      {
+        "text": "if the HDB room has partition rented out (regardless to you or to other tenants in the unit), it's illegal. Have seen cases before where HDB found out and all tenants get evicted cos it's not a legal arrangement.",
+        "post_id": "t3_1yxdnu7",
+        "post_title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+        "subreddit": "askSingapore",
+        "score": 12,
+        "comment_score": 12,
+        "intensity": "strong"
+      },
+      {
+        "text": "nice gift boxes sell out fast a couple of weeks before CNY",
+        "post_id": "t3_1yxu3jj",
+        "post_title": "Mandarin reccomendations for sg CNY company gifts for clients",
+        "subreddit": "askSingapore",
+        "score": 7,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "do note that ShangriLa is often choose as a hotel for delegate meetings, I remember around August - October period, security is tighter and more hassle to go in.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 0,
+        "intensity": "mild"
+      },
+      {
+        "text": "Ultimately, Singaporean policyholders indirectly funds this payout if we cannot recover it.",
+        "post_id": "t3_1yxcu1f",
+        "post_title": "Malaysian vehicles without SG motor insurance should not be allowed into Singapore",
+        "subreddit": "SingaporeRaw",
+        "score": 34,
+        "comment_score": 9,
+        "intensity": "moderate"
+      },
+      {
+        "text": "This means that every pillion riding out of Malaysia are uninsured and therefore every rider with pillion are riding illegally without insurance.",
+        "post_id": "t3_1yxcu1f",
+        "post_title": "Malaysian vehicles without SG motor insurance should not be allowed into Singapore",
+        "subreddit": "SingaporeRaw",
+        "score": 34,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "All you need is for one of your companies to offend China and suddenly all goods coming from and bound for your country will be found with minor technical breaches which will make you wait months for customs clearance.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 30,
+        "intensity": "strong"
+      },
+      {
+        "text": "if you offend ccp,your co. is gone.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "This is not likely to lead to immediate, economy-wide job losses. But neither should we be complacent. We need to manage this transition well.",
+        "post_id": "t3_1yx7jo6",
+        "post_title": "More than 14,000 jobs vanished in Singapore in 2026. Here are the affected industries.",
+        "subreddit": "SingaporeRaw",
+        "score": 16,
+        "comment_score": 8,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Given WP's history with candidates (RK, NS..) it's only a matter of time before this guy gets into a scandal that ruins WP's credibility",
+        "post_id": "t3_1yxsvfi",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": -5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Great, hope for more motions related to mental-health wellness being tabled in parliament. The situation is gradually becoming more serious now.",
+        "post_id": "t3_1yxsvfi",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 5,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Man the next high level office I can think of is the PMO or Mindef lol.",
+        "post_id": "t3_1yxr7c8",
+        "post_title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "If the US can be struck for causing insurgency, Cuba also should be struck. Knn if the US go in, they can turn it into another state.",
+        "post_id": "t3_1yxx3y1",
+        "post_title": "17 Singapore civil society groups condemn ‘illegal’ US attack on Cuba, warn that small states are at risk",
+        "subreddit": "SingaporeRaw",
+        "score": 4,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "that's assuming we will all still be alive in 20 years tho",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "With the way AI is moving, we might all be dead and gone in 2 years lol",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Moving forward, it's unknown if its good returns will continue.",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "I dont think there is 20 years left in mankind.",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "You will have a lot of issues without a buffer.",
+        "post_id": "t3_1yxqqvm",
+        "post_title": "IBKR limit orders and currency conversion",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "IBKR will over-estimate how much SGD is needed when you preview each order. Because it needs to be prepared that the exchange rate fluctuates against you at the time the limit order goes through.",
+        "post_id": "t3_1yxqqvm",
+        "post_title": "IBKR limit orders and currency conversion",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "not really sure how to do diy investments i mean its ok if one day the relationship dont work out, at least i know she have money to tide through",
+        "post_id": "t3_1yxfowh",
+        "post_title": "Savings Plan or ILP?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "No financial institution is safe, from all these cyber hacking.",
+        "post_id": "t3_1yxx61u",
+        "post_title": "Which brokerage account is the most safe from data breach?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "None is.",
+        "post_id": "t3_1yxx61u",
+        "post_title": "Which brokerage account is the most safe from data breach?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Honestly I'm starting to get paranoid over the multiple post in the past month on people's account getting drained through selling low & buying high on thinly-shared ETFs or penny stocks.",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "I have changed password, double check everything yet there seems to be no news/assurance from IBKR platform.",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "wouldn't want to lose my money outta nowhere…",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Yea but there's like 2-3 post quoting email not compromised & using IPHONE with 2FA on as well.",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "If IBKR has such security issues, there will be way more than 2 to 3 posts about it.",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I say no brokers are spared. So fast this post appears. I repeat no brokers animal or non-animal will be spared only matter of when and how serious.",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "strong"
+      }
+    ],
+    "frustrations": [
+      {
+        "text": "Can't believe that data breaches are now the norm... Cybersecurity will be in demand",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 198,
+        "intensity": "strong"
+      },
+      {
+        "text": "Cybersecurity more interested in sending u phishing email to fault u for opening the bait link while actual hackers use ai and skip all this bullshit",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 7,
+        "intensity": "strong"
+      },
+      {
+        "text": "some breaches are actually because of said cybersecurity firms",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 26,
+        "intensity": "strong"
+      },
+      {
+        "text": "groups of very tired IT personnel are quietly watching their New Year and CNY plans dissolve into the ether.",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 239,
+        "intensity": "strong"
+      },
+      {
+        "text": "leaking of personal info has become a norm already",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 7,
+        "intensity": "strong"
+      },
+      {
+        "text": "This is what you get when the penalties for data breaches are so laughable that companies would rather pay the fine than to invest in cybersecurity.",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 55,
+        "intensity": "strong"
+      },
+      {
+        "text": "Nothing is personal anymore",
+        "post_id": "t3_1yxwio4",
+        "post_title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+        "subreddit": "singapore",
+        "score": 279,
+        "comment_score": 12,
+        "intensity": "strong"
+      },
+      {
+        "text": "You will not be missed",
+        "post_id": "t3_1yxvvmo",
+        "post_title": "RIP ERP Gantry (1998-2026)",
+        "subreddit": "singapore",
+        "score": 208,
+        "comment_score": 14,
+        "intensity": "strong"
+      },
+      {
+        "text": "I rather have this than ERP 2.0",
+        "post_id": "t3_1yxvvmo",
+        "post_title": "RIP ERP Gantry (1998-2026)",
+        "subreddit": "singapore",
+        "score": 208,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "RIP? fk that. I hope ERP rots in hell for eternity",
+        "post_id": "t3_1yxvvmo",
+        "post_title": "RIP ERP Gantry (1998-2026)",
+        "subreddit": "singapore",
+        "score": 208,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "All these poor folks, spend all their money on the car, but nothing left to charge their EV.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 38,
+        "intensity": "strong"
+      },
+      {
+        "text": "Why should taxpayers pay for his personal vehicle charging.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 24,
+        "intensity": "strong"
+      },
+      {
+        "text": "What a scum.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 24,
+        "intensity": "strong"
+      },
+      {
+        "text": "Buy expensive EV, steal electricity. Xia suay",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 17,
+        "intensity": "strong"
+      },
+      {
+        "text": "What's the point of getting a car when you clearly cannot afford to? Boggles my mind",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 7,
+        "intensity": "strong"
+      },
+      {
+        "text": "It's just SG being SG. \"Abundance of caution\", etc etc.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": -6,
+        "intensity": "strong"
+      },
+      {
+        "text": "Seen many ID Buzz here being used more as personal vehicle going as fast as 90km/h while registered as goods vehicle. That's half the price of the authorised Cat B ID Buzz MPV for virtually the same car. I don't know how LTA let this slip.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 65,
+        "intensity": "strong"
+      },
+      {
+        "text": "This has been around for 20 years or more. There have been so many commercial double cab pickups on the road. At this point, it is by design",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 40,
+        "intensity": "strong"
+      },
+      {
+        "text": "Despite car infrastructure taking up 12% of land in Singapore, not even including car parks. Most entitled group of people.",
+        "post_id": "t3_1yx7eda",
+        "post_title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+        "subreddit": "singapore",
+        "score": 150,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "The whole world is in a cyber war. Lots of attacks worldwide.",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 79,
+        "intensity": "strong"
+      },
+      {
+        "text": "The ones at the top are not technology experts, so it's hardly surprising.",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 54,
+        "intensity": "strong"
+      },
+      {
+        "text": "Add that to the endless list of attacks heee",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 13,
+        "intensity": "strong"
+      },
+      {
+        "text": "Thomson is happy they announced this around SPF's announcement.",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "Useless companies with zero concern over protecting their customers' information.",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "cyber security is a cost to the company that most won't pay 💰",
+        "post_id": "t3_1yxc391",
+        "post_title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+        "subreddit": "singapore",
+        "score": 124,
+        "comment_score": 6,
+        "intensity": "strong"
+      },
+      {
+        "text": "Yeah 5.3 million could be like babies and they fail to stop the more \"adult\" or sophosticated cyber threats",
+        "post_id": "t3_1yx70uh",
+        "post_title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet",
+        "subreddit": "singapore",
+        "score": 106,
+        "comment_score": 19,
+        "intensity": "moderate"
+      },
+      {
+        "text": "My spouse used to have SME Biz banking with them. The web interface looks like it was developed 15 years ago, there isn't even a proper way to generate a pdf statement but has the audacity to take $10 every month. No faqing wonder they got hacked with systems developed ages ago and never refreshed.",
+        "post_id": "t3_1yxpirx",
+        "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+        "subreddit": "singapore",
+        "score": 94,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "i wouldn't be surprised if they WERE aware of it and were just lazy to do anything about it.",
+        "post_id": "t3_1yxpirx",
+        "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+        "subreddit": "singapore",
+        "score": 94,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "So who is the cybersecurity comapny maybank is working with? So lousy",
+        "post_id": "t3_1yxpirx",
+        "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+        "subreddit": "singapore",
+        "score": 94,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "He was disadvantaged in many small ways - if you ever meet him, ask him about this. Look at COVID: he was (and still is) a leading voice in infectious disease management, helped massively during SARS, was voted in as President of the International Society of Infectious Disease in June 2020 (among many other international roles). But we don't see him involved in public efforts throughout COVID. Funnily, he did end up receiving a COVID medla.... From MOE instead of MOH.",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 8,
+        "intensity": "strong"
+      },
+      {
+        "text": "To me it's very sad that opposition politicians have to do such things when entering politics I mean there have been many cases of opposition politicians either bring kicked out indirectly or disadvantaged when they join the opposition (see Paul Tambyah)",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "And once again, a motorist gets away with a slap on the wrist for killing someone under the influence.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 81,
+        "intensity": "strong"
+      },
+      {
+        "text": "I still feel that a max of 8 years seems lenient, even for a first time driver.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "Why soo bloody lenient?",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "You can get away with killing someone in Singapore by using a car.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 81,
+        "intensity": "strong"
+      },
+      {
+        "text": "I am not asking for a sentence as high as life imprisonment, but I still feel that a max of 8 years seems lenient, even for a first time driver.",
+        "post_id": "t3_1yxvhpt",
+        "post_title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+        "subreddit": "singapore",
+        "score": 71,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "my listening comprehension and my vocabulary is still terrible 😭 It's quite a bit of lack of practice",
+        "post_id": "t3_1yxggok",
+        "post_title": "Looking for Japanese language learning friends!",
+        "subreddit": "askSingapore",
+        "score": 25,
+        "comment_score": 4,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I was pretty good once upon a time but horribly out of practice now",
+        "post_id": "t3_1yxggok",
+        "post_title": "Looking for Japanese language learning friends!",
+        "subreddit": "askSingapore",
+        "score": 25,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "NTUC durian supplier cmi and expensive.",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 19,
+        "intensity": "strong"
+      },
+      {
+        "text": "I bought once from ntuc and wa the worst leh.. never again.",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 9,
+        "intensity": "strong"
+      },
+      {
+        "text": "I got sick from their durian.",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "I spent about 90. It wasn't that great. Seeds were big. probably scammed :x",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 6,
+        "intensity": "strong"
+      },
+      {
+        "text": "Durian from a minor crop is rarely any good to begin with. Plus it's been raining over the past week so the quality will be even worse.",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "My wife only told me last week her CDC was unspent.",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "MBS is just your typical casino resort hotel.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 25,
+        "intensity": "moderate"
+      },
+      {
+        "text": "service will be more impersonal and there are fewer cheap eats nearby",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 10,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Kempinski is really underwhelming lol",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Mbs old n dated",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I see them more than I see my own and I hate to say it's more enjoyable at times.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 50,
+        "intensity": "strong"
+      },
+      {
+        "text": "Sometimes it gets too much.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "his house is way too violent and noisy for us to chill, and my house is way too awkward and stifling for us to be ourselves.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Definitely overstayed the welcome imo.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I get like one week break in between their visits.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "After all, they choose not to speak in a common language with us",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "It's crowded in the evenings but I really love that people enjoy playing and using the space there.",
+        "post_id": "t3_1yxq4hc",
+        "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+        "subreddit": "askSingapore",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "Only book the Shangri-La if you are going to take a taxi everywhere. It is quite a long walk from the nearest bus stop, let alone the MRT.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 20,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Shangri-la is difficult to access. Skip it.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 13,
+        "intensity": "moderate"
+      },
+      {
+        "text": "That other hotel isn't near any MRT",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 6,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Shang for if you have kids. It's a popular hotel with kids and I bring my kids there over the holidays.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Conrad inside is meh.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Looking to change mine, but some of the shops I visited have very little choices that have the 3 ticks.",
+        "post_id": "t3_1yx73a2",
+        "post_title": "Where to buy shower set with climate voucher",
+        "subreddit": "askSingapore",
+        "score": 4,
+        "comment_score": 0,
+        "intensity": "mild"
+      },
+      {
+        "text": "Malaysian insurance doesn't cover.",
+        "post_id": "t3_1yxcu1f",
+        "post_title": "Malaysian vehicles without SG motor insurance should not be allowed into Singapore",
+        "subreddit": "SingaporeRaw",
+        "score": 34,
+        "comment_score": 13,
+        "intensity": "mild"
+      },
+      {
+        "text": "Meanwhile well-living and self-righteous sinkie frogs think money laundering is bad and should be eliminated from the country at all costs.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 11,
+        "intensity": "strong"
+      },
+      {
+        "text": "Singapore is run by the gangster mafia, which reserves seats in parliament for own party members, should what do U expect?",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "It's an open secret, isn't it? Same as \"zero corruption\" in Singapore, as the older folks like to claim.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "More nonsense from the PRC and their brain-washed population.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "the PRC flip flops faster than you can blink when it comes to policies.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "Yeah fuck Vulcan post",
+        "post_id": "t3_1yx7jo6",
+        "post_title": "More than 14,000 jobs vanished in Singapore in 2026. Here are the affected industries.",
+        "subreddit": "SingaporeRaw",
+        "score": 16,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Even police kena breached…",
+        "post_id": "t3_1yxr7c8",
+        "post_title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "I remember many years ago there was Anonymous that was like a big thing whenever any official agencies got hacked, nowadays it's an everyday thing and nobody bats an eyelid.",
+        "post_id": "t3_1yxr7c8",
+        "post_title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 2,
+        "intensity": "strong"
+      },
+      {
+        "text": "the 'why need priority text' and 'i'm on break' are spot on… wah gave me ptsd.",
+        "post_id": "t3_1yxxcz3",
+        "post_title": "Experience what it's like to be on call as a junior doctor (house officer) in one of Singapore's public hospitals",
+        "subreddit": "SingaporeRaw",
+        "score": 8,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I shall not say anything to get banned by Reddit AI for the 5th time",
+        "post_id": "t3_1yxyxme",
+        "post_title": "PRC man charged with stealing bag at Changi Airport, attempted theft on Scoot flight",
+        "subreddit": "SingaporeRaw",
+        "score": 7,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I'd rather they concern themselves with positive change in Singapore society than to meddle in international politics outside their domain.",
+        "post_id": "t3_1yxx3y1",
+        "post_title": "17 Singapore civil society groups condemn ‘illegal’ US attack on Cuba, warn that small states are at risk",
+        "subreddit": "SingaporeRaw",
+        "score": 4,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "you are taking too much \"concentration risk\".",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "my returns were worse than index fund.",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "mild"
+      },
+      {
+        "text": "I don't like IBKR (their apps website make even the simplest thing overly complicated and the onboarding was excruciating )",
+        "post_id": "t3_1yxx2vl",
+        "post_title": "Saxo Markets as a secondary brokerage account after IBKR",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Saxo's FX spreads used to be criminal.",
+        "post_id": "t3_1yxx2vl",
+        "post_title": "Saxo Markets as a secondary brokerage account after IBKR",
+        "subreddit": "singaporefi",
+        "score": 4,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Was investing into FWD invest first since 2022 and cancelled it this year as returns were too slow because my returns kept getting eaten by the fees.",
+        "post_id": "t3_1yxfowh",
+        "post_title": "Savings Plan or ILP?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "how tf will we know?!",
+        "post_id": "t3_1yxx61u",
+        "post_title": "Which brokerage account is the most safe from data breach?",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "wild that this is buried in the settings instead of being automatic tbh",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 2,
+        "intensity": "mild"
+      },
+      {
+        "text": "Why don't you just link the threads in the post body properly instead of asking everyone to find them",
+        "post_id": "t3_1yxf09p",
+        "post_title": "Recent IBKR money draining saga",
+        "subreddit": "singaporefi",
+        "score": 0,
+        "comment_score": 2,
+        "intensity": "mild"
+      }
+    ],
+    "optimism": [
+      {
+        "text": "Now it will become red hot like iron. Time to strike",
+        "post_id": "t3_1yxcfn8",
+        "post_title": "Personal data of more than 200 people compromised in police e-services breach",
+        "subreddit": "singapore",
+        "score": 296,
+        "comment_score": 19,
+        "intensity": "mild"
+      },
+      {
+        "text": "This made me appreciate ERP gantries more and feel kinda nostalgic now.",
+        "post_id": "t3_1yxvvmo",
+        "post_title": "RIP ERP Gantry (1998-2026)",
+        "subreddit": "singapore",
+        "score": 208,
+        "comment_score": 0,
+        "intensity": "mild"
+      },
+      {
+        "text": "The good news is the flaw looks specific to Maybank's app rather than a shared bank-wide bug, so it's not really systemic.",
+        "post_id": "t3_1yxpirx",
+        "post_title": "Maybank cyberattack arose from weaknesses specific to bank app’s authentication process: MAS, CSA",
+        "subreddit": "singapore",
+        "score": 94,
+        "comment_score": 32,
+        "intensity": "mild"
+      },
+      {
+        "text": "Great, hope for more motions related to mental-health wellness being tabled in parliament.",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 19,
+        "intensity": "mild"
+      },
+      {
+        "text": "Man is truly a nice guy, am a junior and had to seek his help with some presentation that has 0 benefit for him at all but he was so nice and patient and guided me along the way",
+        "post_id": "t3_1yxsudd",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "singapore",
+        "score": 88,
+        "comment_score": 12,
+        "intensity": "mild"
+      },
+      {
+        "text": "glad to see that the Parsi community in Singapore is starting to eschew the orthodox position on interfaith marriage and adopt a more moderate stance in accepting children of either Zoroastrian parent into the faith",
+        "post_id": "t3_1yxhyye",
+        "post_title": "Meet the young Zoroastrians keeping one of the world’s oldest religions alive in Singapore",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 22,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Glad to hear",
+        "post_id": "t3_1yxhyye",
+        "post_title": "Meet the young Zoroastrians keeping one of the world’s oldest religions alive in Singapore",
+        "subreddit": "singapore",
+        "score": 69,
+        "comment_score": 3,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Sent u a DM!",
+        "post_id": "t3_1yxggok",
+        "post_title": "Looking for Japanese language learning friends!",
+        "subreddit": "askSingapore",
+        "score": 25,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I just got started learning the language again!",
+        "post_id": "t3_1yxggok",
+        "post_title": "Looking for Japanese language learning friends!",
+        "subreddit": "askSingapore",
+        "score": 25,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "would be cool to have a study group!",
+        "post_id": "t3_1yxggok",
+        "post_title": "Looking for Japanese language learning friends!",
+        "subreddit": "askSingapore",
+        "score": 25,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Venus, bought 1 year worth of pad lol",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 17,
+        "intensity": "mild"
+      },
+      {
+        "text": "Hope it got the stuff i want",
+        "post_id": "t3_1yxwfll",
+        "post_title": "Procrastinators who held onto their CDC vouchers, what are you buying today?",
+        "subreddit": "askSingapore",
+        "score": 18,
+        "comment_score": 8,
+        "intensity": "mild"
+      },
+      {
+        "text": "It's been fully refitted now. It looks nuts, super high luxury, not like the old Holiday Inn style.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 4,
+        "intensity": "strong"
+      },
+      {
+        "text": "Kempinski is small and pretty, kinda boutique-like, fewer facilities but with great service (esp as GHA Titanium) and an amazing breakfast.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 10,
+        "intensity": "strong"
+      },
+      {
+        "text": "MBS pool is actually a highlight of the Singapore experience.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "MBS for the pool. It truly is spectacular.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "capella is amazing, but clan hotel has a special place in my heart for it's amazing service and the vibe you get as you return back to the hotel.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "It's so good.",
+        "post_id": "t3_1yxwxhk",
+        "post_title": "Capitol Kempinski Hotel vs Marina Bay Sands?",
+        "subreddit": "askSingapore",
+        "score": 17,
+        "comment_score": 5,
+        "intensity": "strong"
+      },
+      {
+        "text": "Mainly because they feel more like a family.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 50,
+        "intensity": "mild"
+      },
+      {
+        "text": "I also visit my own parents without her.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 7,
+        "intensity": "mild"
+      },
+      {
+        "text": "We need space to breathe also, and also have time to ourselves as our own family.",
+        "post_id": "t3_1yx75iz",
+        "post_title": "How often do you actually see your partner's family?",
+        "subreddit": "askSingapore",
+        "score": 13,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "The upsides are that you don't have the landlord living with you (rules are made with the other tenants) and my rent was cheaper than if I had rented a common room directly from a landlord.",
+        "post_id": "t3_1yxdnu7",
+        "post_title": "Renting an HDB room from a main tenant (non-owner) – What is the correct process step by step?",
+        "subreddit": "askSingapore",
+        "score": 12,
+        "comment_score": 14,
+        "intensity": "moderate"
+      },
+      {
+        "text": "I was very impressed by the park, it's been so long since I saw a sand playground.",
+        "post_id": "t3_1yxq4hc",
+        "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+        "subreddit": "askSingapore",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I really love that people enjoy playing and using the space there.",
+        "post_id": "t3_1yxq4hc",
+        "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+        "subreddit": "askSingapore",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Love the huge park space I used to learn cycling when I was a child going in circles",
+        "post_id": "t3_1yxq4hc",
+        "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+        "subreddit": "askSingapore",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "just got my flat there",
+        "post_id": "t3_1yxq4hc",
+        "post_title": "Which HDB estates/projects have small parks and greenery inbetween or around the blocks",
+        "subreddit": "askSingapore",
+        "score": 9,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "However, if you like a garden-like atmosphere, the Shang is hard to beat.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 20,
+        "intensity": "strong"
+      },
+      {
+        "text": "If u value privacy, shangri la.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 8,
+        "intensity": "strong"
+      },
+      {
+        "text": "If you have kids the Buds playground at Shangri La is one of the best",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 3,
+        "intensity": "strong"
+      },
+      {
+        "text": "Shangri La has a recently renovated wing which is superb.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "ShangriLa is much more kid friendly with kids club, a huge pool, and comfortable room.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Shangri-La is like a small resort, Splash (waterpark) and Buds (indoor playground) for kids.",
+        "post_id": "t3_1yxc7tp",
+        "post_title": "First time visitor...Shangri-la vs Conrad Orchard",
+        "subreddit": "askSingapore",
+        "score": 6,
+        "comment_score": 0,
+        "intensity": "strong"
+      },
+      {
+        "text": "Skechers for everyday wear and long walks. Lightweight, comfortable and well-cushioned and I just slip them on.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "My podiatrist literally recommend me this. Especially Asics kayano. After wearing it, my feet never hurts from the walking.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Vivobarefoot and Xero for walking. Highly recommended, barefoot shoes make my foot pain disappear. And it's quite fun to walk around when you can feel the ground even if it's concrete pavement. I like stepping on the steps and stretching my calves while climbing up the stairs, and the tactile paths in MRT stations are fun to give yourself a massage while walking. After wearing barefoot shoes for 1 year+, I can also spread my toes apart. The best part is that, the shoes have almost no foam that degrades, which means they can last very long.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "New balance made in USA. I swear by this shoe with my life. Well made, comfortable right out of the box and has great support.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "I'm at this age where I truly value my Sketchers.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Vivobarefoot! For every occasion except formal event!",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Yeezy 350, like walking on a cloud.",
+        "post_id": "t3_1yy0cmo",
+        "post_title": "What shoes do you guys wear???",
+        "subreddit": "askSingapore",
+        "score": 5,
+        "comment_score": 1,
+        "intensity": "strong"
+      },
+      {
+        "text": "Bought my toilet, sink, and shower set from them and used climate vouchers to offset some of the cost.",
+        "post_id": "t3_1yx73a2",
+        "post_title": "Where to buy shower set with climate voucher",
+        "subreddit": "askSingapore",
+        "score": 4,
+        "comment_score": 2,
+        "intensity": "moderate"
+      },
+      {
+        "text": "No business can easily price that kind of arbitrariness risk. On the other hand, Singapore offers much more certainty in that as long as you abide by the letter of the law, you can guarantee that your goods will move.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 30,
+        "intensity": "moderate"
+      },
+      {
+        "text": "More money kept in our banks means more trust in the SGD and more financial stability.",
+        "post_id": "t3_1yxwd3w",
+        "post_title": "PRC Man Claims S’pore Is Best for “Money Laundering,” Says Country Is “Most Miserable” and Will Be Replaced by Hainan",
+        "subreddit": "SingaporeRaw",
+        "score": 31,
+        "comment_score": 7,
+        "intensity": "moderate"
+      },
+      {
+        "text": "Am glad that we have Dr Ong in this regard.",
+        "post_id": "t3_1yxsvfi",
+        "post_title": "Workers’ Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+        "subreddit": "SingaporeRaw",
+        "score": 14,
+        "comment_score": 1,
+        "intensity": "mild"
+      },
+      {
+        "text": "I find it great that people outside of politics (PAP/WP/affiliates or government funded project) are actively having discussions and ideas about our future and giving suggestions and ideas.",
+        "post_id": "t3_1yx7ujd",
+        "post_title": "Yeoh Lam Keong, Ku Swee Yong and Tay Kheng Soon to launch updated HDB reform paper on 17 January 2027",
+        "subreddit": "SingaporeRaw",
+        "score": 11,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "fantastic work! would love for the gen public to try it.",
+        "post_id": "t3_1yxxcz3",
+        "post_title": "Experience what it's like to be on call as a junior doctor (house officer) in one of Singapore's public hospitals",
+        "subreddit": "SingaporeRaw",
+        "score": 8,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "hopefully this bridges the gap (esp given the context of how prevalent staff abuse is within the healthcare setting)!",
+        "post_id": "t3_1yxxcz3",
+        "post_title": "Experience what it's like to be on call as a junior doctor (house officer) in one of Singapore's public hospitals",
+        "subreddit": "SingaporeRaw",
+        "score": 8,
+        "comment_score": 1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "there really are higher returns in the past few years over the s&p500 and tech is likely still the way to go forward.",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": -1,
+        "intensity": "moderate"
+      },
+      {
+        "text": "My FI is due to high savings rate, low expenses and ok (but not good) investment returns.",
+        "post_id": "t3_1yxpfvv",
+        "post_title": "Aiming for FI in 20+ years with a nearly all-US portfolio. Is the Nasdaq tilt worth it?",
+        "subreddit": "singaporefi",
+        "score": 5,
+        "comment_score": 0,
+        "intensity": "moderate"
+      }
+    ]
+  },
+  "thematic_clusters": [
+    {
+      "topic": "Major Cyberattacks Breaching Singapore Healthcare Data",
+      "engagement_score": 828,
+      "dominant_emotion": "fear",
+      "sample_posts": [
+        {
+          "title": "ST Live: Healthcare sector under attack by hackers, ransom demands have been received, says Ong Ye Kung",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxwio4/st_live_healthcare_sector_under_attack_by_hackers/"
+        },
+        {
+          "title": "Thomson Medical latest to suffer cyberbreach, says investigations under way",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxc391/thomson_medical_latest_to_suffer_cyberbreach_says/"
+        },
+        {
+          "title": "NHG Health breach: Healthier SG data of about 246,000 people also accessed, traced to overseas IP addresses",
+          "url": "https://www.reddit.com/r/SingaporeRaw/comments/1yx7rhu/nhg_health_breach_healthier_sg_data_of_about/"
+        }
+      ],
+      "entities": [
+        "Cybersecurity",
+        "Thomson Medical",
+        "NHG Health",
+        "MAS",
+        "CSA",
+        "Maybank",
+        "Healthier SG",
+        "Personal Data",
+        "Healthcare"
+      ]
+    },
+    {
+      "topic": "Police E-Services Personal Data Breach Exposure",
+      "engagement_score": 310,
+      "dominant_emotion": "fear",
+      "sample_posts": [
+        {
+          "title": "Personal data of more than 200 people compromised in police e-services breach",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxcfn8/personal_data_of_more_than_200_people_compromised/"
+        },
+        {
+          "title": "5.3 million cyberthreats targeting Singapore's financial sector blocked in 30 days: Fortinet",
+          "url": null
+        }
+      ],
+      "entities": [
+        "Police",
+        "Personal Data",
+        "Cybersecurity",
+        "Fortinet",
+        "Financial Sector"
+      ]
+    },
+    {
+      "topic": "ERP Gantry Retirement After Nearly 30 Years",
+      "engagement_score": 208,
+      "dominant_emotion": "frustration",
+      "sample_posts": [
+        {
+          "title": "RIP ERP Gantry (1998-2026)",
+          "url": "https://www.reddit.com/r/singapore/comments/1yxvvmo/rip_erp_gantry_19982026/"
+        }
+      ],
+      "entities": [
+        "ERP",
+        "LTA",
+        "Road Pricing",
+        "Transport"
+      ]
+    },
+    {
+      "topic": "Electric Vehicle Owners Stealing Public Electricity",
+      "engagement_score": 150,
+      "dominant_emotion": "frustration",
+      "sample_posts": [
+        {
+          "title": "Electric vehicle in Sengkang car park seen allegedly being charged using free electricity more than once",
+          "url": "https://www.reddit.com/r/singapore/comments/1yx7eda/electric_vehicle_in_sengkang_car_park_seen/"
+        }
+      ],
+      "entities": [
+        "EV",
+        "HDB",
+        "Car Park",
+        "Sengkang",
+        "Electricity"
+      ]
+    },
+    {
+      "topic": "Workers Party Leadership Changes Post GE2025",
+      "engagement_score": 102,
+      "dominant_emotion": "optimism",
+      "sample_posts": [
+        {
+          "title": "Workers' Party co-opts GE2025 Tampines GRC candidate Ong Lue Ping into top leadership body",
+          "url": null
+        }
+      ],
+      "entities": [
+        "Workers Party",
+        "GE2025",
+        "Tampines GRC",
+        "Parliament",
+        "Opposition"
+      ]
+    }
+  ],
+  "insights": {
+    "headline": "Singapore Ends 2026 in a Cybersecurity Crisis of Confidence: Data Breaches Now Seen as Inevitable, Not Exceptional",
+    "key_takeaways": [
+      "Cybersecurity fatalism has reached a tipping point: the most-upvoted sentiment this week reflects resignation that 'everyone's personal information is more or less leaked already,' signalling that public trust in institutional data stewardship has effectively collapsed — a dangerous baseline heading into 2027 election season and beyond.",
+      "The healthcare sector is now the highest-risk reputational battleground: breaches at Thomson Medical and NHG Health, combined with ransom demands and ransomware traced to overseas IPs, have made medical data the focal point of anxiety. The prescient comment about insurers 'excluding certain conditions from medical policies next year' suggests Singaporeans are already connecting data breaches to downstream financial harm via health insurance repricing.",
+      "Frustrations dropped 33.6% week-over-week — but this is not relief, it is exhaustion. The sharp decline from 122 to 81 frustration signals likely reflects emotional fatigue and normalisation rather than resolution, consistent with the 'breaches are the norm' narrative dominating high-engagement posts.",
+      "Public cynicism toward the cybersecurity industry itself is an emerging and underappreciated signal: the viral critique that firms prioritise internal phishing drills over AI-powered threat defence (upvoted at +296) suggests a market credibility gap — companies selling conventional security theatre will face growing backlash while AI-native defence firms gain legitimacy.",
+      "Civic trust erosion is multi-fronted: beyond cybersecurity, the EV electricity theft incident in Sengkang and the drug-impaired driver fatality in Pasir Ris are feeding a broader 'rules don't apply' anxiety, compounding institutional distrust and suggesting that community cohesion metrics deserve monitoring alongside security indicators."
+    ],
+    "opportunities": [
+      "Cybersecurity firms with genuine AI-native threat detection capabilities should move immediately to differentiate their positioning from legacy compliance-driven players — the Reddit conversation has handed them a free brief: lead with 'we stop AI attackers, not just your employees' and reference the specific Singapore breach cases (NHG, Thomson Medical, Maybank) as the credibility backdrop. B2B pitches to Singapore healthcare providers and financial institutions should be accelerated given documented sector vulnerabilities.",
+      "Health and life insurers, as well as MediShield Life-linked products, have a narrow window to proactively communicate data protection protocols and policy stability commitments before the 'excluded conditions' anxiety crystallises into mass policy reviews or regulatory pressure — brands that get ahead of this with transparent, plain-English data security disclosures in January 2027 can convert a risk moment into a trust-building differentiator.",
+      "New Year hospitality and lifestyle brands (hotels, F&B, experiential venues) should capitalise on the pocket of genuine optimism around end-of-year celebrations — the Capitol Kempinski vs Marina Bay Sands discussion signals active high-spend consideration among Singaporean consumers looking for escapism amid macro anxiety. Targeted promotions anchored in 'you deserve this' messaging would resonate against the doom-heavy backdrop.",
+      "EV charging infrastructure operators and property managers (HDB town councils, private condos) should treat the Sengkang electricity theft incident as a catalyst to announce smart metering and authenticated charging solutions — getting ahead of this narrative prevents reputational damage and positions them as responsible stewards of shared civic infrastructure at a moment when community trust is fragile."
+    ],
+    "risks": [
+      "Government e-services face a credibility cascade risk: the breach of Police e-services data has been specifically flagged as alarming because it signals that 'breaches are getting closer to government services.' If another public-sector or CPF-adjacent breach surfaces in Q1 2027, the fatalism narrative will harden into active political liability — particularly dangerous with GE2025 momentum still fresh and the Workers' Party leadership renewal drawing optimistic attention from an already sceptical electorate.",
+      "Health insurance repricing triggered by leaked medical data could become a flashpoint: the high-engagement comment connecting data breaches to insurers excluding 'certain conditions from medical policies next year' reflects a population that is already connecting dots between cybersecurity failures and personal financial harm. If any major insurer adjusts underwriting criteria in early 2027, expect Reddit to immediately frame it as breach-related — brands and regulators should prepare reactive communications now.",
+      "The IBKR money-draining incident and portfolio concentration anxieties, while lower in volume this week, signal latent fear about digital financial infrastructure safety that could amplify sharply if any fintech or brokerage platform reports a breach — monitor closely given Singapore's high retail investor participation and the psychological proximity to the healthcare breach narrative.",
+      "EV community trust risks fragmentation: the electricity theft incident, while singular, arrives at a critical moment for EV adoption in Singapore. If it becomes a recurring media narrative, it risks fuelling anti-EV sentiment among HDB residents sharing carpark infrastructure — a dynamic that could complicate LTA's EV transition targets and create a political wedge issue tied to perceived fairness of shared public resources."
+    ]
+  },
+  "trends": {
+    "has_previous_day": true,
+    "previous_date": "2026-12-30",
+    "fears": {
+      "direction": "stable",
+      "change_pct": 8.7,
+      "intensity_shift": "stable",
+      "previous_count": 46,
+      "current_count": 50
+    },
+    "frustrations": {
+      "direction": "down",
+      "change_pct": -33.6,
+      "intensity_shift": "stable",
+      "previous_count": 122,
+      "current_count": 81
+    },
+    "optimism": {
+      "direction": "stable",
+      "change_pct": 9.1,
+      "intensity_shift": "stable",
+      "previous_count": 44,
+      "current_count": 48
+    }
+  },
+  "theme_clusters": [
+    {
+      "theme": "Singapore Cybersecurity Crisis and Data Breach Fatigue",
+      "description": "Growing alarm and resignation over the escalating frequency of data breaches and cyberattacks targeting Singapore institutions, with concern that weak penalties and poor defenses make the situation irreversible.",
+      "category": "fear",
+      "quote_count": 10,
+      "sample_quotes": [
+        "Defenders need to win every battle, while attackers only need to win once.",
+        "This is what you get when the penalties for data breaches are so laughable that companies would rather pay the fine than to invest in cybersecurity.",
+        "Is Singapore in a cyber war? What the hell is going on"
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "ERP 2.0 Backlash and EV Infrastructure Frustration",
+      "description": "Public frustration over the transition to satellite-based ERP tolling and the inadequate infrastructure supporting electric vehicle adoption in Singapore.",
+      "category": "frustration",
+      "quote_count": 7,
+      "sample_quotes": [
+        "Sad to say, the ghost of the ERP gantries will remain with us forever as invisible satellite ERP.",
+        "I rather have this than ERP 2.0",
+        "RIP? fk that. I hope ERP rots in hell for eternity"
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Systemic Accountability Deficit in Public Institutions",
+      "description": "Skepticism and anger that Singapore's government and corporations face insufficient consequences for failures, from data breaches to political misconduct.",
+      "category": "fear",
+      "quote_count": 4,
+      "sample_quotes": [
+        "I wonder if go will sweep all these under the rug. In sensible country it will be class action lawsuit and resignations",
+        "Scary part these are the ones being detected and announced",
+        "This will really disincentivise quality candidates from joining opposition"
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Cautious Optimism on Social Progress and Community",
+      "description": "Positive sentiment around incremental social developments in Singapore, including mental health advocacy, religious reform, and personal community connections.",
+      "category": "optimism",
+      "quote_count": 7,
+      "sample_quotes": [
+        "Great, hope for more motions related to mental-health wellness being tabled in parliament.",
+        "glad to see that the Parsi community in Singapore is starting to eschew the orthodox position on interfaith marriage and adopt a more moderate stance.",
+        "Man is truly a nice guy, am a junior and had to seek his help with some presentation that has 0 benefit for him at all but he was so nice and patient."
+      ],
+      "avg_score": 0.0
+    },
+    {
+      "theme": "Lifestyle Spending and Singapore Leisure Culture",
+      "description": "Light-hearted observations about Singapore consumer habits, hospitality experiences, and everyday indulgences reflecting the city-state's affluent lifestyle.",
+      "category": "optimism",
+      "quote_count": 4,
+      "sample_quotes": [
+        "MBS pool is actually a highlight of the Singapore experience.",
+        "Kempinski is small and pretty, kinda boutique-like, fewer facilities but with great service and an amazing breakfast.",
+        "Venus, bought 1 year worth of pad lol"
+      ],
+      "avg_score": 0.0
+    }
+  ],
+  "signals": [
+    {
+      "signal_type": "high_engagement",
+      "title": "Cybersecurity Breach Discourse Draws Uniform High Scores",
+      "description": "Multiple quotes on data breaches and cybersecurity all scoring +296 and +279 indicates a cluster of highly resonant community sentiment around this topic. The breadth of angles covered — detection gaps, government exposure, normalization of breaches, and insider threats from cybersecurity firms themselves — suggests deep and widespread public concern rather than a single viral moment.",
+      "category": "fear",
+      "related_quotes": [
+        "Scary part these are the ones being detected and announced",
+        "some breaches are actually because of said cybersecurity firms"
+      ],
+      "urgency": "high"
+    },
+    {
+      "signal_type": "intensity_spike",
+      "title": "Frustrations Category Shows 70% Strong-Intensity Concentration",
+      "description": "Despite frustrations volume dropping 33.6% week-over-week from 122 to 81 quotes, 57 of the remaining 81 quotes (70%) are strong intensity. This means the volume decline has not softened the emotional force — the community expressing frustration is doing so with heightened conviction. Only 7 mild frustrations remain, indicating that moderate or casual dissatisfaction has largely dropped out while strong frustrations persist.",
+      "category": "frustration",
+      "related_quotes": [
+        "Cybersecurity more interested in sending u phishing email to fault u for opening the bait link while actual hackers use ai and skip all this bullshit",
+        "Frankly speaking at the rate which things are going, I would expect everyone's personal information to be more or less leaked online already by now."
+      ],
+      "urgency": "medium"
+    },
+    {
+      "signal_type": "emerging_topic",
+      "title": "Police E-Services Personal Data Breach Signals Government Trust Risk",
+      "description": "The appearance of a Police E-Services data breach as a trending topic, alongside quotes noting that 'breaches are getting closer to government services,' marks a qualitative escalation from private-sector breaches to law enforcement infrastructure. Public exposure of police-linked personal data carries distinct implications for institutional trust, particularly if the affected data includes sensitive civic or identity information.",
+      "category": "fear",
+      "related_quotes": [
+        "Breaches are getting closer to government services",
+        "All more scams coming since all these personal information is out there"
+      ],
+      "urgency": "high"
+    },
+    {
+      "signal_type": "volume_spike",
+      "title": "Frustrations Dominate Volume Despite Sharp Weekly Decline",
+      "description": "Frustrations account for 81 of 179 total quotes this week (45%), making it the largest category by a significant margin over fears (28%) and optimism (27%). Even after a 33.6% drop from last week's 122, frustrations still outpace the other two categories combined. This sustained dominance points to a structurally elevated frustration baseline in community discourse.",
+      "category": "frustration",
+      "related_quotes": [
+        "What a nightmare",
+        "Can't believe that data breaches are now the norm... Cybersecurity will be in demand"
+      ],
+      "urgency": "medium"
+    }
+  ]
+}
